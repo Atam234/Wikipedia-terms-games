@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ff5a36,#2b110b);--ink:light-dark(#1d1410,#fff3ec);--card:light-dark(#fff,#3d1c14);--soft:light-dark(#fff1ea,#4d261c);--acc:#ffd23f;--mut:light-dark(#6b5a52,#d9bfb3);--on:#fff}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 h1,h2,h3,.f{font-family:Fredoka,Nunito,sans-serif}
 header{max-width:980px;margin:auto;padding:22px 16px 6px;color:var(--on);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between}
@@ -48,7 +48,13 @@ button.on{background:var(--acc);color:#1d1410}
 .grid button{height:auto;padding:12px;display:flex;flex-direction:column;align-items:center;gap:4px;border-radius:18px;text-align:center}
 .grid button span{font-size:40px}.grid button.k{outline:3px solid #2fbf71}
 .empty{background:var(--card);border-radius:28px;padding:30px;text-align:center}
-@media(prefers-reduced-motion:reduce){.card{transition:none}}
+button:disabled{opacity:.4;cursor:default}
+.card,.nav{-webkit-user-select:none;user-select:none}.card{touch-action:pan-y}
+.in-r{animation:inR .32s cubic-bezier(.2,.8,.3,1)}.in-l{animation:inL .32s cubic-bezier(.2,.8,.3,1)}
+@keyframes inR{from{transform:translateX(60px);opacity:0}}@keyframes inL{from{transform:translateX(-60px);opacity:0}}
+.card.bump{animation:bump .35s}.card.flip.bump{animation:none}
+@keyframes bump{30%{translate:14px}60%{translate:-6px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.in-r,.in-l,.card.bump{animation:none}}
 </style>
 </head>
 <body>
@@ -130,7 +136,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,m=>'&#'+m.charCodeAt(0)+';');
 let known={};try{known=JSON.parse(localStorage.getItem('fcA-known')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('fcA-known',JSON.stringify(known))}catch(e){}};
-let mode='cards',cat='all',rev=false,onlyNew=false,order=D.map((_,i)=>i),pos=0,flipped=false,qs={n:0,ok:0,cur:null,done:false};
+let anim='',swiped=false,mode='cards',cat='all',rev=false,onlyNew=false,order=D.map((_,i)=>i),pos=0,flipped=false,qs={n:0,ok:0,cur:null,done:false};
 
 $('#cat').innerHTML='<option value="all">Lahat ng kategorya (48)</option>'+Object.entries(C).map(([k,v])=>`<option value="${k}">${v[0]} (${D.filter(x=>x.c==k).length})</option>`).join('');
 
@@ -149,16 +155,25 @@ function stats(){
 function cards(){
   const d=deck();stats();
   if(!d.length){$('#st1').textContent='';$('#view').innerHTML=`<div class="empty"><h2>🎉 Kabisado mo na lahat dito!</h2><p>I-off ang "Hindi pa kabisado lang" o pumili ng ibang kategorya.</p></div>`;return}
-  if(pos>=d.length)pos=0;if(pos<0)pos=d.length-1;
+  if(pos<0)pos=0;
+  if(pos>=d.length){pos=d.length;$('#st1').textContent=`Card ${d.length} / ${d.length}`;
+    $('#view').innerHTML=`<div class="stage ${anim}"><div class="empty"><div style="font-size:80px">🏁</div><h2>Tapos mo na ang ${d.length} cards!</h2><p>Kabisado: ${d.filter(x=>known[x.id]).length} / ${d.length}</p>
+    <div class="nav" style="grid-template-columns:1fr 1fr"><button id="prev">← Balikan ang huli</button><button class="yes" id="again">Ulitin mula Card 1</button></div></div></div>`;
+    anim='';$('#prev').onclick=()=>go(-1);$('#again').onclick=()=>{pos=0;flipped=false;anim='in-r';render()};return}
   const x=d[pos];$('#st1').textContent=`Card ${pos+1} / ${d.length}`;
-  $('#view').innerHTML=`<div class="stage"><div class="card${flipped?' flip':''}" id="card" tabindex="0" role="button" aria-label="Baliktarin ang card"><div class="face">${rev?revFront(x):front(x)}</div><div class="face back">${rev?revBack(x):back(x)}</div></div></div>
-  <div class="nav"><button id="prev">← Nakaraan</button><button class="no" id="no">✗ Hindi pa</button><button class="yes" id="yes">✓ Alam ko na</button><button id="next">Susunod →</button></div>`;
-  $('#card').onclick=flip;$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
-  $('#yes').onclick=()=>{known[x.id]=1;save();onlyNew?(flipped=false,render()):go(1)};
+  $('#view').innerHTML=`<div class="stage ${anim}"><div class="card${flipped?' flip':''}" id="card" tabindex="0" role="button" aria-label="Baliktarin ang card"><div class="face">${rev?revFront(x):front(x)}</div><div class="face back">${rev?revBack(x):back(x)}</div></div></div>
+  <div class="nav"><button id="prev"${pos==0?' disabled':''}>← Nakaraan</button><button class="no" id="no">✗ Hindi pa</button><button class="yes" id="yes">✓ Alam ko na</button><button id="next">${pos==d.length-1?'Tapusin ✓':'Susunod →'}</button></div>`;
+  anim='';
+  $('#card').onclick=()=>{if(!swiped)flip()};$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+  $('#yes').onclick=()=>{known[x.id]=1;save();if(onlyNew){flipped=false;anim='in-r';render()}else go(1)};
   $('#no').onclick=()=>{delete known[x.id];save();go(1)};
 }
 function flip(){flipped=!flipped;$('#card').classList.toggle('flip',flipped)}
-function go(n){pos+=n;flipped=false;render()}
+function go(n){
+  if(n<0&&pos<=0){const c=$('#card');if(c){c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}return}
+  if(n>0&&pos>=deck().length)return;
+  pos+=n;flipped=false;anim=n>0?'in-r':'in-l';render();
+}
 
 function quiz(){
   const pool=D.filter(x=>cat=='all'||x.c==cat);stats();
@@ -193,8 +208,9 @@ $('#only').onclick=e=>{onlyNew=!onlyNew;e.target.classList.toggle('on',onlyNew);
 $('#reset').onclick=()=>{known={};save();qs={n:0,ok:0,cur:null};order=D.map((_,i)=>i);pos=0;flipped=false;render()};
 document.addEventListener('keydown',e=>{if(mode!='cards'||e.target.tagName=='SELECT'||e.target.tagName=='BUTTON'&&(e.key==' '||e.key=='Enter'))return;
   if(e.key=='ArrowRight')go(1);else if(e.key=='ArrowLeft')go(-1);else if(e.key==' '||e.key=='Enter'){e.preventDefault();flip()}});
-let sx=null;$('#view').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
-$('#view').addEventListener('touchend',e=>{if(mode!='cards'||sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)go(dx<0?1:-1);sx=null});
+let sx=null,sy=0;$('#view').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;swiped=false},{passive:true});
+$('#view').addEventListener('touchend',e=>{if(mode!='cards'||sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){swiped=true;setTimeout(()=>swiped=false,350);go(dx<0?1:-1)}});
 render();
 }
 </script>
