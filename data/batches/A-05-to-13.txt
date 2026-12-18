@@ -1,0 +1,377 @@
+Narito ang ika-limang batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Analog
+   * Definition: Sistema ng pagtatala, pagpapadala, o pagpapakita ng impormasyon gamit ang tuloy-tuloy (continuous) na signal imbes na discrete na bilang na 0 at 1.
+   * Paliwanag: Kabaligtaran ito ng digital. Halimbawa nito ang lumang orasan na may umiikot na kamay, plaka ng musika (vinyl), at thermometer na may mercury—kumikilos o nagbabago ito nang tuloy-tuloy habang nagbabago ang oras, tunog, o temperatura.
+ * Anode
+   * Definition: Ang electrode kung saan pumapasok ang karaniwang kuryente (o lumalabas ang mga electron sa loob ng device) sa isang electrical component tulad ng baterya o LED.
+   * Paliwanag: Sa isang simpleng circuit o LED, may dalawang terminal: anode at cathode. Madaling tandaan na sa diode o LED, ang anode ang karaniwang positive (+) na paa (kadalasang mas mahaba) kung saan mo ikinakabit ang positive na wire para umilaw ito.
+ * Antibody
+   * Definition: Espesyal na protina na ginagawa ng immune system upang makilala, kumapit, at neutralisahin ang mga dayuhang bagay tulad ng bacteria at virus.
+   * Paliwanag: Parang mga "security guard" o "smart missile" ito ng katawan. Kapag nagkasakit ka o nabakunahan, gumagawa ang katawan ng antibody na tanda ang mukha ng kalabang mikrobyo para kapag bumalik ito, madali na itong mapuksa.
+ * Antigen
+   * Definition: Anumang sangkap o mikrobyo mula sa labas (o loob ng katawan) na nagtutulak sa immune system na gumawa ng antibody bilang depensa.
+   * Paliwanag: Kung ang antibody ang guwardiya, ang antigen naman ang "ID badge" ng magnanakaw o kalaban. Ito ang bahagi ng virus, bacteria, o pollen na nakikita ng katawan bilang banta, kaya dito nagre-react ang immune system.
+ * Apoptosis
+   * Definition: Ang natural at nakaprogramang pagkamatay ng isang cell (programmed cell death) sa loob ng katawan ng isang buhay na organismo.
+   * Paliwanag: Hindi ito aksidente o pagkasira ng cell, kundi kusang "pagpapaalam" ng mga lumang cell o mga cell na may sira para hindi sila makasama at maging kanser. Nakakatulong ito para manatiling malusog at maayos ang mga tissue sa katawan natin.
+ * Aurora
+   * Definition: Natural na palabas ng makukulay na ilaw sa kalangitan malapit sa North Pole (Aurora Borealis) o South Pole (Aurora Australis) dahil sa pagtama ng solar wind sa atmosphere.
+   * Paliwanag: Kapag nagpapadala ang araw ng mga charged particles papunta sa Earth, dinadala sila ng magnetic field ng planeta sa mga pole. Pagbangga nila sa oxygen at nitrogen sa taas ng hangin, nagkakaroon ng berdeng, kulay-rosas, o lilang liwanag sa gabi.
+Society, Geography & Culture
+ * Aphorism
+   * Definition: Maikli, malaman, at madalas matalinong pahayag o kasabihan na naglalaman ng isang pangkalahatang katotohanan o aral sa buhay.
+   * Paliwanag: Parang isang quote na madaling tandaan dahil diretso sa punto. Halimbawa nito ang "Actions speak louder than words" o "If it ain't broke, don't fix it."
+ * Archipelago
+   * Definition: Isang grupo o kadena ng mga isla na magkakalapit at matatagpuan sa iisang dagat o karagatan.
+   * Paliwanag: Ang Pilipinas ay isang magandang halimbawa ng archipelago dahil binubuo ito ng libo-libong pulo na pinaghiwa-hiwalay ng tubig pero magkakaugnay sa isang bansa. Ganoon din ang Indonesia at Japan.
+ * Asylum
+   * Definition: Proteksyon na ibinibigay ng isang bansa sa isang dayuhang tumatakas mula sa sarili niyang bayan dahil sa digmaan, pang-aapi, o panganib sa buhay.
+   * Paliwanag: Kapag nanganganib ang buhay ng isang tao sa kanyang bansa (halimbawa dahil sa politika o relihiyon), maaari siyang humingi ng political asylum sa ibang gobyerno upang legal siyang makapanirahan doon nang ligtas.
+ * Avant-garde
+   * Definition: Tumutukoy sa mga tao, sining, musika, o ideya na eksperimental, bago, at nauuna sa karaniwang uso sa kanilang panahon.
+   * Paliwanag: Kapag sinabing avant-garde ang isang fashion show, kanta, o pelikula, ibig sabihin ay kakaiba ito, sumusuway sa nakasanayang estilo, at sumusubok ng bagong paraan ng pagpapahayag na kadalasang nagbubukas ng pinto para sa mga susunod na uso.
+Economics & Finance
+ * Amortization
+   * Definition: Proseso ng unti-unting pagbabayad ng utang sa pamamagitan ng pantay-pantay na hulog sa loob ng takdang panahon, kasama ang prinsipal at interes.
+   * Paliwanag: Ito ang pamilyar na monthly amortization kapag kumuha ka ng bahay, kotse, o motorsiklo na hulugan. Sa mga unang buwan, mas malaki ang bahaging napupunta sa interes, at habang tumatagal ay lumalaki naman ang nababawas sa mismong halaga ng utang.
+ * Appreciation
+   * Definition: Ang pagtaas ng halaga o presyo ng isang asset, ari-arian, o pera sa paglipas ng panahon.
+   * Paliwanag: Kabaligtaran ito ng depreciation (pagbaba ng halaga). Halimbawa, kung bumili ka ng lupa na nagkakahalaga ng ₱500,000 at pagkalipas ng limang taon ay naging ₱800,000 na ito, ang ₱300,000 na dagdag ay ang appreciation ng iyong lupa.
+Gusto mo pa bang dagdagan ng isa pang batch sa letrang A, o magsimula na tayo sa letrang B?
+
+Narito ang ika-anim na batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Airfoil
+   * Definition: Espesyal na hugis ng pakpak ng eroplano, propeller, o elisi na idinisenyo upang makalikha ng lift (paitaas na puwersa) kapag dumadaloy ang hangin dito.
+   * Paliwanag: Karaniwang mas kurba ang ibabaw at mas patag ang ilalim ng airfoil. Dahil mas mabilis ang daloy ng hangin sa ibabaw kaysa sa ilalim, mas mababa ang air pressure sa taas at natutulak nito pataas ang eroplano para makalipad.
+ * Allele
+   * Definition: Isa sa dalawa o higit pang alternatibong bersyon ng isang gene na matatagpuan sa parehong lugar sa chromosome.
+   * Paliwanag: Nakukuha mo ang isang allele mula sa nanay mo at isa mula sa tatay mo. Halimbawa, ang gene para sa kulay ng mata ay may magkaibang allele—isa para sa kayumanggi (brown) at isa para sa asul (blue)—at ang kombinasyon nito ang nagtatakda ng kulay ng mata mo.
+ * Ammeter
+   * Definition: Instrumentong ginagamit upang sukatin ang lakas ng daloy ng kuryente (electric current) sa isang circuit, na ipinapakita sa yunit na amperes (amps).
+   * Paliwanag: Parang "metro ng tubig" pero para sa kuryente. Ikinakabit ito nang in series (kailangan dumaan sa kanya ang kuryente) para malaman kung gaano karaming amps ang hinihila ng isang gadget, baterya, o circuit.
+ * Anabolism
+   * Definition: Bahagi ng metabolism kung saan pinagdugtong-dugtong ng katawan ang maliliit na molekula upang makabuo ng mas malalaking estruktura tulad ng kalamnan at tissue.
+   * Paliwanag: Ito ang "pabrika ng pagbuo" sa katawan at gumagamit ito ng enerhiya. Kapag nag-ehersisyo ka at kumain ng protina para lumaki ang muscles mo, anabolism ang prosesong nagaganap; kabaligtaran ito ng catabolism (pagdurog ng pagkain para gawing enerhiya).
+ * Archimedes' Principle
+   * Definition: Prinsipyo sa pisika na nagsasabing ang isang bagay na nakalubog sa likido ay itinutulak pataas ng puwersang (buoyant force) katumbas ng timbang ng likidong napalitan nito.
+   * Paliwanag: Ito ang dahilan kung bakit lumulutang ang malalaking barkong gawa sa bakal kahit mabigat sila. Dahil sa malawak at guwang na hugis ng barko, malaking dami ng tubig ang "itinutulak" nito palabas, kaya malakas din ang puwersang nagbubuhat dito pataas.
+ * Asteroid Belt
+   * Definition: Malawak na rehiyon sa Solar System sa pagitan ng orbit ng Mars at Jupiter na puno ng libo-libong bato at asteroid na umiikot sa araw.
+   * Paliwanag: Parang isang malaking "highway ng mga bato" sa kalawakan. Nananatili silang kalat-kalat at hindi nabuo bilang isang planeta dahil sa malakas na gravity ng katabing planetang Jupiter na patuloy na gumugulo sa kanila.
+Society, Philosophy & Culture
+ * Absurdism
+   * Definition: Pilosopikal na pananaw na ang paghahanap ng tao ng malalim na kahulugan sa buhay ay sumasalungat sa tahimik at walang-pakialam na uniberso.
+   * Paliwanag: Ayon dito, imposibleng mahanap ng tao ang "tunay at nakatakdang kahulugan" ng lahat ng bagay—at tinatawag itong the absurd. Pero imbes na malungkot, ang hamon ay tanggapin ito at maging malaya sa paggawa ng sarili mong saya at layunin sa buhay.
+ * Allegiance
+   * Definition: Katapatan, debosyon, at paninindigan ng isang tao sa isang bansa, gobyerno, pinuno, o prinsipyo.
+   * Paliwanag: Halimbawa nito ang panunumpa sa watawat (Pledge of Allegiance), kung saan ipinapahayag ng isang mamamayan na tapat siya at susuporta sa kanyang bansa.
+ * Ambiguity
+   * Definition: Katangian ng isang salita, pangungusap, o sitwasyon na may higit sa isang posibleng kahulugan at maaaring maunawaan sa magkaibang paraan.
+   * Paliwanag: Halimbawa, kung may nagsabing "Nakita ko siya na may hawak na teleskopyo," malabo kung ikaw ang gumamit ng teleskopyo para makita siya, o siya ang may hawak ng teleskopyo. Sa panitikan at komedya, sinasadya ito minsan para maging malikhain o nakakatawa.
+ * Axiom
+   * Definition: Isang pahayag o prinsipyo na itinuturing na malinaw at totoo na kaya hindi na kailangang patunayan pa, at ginagamit bilang batayan ng iba pang argumento o matematika.
+   * Paliwanag: Ito ang pinaka-pundasyon ng lohika. Halimbawa, "Ang kabuuan ay mas malaki kaysa sa alinmang bahagi nito" o "Kung ang A = B at B = C, edi A = C." Tanggap na itong totoo para makapagpatuloy sa mas kumplikadong pag-aaral.
+Economics & Finance
+ * Accrual
+   * Definition: Paraan ng accounting kung saan itinatala ang kita o gastos sa sandaling naganap ang transaksyon, kahit hindi pa ito nababayaran o natatanggap nang cash.
+   * Paliwanag: Halimbawa, kung nagtrabaho ka ngayong Disyembre pero sa Enero ka pa sasahod, sa accrual accounting, itinatala na ng kompanya ang sweldo mo bilang gastos ng Disyembre dahil doon mo ito kinita.
+ * Actuary
+   * Definition: Propesyonal na gumagamit ng matematika, statistics, at financial theory upang kalkulahin ang panganib (risk) at kawalang-katiyakan sa negosyo, lalo na sa insurance at pensiyon.
+   * Paliwanag: Sila ang mga "math wizard" sa likod ng mga insurance company. Kinukuwenta nila kung gaano kalaki ang tsansang magkasakit, maaksidente, o mabuhay nang matagal ang mga tao para malaman kung magkano ang dapat na bayad sa insurance (premium) nang hindi malugi ang kompanya.
+Gusto mo pa bang dagdagan ng isa pang batch sa letrang A, o lumipat na tayo sa letrang B?
+
+Narito ang ika-pitong batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Adhesion
+   * Definition: Ang puwersang pang-akit sa pagitan ng mga molekula ng dalawang magkaibang materyales na nagiging sanhi upang dumikit sila sa isa't isa.
+   * Paliwanag: Iba ito sa cohesion (pagdikit ng magkaparehong molekula). Magandang halimbawa ng adhesion ang mga patak ng ulan na kumakapit sa salamin ng bintana, o ang pandikit (glue) na nagdidikit ng papel sa kahoy.
+ * Aerosol
+   * Definition: Koleksyon ng napakaliliit na solidong partikulo o patak ng likido na nakalutang sa loob ng hangin o gas.
+   * Paliwanag: Kabilang dito ang natural na ulap, hamog (fog), at usok, pati na rin ang mga gawa ng tao tulad ng spray paint, pabango, o deodorant na may pressurized can na naglalabas ng pino at lumulutang na ambon.
+ * Alveoli
+   * Definition: Napakaliliit at maliliit-lobong air sacs sa pinakadulo ng mga daluyan ng hangin sa loob ng baga kung saan nagaganap ang palitan ng oxygen at carbon dioxide.
+   * Paliwanag: Para silang milyun-milyong maliliit na kumpol ng ubas sa loob ng baga natin. Dito dumadaan ang oxygen na nilalanghap natin papunta sa dugo, at dito rin inilalabas ng dugo ang carbon dioxide para ibuga natin palabas.
+ * Amino Acid
+   * Definition: Organikong molekula na nagsisilbing building block o pangunahing sangkap sa pagbuo ng protein sa katawan ng lahat ng buhay na organismo.
+   * Paliwanag: Kung ang protina ay isang kwintas, ang bawat bead o butil na bumubuo dito ay isang amino acid. Kailangan natin ito para sa pagpapalaki ng kalamnan, pag-aayos ng sugat, at paggawa ng hormones at enzymes.
+ * Amplifier
+   * Definition: Elektronikong device o circuit na nagpapalakas ng amplitude (lakas o boltahe) ng isang mahinang signal gamit ang dagdag na power.
+   * Paliwanag: Pamilyar ito sa mga sound system: mahina lang ang signal na galing sa mikropono o cellphone, kaya pinapadaan muna ito sa amplifier para lumakas at kayaning patunugin nang malakas ang malalaking speaker.
+ * Antenna
+   * Definition: Konduktor na metal na ginagamit upang magpadala (transmit) o tumanggap (receive) ng mga electromagnetic wave tulad ng radio, TV, o Wi-Fi signal.
+   * Paliwanag: Parang "tenga" at "bibig" ito ng mga wireless device. Ginagawa nitong kuryente ang mga alon ng signal na lumilipad sa hangin para mabasa ng cellphone, radyo, o router mo.
+Society, Psychology & Culture
+ * Apathy
+   * Definition: Kawalan ng damdamin, interes, malasakit, o sigla sa mga bagay-bagay, tao, o pangyayari sa paligid.
+   * Paliwanag: Hindi ito basta katamaran lang; kapag may apathy ang isang tao, parang "wala siyang pakialam" kahit may maganda o masamang mangyari—maaaring senyales ito ng sobrang stress, pagkabigla, o depresyon.
+ * Apprenticeship
+   * Definition: Sistema ng pagsasanay kung saan nagtatrabaho at natututo ang isang baguhan (apprentice) sa ilalim ng gabay ng isang bihasang eksperto (master).
+   * Paliwanag: Sa halip na puro libro lang sa eskwelahan, hands-on ang pagkatuto dito—gaya ng isang baguhang electrician, mekaniko, o kusinero na sumasama araw-araw sa eksperto hanggang sa maging bihasa rin siya sa trabaho.
+ * Archetype
+   * Definition: Isang paulit-ulit at pangkalahatang modelo ng karakter, simbolo, o tema sa mga kuwento, mitolohiya, at sikolohiya na madaling makilala ng halos lahat ng kultura.
+   * Paliwanag: Halimbawa ng mga archetype sa pelikula at nobela ang "The Hero" (ang bida na nagliligtas sa iba), "The Mentor" (ang matandang guro na nagbibigay ng payo), o "The Villain" (ang kontrabida). Kahit magkaiba ang kuwento, laging nandiyan ang mga papel na ito.
+ * Autocracy
+   * Definition: Sistema ng gobyerno kung saan ang ganap at walang-limitasyong kapangyarihan ay hawak lamang ng iisang pinuno (autocrat).
+   * Paliwanag: Hindi katulad ng demokrasya kung saan naghahati-hati sa kapangyarihan ang kongreso, korte, at presidente, sa autocracy ay iisang tao lang ang nasusunod sa batas, militar, at patakaran nang walang pwedeng kumontra.
+Law & Governance
+ * Adjudication
+   * Definition: Ang pormal na proseso ng paggawa ng legal na desisyon o paghatol ng isang korte o hukom sa isang alitan o kaso.
+   * Paliwanag: Ito ang pagtimbang ng ebidensya at batas ng isang judge para pormal nang isara ang isang away o kaso at sabihin kung sino ang may pananagutan o kung sino ang nanalo.
+ * Affidavit
+   * Definition: Nakasulat na pahayag ng katotohanan na sinumpaan ng gumawa nito sa harap ng notaryo o opisyal na may awtoridad upang magamit bilang ebidensya.
+   * Paliwanag: Kapag gumagawa ka ng Affidavit of Loss para sa nawalang ID, pinipirmahan mo ito sa harap ng abogado at sumusumpa kang totoo ang nakasulat doon—kung magsisinungaling ka, pwede kang makasuhan ng perjury.
+Gusto mo pa bang magpatuloy sa letrang A o lumipat na tayo sa letrang B?
+
+Narito ang ika-walong batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Actuator
+   * Definition: Bahagi ng isang makina o sistema na responsable sa paggalaw o pagkontrol ng isang mekanismo, na ginagawang pisikal na kilos ang enerhiya (tulad ng kuryente o air pressure).
+   * Paliwanag: Kung ang sensor ang "mata" ng robot o Arduino project, ang actuator naman ang "kalamnan" nito. Halimbawa nito ang mga motor, servo, at solenoid na nagpapaikot ng gulong, nagbubukas ng balbula, o nagtutulak ng lever.
+ * Adrenaline
+   * Definition: Hormone at neurotransmitter na inilalabas ng adrenal glands kapag nakakaramdam ang katawan ng stress, takot, o matinding panganib.
+   * Paliwanag: Ito ang nasa likod ng "fight-or-flight" response. Kapag nagulat ka o nasa panganib, bumibilis ang tibok ng puso mo, lumalawak ang baga, at biglang lumalakas ang katawan mo para makatakbo o makalaban nang mas mabilis.
+ * Algae
+   * Definition: Malawak na grupo ng mga organismong nakakapag-photosynthesis (karaniwang nakatira sa tubig) na walang tunay na ugat, tangkay, o dahon tulad ng mga karaniwang halaman.
+   * Paliwanag: Kabilang dito ang mga berdeng lumot sa tubig hanggang sa malalaking seaweed (tulad ng nori sa sushi). Napakahalaga nila dahil sila ang gumagawa ng malaking porsyento ng oxygen na hinihinga natin sa buong mundo.
+ * Analog-to-Digital Converter (ADC)
+   * Definition: Elektronikong circuit o chip na nagko-convert ng tuloy-tuloy (analog) na signal, tulad ng boltahe o tunog, patungo sa mga numerong (digital) maiintindihan ng computer.
+   * Paliwanag: Hindi naiintindihan ng microcontroller o computer ang direktang tunog o init. Kaya kapag nagsalita ka sa mikropono o gumamit ng temperature sensor sa Arduino, ginagawa ng ADC na mga 0 at 1 ang senyas na iyon para ma-proseso ng computer.
+ * Anesthesia
+   * Definition: Kontrolado at pansamantalang pagkawala ng pakiramdam o sakit sa isang bahagi ng katawan (local) o sa buong katawan (general) sa pamamagitan ng gamot.
+   * Paliwanag: Ito ang ginagamit bago ang operasyon o bunot ng ngipin para hindi makaramdam ng kirot ang pasyente habang ginagamot siya ng doktor o dentista.
+ * Arch
+   * Definition: Kurbadong estruktura sa arkitektura na sumusuporta sa bigat ng gusali o tulay sa pamamagitan ng paglilipat ng puwersa pababa at palabas sa magkabilang gilid nito.
+   * Paliwanag: Napakatibay ng hugis na ito—kahit wala nang bakal sa loob, kaya ng mga sinaunang bato na tulay at katedral na tumayo nang libo-libong taon dahil nagtutulakan at naghahawakan nang mahigpit ang mga batong bumubuo sa arch.
+Society, Literature & Psychology
+ * Alibi
+   * Definition: Depensa o pahayag ng isang taong inaakusahan ng krimen na nagsasabing wala siya sa lugar ng insidente nang mangyari ito.
+   * Paliwanag: Halimbawa, kung sinabing nagnakaw ang isang tao sa Manila noong alas-8 ng gabi, pero may resibo siya at CCTV na nasa Bulacan siya nang oras na iyon—iyon ang kanyang alibi na nagpapatunay na hindi siya maaaring gumawa ng krimen.
+ * Alliteration
+   * Definition: Istilo sa pagsulat o pagsasalita kung saan inuulit ang tunog ng unang katinig (consonant) sa magkakasunod o magkakalapit na salita.
+   * Paliwanag: Madalas itong gamitin sa mga tula, tongue twister, rap lyrics, at pangalan ng brand para maging masarap pakinggan at madaling tandaan—tulad ng "Peter Piper picked a peck of pickled peppers" o "PayPal" at "Coca-Cola."
+ * Animosity
+   * Definition: Matindi at matagalang galit, hinanakit, o poot sa isang tao o grupo.
+   * Paliwanag: Hindi ito simpleng tampuhan lang; ito ay malalim na sama ng loob o pagkamuhi na madalas nagpapahirap sa dalawang panig na magkaayos o mag-usap nang mahinahon.
+ * Antagonist
+   * Definition: Karakter, puwersa, o bagay sa isang kuwento na humahadlang o kumakalaban sa pangunahing tauhan (protagonist).
+   * Paliwanag: Madalas natin itong tawaging "kontrabida," pero hindi palaging masamang tao ang antagonist—pwede ring isang mahigpit na kalikasan (gaya ng bagyo sa survival movie) o sariling kahinaan ng bida na pumipigil sa kanyang makamit ang layunin niya.
+Economics & Measurement
+ * Acre
+   * Definition: Yunit ng sukat ng lawak ng lupa na ginagamit sa imperial at US customary system, na katumbas ng humigit-kumulang 4,047 square meters (o 0.405 hectares).
+   * Paliwanag: Kung nahihirapan kang i-visualize ang isang acre, katumbas ito ng halos isang American football field (o halos tatlong-kapat ng isang karaniwang soccer field).
+ * Appraisal
+   * Definition: Pormal na pagtatasa o pagsusuri sa halaga, presyo, o kalidad ng isang ari-arian, negosyo, o trabaho ng isang empleyado.
+   * Paliwanag: Bago magpautang ang bangko para sa isang bahay, nagpapadala sila ng appraiser para tiyakin kung magkano talaga ang market value ng bahay. Sa trabaho naman, ang performance appraisal ang pag-evaluate ng manager kung maayos ang trabaho mo.
+Gusto mo pa bang magpatuloy sa letrang A o lumipat na tayo sa letrang B?
+
+Narito ang ika-siyam na batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Engineering & Math
+ * Adsorption
+   * Definition: Proseso kung saan dumidikit o kumakapit ang mga molekula ng gas, likido, o tunaw na bagay sa ibabaw (surface) ng isang solidong materyal.
+   * Paliwanag: Huwag itong ipagkamali sa absorption (kung saan hinihigop ito papasok sa loob parang espongha). Sa adsorption, parang mga langgam lang sa ibabaw ng pader—nakadikit lang sila sa labas. Ganito gumagana ang activated charcoal na sumasalo ng amoy at dumi sa ibabaw nito.
+ * Algorithmic Bias
+   * Definition: Sistematiko at hindi patas na pagkakamali sa isang computer system o AI na nagdudulot ng hindi pantay na resulta laban sa ilang grupo ng tao.
+   * Paliwanag: Dahil natututo ang AI sa datos na ginawa ng tao, kung ang datos na ginamit sa pagsasanay nito ay may kinikilingan o kulang (halimbawa, mas maraming litrato ng isang lahi o kasarian), matututunan at uulitin din ng computer ang ganitong pagkiling sa mga desisyon nito.
+ * Alternator
+   * Definition: Elektrikal na generator na ginagawang Alternating Current (AC) ang mekanikal na enerhiya.
+   * Paliwanag: Sa loob ng kotse o motorsiklo, ito ang umiikot gamit ang makina para patuloy na i-charge ang baterya at patakbuhin ang mga ilaw, aircon, at radyo habang umaandar ka.
+ * Ampere
+   * Definition: Ang pangunahing yunit ng sukat para sa lakas ng daloy ng kuryente (electric current) sa International System of Units (SI).
+   * Paliwanag: Kung ang tubig sa hose ang kuryente, ang voltage ay ang lakas ng presyon ng tubig, at ang ampere (amps) naman ay kung gaano karaming tubig ang dumadaloy bawat segundo. Kaya mas mabilis mag-charge ang charger na may 3A kaysa sa 1A (basta suportado ng phone).
+ * Aquifer
+   * Definition: Layer ng buhaghag na bato, buhangin, o graba sa ilalim ng lupa na kayang mag-imbak at magpadaloy ng tubig-tabang (groundwater).
+   * Paliwanag: Para itong malaking "natural na tangke ng tubig" sa ilalim ng lupa. Kapag humuhukay ng balon o nagpapalabas ng tubig mula sa poso at deep well, sa aquifer nanggagaling ang tubig na nakukuha natin.
+ * Asymptote
+   * Definition: Isang linya sa matematika na patuloy na nilalapitan ng kurba ng isang graph habang lumalayo ito, pero hindi nito kailanman nadidikit o natatawid.
+   * Paliwanag: Isipin mong palagi kang lumalakad ng kalahati ng natitirang distansya papunta sa pader—laging paliit nang paliit ang pagitan ninyo (1m, 0.5m, 0.25m, 0.125m...), pero sa matematika ay hindi ka kailanman aabot sa eksaktong zero.
+Society, Psychology & Language
+ * Alliance
+   * Definition: Pormal na pagkakasundo o pagtutulungan ng dalawa o higit pang bansa, grupo, o tao para sa iisang layunin o proteksyon.
+   * Paliwanag: Madalas itong ginagawa sa politika at digmaan (tulad ng NATO) o sa negosyo, kung saan pinagsasama ng magkakaibigang panig ang kanilang lakas, yaman, o boses para mas madaling malampasan ang mga hamon o kalaban.
+ * Amnesia
+   * Definition: Bahagyang o ganap na pagkawala ng memorya na dulot ng pinsala sa utak, sakit, trauma, o matinding stress.
+   * Paliwanag: Hindi ito basta pagkalimot lang kung saan mo nilagay ang susi mo. Sa amnesia, nawawala ang kakayahang maalala ang mga nakaraang pangyayari (retrograde) o nahihirapang gumawa ng mga bagong alaala (anterograde).
+ * Anecdote
+   * Definition: Maikli at kadalasang nakakaaliw o kawili-wiling kuwento tungkol sa isang totoong pangyayari o tao.
+   * Paliwanag: Madalas itong gamitin sa mga talumpati, blog, o kuwentuhan para mas madaling maintindihan ang isang punto—pero tandaan na ang anecdote ay personal na kuwento lang at hindi sapat bilang siyentipikong ebidensya.
+ * Antonym
+   * Definition: Salita na may kabaligtaran o kasalungat na kahulugan kumpara sa isa pang salita.
+   * Paliwanag: Kabaligtaran ito ng synonym (magkapareho ng ibig sabihin). Simpleng halimbawa ng antonyms ay hot at cold, fast at slow, o light at dark.
+Economics & Law
+ * Acquittal
+   * Definition: Opisyal na hatol ng korte na nagsasabing not guilty (walang sala) ang akusado sa krimeng ibinintang sa kanya dahil kulang ang ebidensya.
+   * Paliwanag: Kapag na-acquit ang isang tao, malaya na siya sa kaso at sa ilalim ng batas na double jeopardy, hindi na siya maaaring litisin muli para sa eksaktong parehong krimen.
+ * Annuity
+   * Definition: Kontrata sa insurance o pananalapi kung saan tumatanggap ang isang tao ng regular at tiyak na halaga ng pera sa takdang panahon (tulad ng buwan-buwan o taon-taon).
+   * Paliwanag: Karaniwan itong ginagamit bilang plano sa pagreretiro: naghuhulog ka ng pera habang nagtatrabaho pa, at kapag nagretiro ka na, ang insurance company naman ang magbibigay sa'yo ng parang "sariling pensiyon" buwan-buwan.
+Gusto mo pa bang dagdagan ng isa pang batch sa letrang A, o lumipat na tayo sa letrang B?
+
+Narito ang ika-sampung batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Optics & Technology
+ * Albedo
+   * Definition: Sukat kung gaano kalaking bahagi ng liwanag ng araw ang tinatalbog (reflect) ng ibabaw ng isang planeta o bagay pabalik sa kalawakan.
+   * Paliwanag: Ang bagay na puti tulad ng yelo o ulap ay may mataas na albedo dahil ibinabalik nito ang halos lahat ng init at liwanag. Ang madilim na bagay tulad ng aspalto o dagat ay may mababang albedo dahil sinisipsip nito ang init kaya mabilis uminit.
+ * Aneurysm
+   * Definition: Mapanganib na paglobo o pamamaga sa bahagi ng pader ng isang ugat (blood vessel) dahil sa panghihina nito.
+   * Paliwanag: Parang mahinang parte ng goma ng gulong o lobo na umuumbok kapag pinumpan ng hangin. Kung hindi maagapan at pumutok ito sa utak o pangunahing ugat sa katawan, nagdudulot ito ng matinding pagdurugo sa loob.
+ * Aperture
+   * Definition: Ang butas o siwang sa loob ng lens ng camera o teleskopyo na kumokontrol kung gaano karaming liwanag ang pumapasok papunta sa sensor.
+   * Paliwanag: Parang balintataw (pupil) ng mata natin—lumalaki ito kapag madilim para makakita nang mas malinaw, at lumiliit kapag sobrang liwanag. Sa photography, ito rin ang nagdidikta kung gaano kalabo (blurry) ang background sa litrato (f-stop).
+ * Artery
+   * Definition: Malaki at malakas na ugat na nagdadala ng dugong mayaman sa oxygen mula sa puso patungo sa iba't ibang bahagi ng katawan.
+   * Paliwanag: Kung ang vein ang nagbabalik ng dugo pabalik sa puso, ang artery naman ang "highway palabas." Dahil malakas ang buga ng puso, makapal at nababanat ang pader ng mga artery para kayanin ang mataas na presyon ng dugo.
+ * Atmospheric Pressure
+   * Definition: Ang puwersa o bigat na ipinapatong ng hangin sa ibabaw ng Earth dahil sa paghila ng gravity.
+   * Paliwanag: Kahit hindi natin nararamdaman, may bigat ang hangin sa ibabaw ng ulo natin. Mas mataas ang pressure sa tabing-dagat (sea level), at bumababa ito habang umaakyat ka sa mataas na bundok o kapag lumilipad sa eroplano—kaya minsan "nabibingi" o pumuputok ang tenga mo sa pagbabago ng altitude.
+ * Attenuation
+   * Definition: Unti-unting paghina ng lakas ng isang signal (tulad ng Wi-Fi, tunog, o kuryente) habang naglalakbay ito sa mahabang distansya o dumadaan sa isang materyal.
+   * Paliwanag: Ito ang dahilan kung bakit malakas ang Wi-Fi kapag malapit ka sa router, pero humihina o nawawala na kapag lumayo ka o kapag may makapal na konkretong pader sa pagitan ninyo.
+Society, History & Language
+ * Absolution
+   * Definition: Pormal na pagpapawalang-sala o pagpapatawad sa kasalanan o pagkakamali ng isang tao, karaniwang ginagamit sa relihiyon at batas.
+   * Paliwanag: Sa simbahan, ito ang pagdedeklara ng pari na pinatawad na ang mga kasalanan matapos mangumpisal. Sa pang-araw-araw na salita, ito ang pag-alis ng sisi o pananagutan sa isang tao.
+ * Adversary
+   * Definition: Isang tao, grupo, o bansa na kalaban o katunggali ng isa pa sa isang laban, kompetisyon, o digmaan.
+   * Paliwanag: Mas pormal itong salita kaysa sa enemy. Ginagamit ito sa sports, korte, at cybersecurity (tulad ng mga hacker na sumusubok pumasok sa system).
+ * Anagram
+   * Definition: Salita o parirala na nabuo sa pamamagitan ng pagbabalasa o pag-aayos ulit ng lahat ng eksaktong letra ng isa pang salita.
+   * Paliwanag: Isang sikat na halimbawa ay ang salitang "LISTEN"—kapag binalasa mo ang mga letra nito nang walang dinadagdag o tinatanggal, makakabuo ka ng "SILENT." Isa pang halimbawa ang "EARTH" at "HEART."
+ * Astrolabe
+   * Definition: Sinaunang instrumento sa astronomiya at nabigasyon na ginamit upang sukatin ang taas ng mga bituin at araw sa kalangitan.
+   * Paliwanag: Bago naimbento ang modernong GPS at compass, ito ang "smartphone" ng mga sinaunang manlalayag at astronomo—ginagamit nila ito para malaman ang oras, kung nasaan silang bahagi ng mundo, at kung saang direksyon sila papunta.
+Economics & Geopolitics
+ * Affluence
+   * Definition: Kalagayan ng pagkakaroon ng maraming pera, ari-arian, at kaginhawahan sa buhay; kasaganaan.
+   * Paliwanag: Kapag sinabing affluent neighborhood, ibig sabihin ay isang lugar na puro mayayaman o komportable ang pamumuhay ng mga nakatira.
+ * Annexation
+   * Definition: Pormal at kadalasang sapilitang pagsasama o pagkuha ng isang bansa sa teritoryo ng ibang bansa upang maging bahagi ng sarili nitong lupain.
+   * Paliwanag: Hindi ito simpleng pagbisita o pangangalakal; kapag nagkaroon ng annexation, opisyal nang inaangkin at ipinapasailalim ng sumakop na bansa ang lugar na iyon sa sarili nitong gobyerno at batas.
+Gusto mo pa bang magdagdag sa letrang A o lumipat na tayo sa letrang B?
+
+Narito ang ika-labing-isang batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Chemistry & Aviation
+ * Aeration
+   * Definition: Proseso ng pagpapapasok o paghahalo ng hangin sa isang likido o solidong bagay tulad ng tubig o lupa.
+   * Paliwanag: Ginagawa ito sa mga aquarium o fish pond gamit ang air pump para magkaroon ng oxygen na mahihinga ang mga isda. Sa paghahalaman naman, binubungkal ang lupa (aeration) para makahinga ang mga ugat ng halaman.
+ * Aileron
+   * Definition: Nakakabit at gumagalaw na bahagi sa dulo ng likurang gilid ng pakpak ng eroplano na kumokontrol sa pagtagilid (roll) nito.
+   * Paliwanag: Kapag liliko ang eroplano, hindi ito katulad ng kotse na pumipihit lang nang patag. Gumagalaw nang magkasalungat ang kaliwa at kanang aileron (isa pataas, isa pababa) para itagilid ang eroplano bago lumiko.
+ * Alkaloid
+   * Definition: Grupo ng mga natural na kemikal na naglalaman ng nitrogen na karaniwang nagmumula sa mga halaman at may malakas na epekto sa katawan ng tao.
+   * Paliwanag: Kabilang sa mga pamilyar na alkaloid ang caffeine (sa kape), nicotine (sa tabako), at morphine (malakas na gamot sa sakit). Kadalasang mapait ang lasa ng mga ito at ginawa ng halaman bilang depensa laban sa mga insekto.
+ * Allotrope
+   * Definition: Dalawa o higit pang magkaibang pisikal na anyo ng iisang kemikal na element sa parehong kalagayan (solid, liquid, o gas).
+   * Paliwanag: Isang sikat na halimbawa ang carbon. Kahit parehong purong carbon atom lang ang bumubuo sa kanila, nagiging napakatigas at makinang na diamond ito sa isang pagkakaayos, at nagiging malambot at itim na graphite (ang tasa ng lapis) sa ibang pagkakaayos.
+ * Andromeda Galaxy
+   * Definition: Isang malaking spiral galaxy na pinakamalapit na malaking kapitbahay ng ating Milky Way Galaxy, na nasa layong humigit-kumulang 2.5 million light-years.
+   * Paliwanag: Ito ang pinakamalayong bagay na kaya mong makita ng hubad na mata sa napakadilim na gabi. Ayon sa mga astronomo, magbabanggaan at magsasanib ang Andromeda at Milky Way makalipas ang humigit-kumulang 4.5 bilyong taon.
+ * Anion
+   * Definition: Isang atom o molekula na may negatibong (-) electrical charge dahil nakakuha o nagdagdag ito ng isa o higit pang electron.
+   * Paliwanag: Kabaligtaran ito ng cation (positibong charge). Dahil negatibo ang charge ng anion, naaakit ito papunta sa anode (positibong terminal) kapag dumadaloy ang kuryente sa isang likido o baterya.
+Society, Literature & Psychology
+ * Almanac
+   * Definition: Taunang publikasyon o libro na naglalaman ng kalendaryo at mahahalagang datos tulad ng taya ng panahon, pagtaas at pagbaba ng tubig (tides), at posisyon ng araw at buwan.
+   * Paliwanag: Noong wala pang internet at weather app, dito nagbabase ang mga magsasaka, mangingisda, at estudyante para malaman kung kailan ang tamang panahon ng pagtatanim o kung kailan ang susunod na eclipse.
+ * Ambivalence
+   * Definition: Estado ng pagkakaroon ng magkasalungat na damdamin o opinyon (halimbawa, sabay na gusto at ayaw) tungkol sa iisang tao, bagay, o desisyon.
+   * Paliwanag: Halimbawa, kapag binigyan ka ng promotion sa trabaho pero kailangan mong lumipat sa malayong lugar—natutuwa ka dahil tataas ang sweldo mo, pero nalulungkot ka rin dahil mapapalayo ka sa pamilya. Iyon ang ambivalence.
+ * Anthology
+   * Definition: Koleksyon ng mga piling kuwento, tula, sanaysay, kanta, o short film mula sa iisang tema na magkakasamang inilathala sa iisang libro o palabas.
+   * Paliwanag: Sa TV o Netflix, parang mga serye tulad ng Black Mirror kung saan bawat episode ay may sariling kuwento at bagong artista pero iisa ang tema—ito ay isang anthology series.
+ * Appellation
+   * Definition: Pormal o opisyal na pangalan, titulo, o tawag sa isang tao, lugar, o bagay.
+   * Paliwanag: Bukod sa pangalan ng tao, ginagamit din ito sa mga produkto na ipinangalan sa lugar kung saan sila ginawa—halimbawa, ang Champagne ay maaari lang itawag sa sparkling wine na talagang galing sa rehiyon ng Champagne sa France.
+Law & Finance
+ * Arbitrary
+   * Definition: Batay lamang sa pansariling kagustuhan, hula, o biglaang desisyon sa halip na sa malinaw na dahilan, lohika, o sistema.
+   * Paliwanag: Kapag sinabing arbitrary rule, ibig sabihin ay parang "trip lang" o walang patas at malinaw na batayan—halimbawa, kung biglang pinauwi ng guard ang lahat ng naka-suot ng asul na sapatos nang walang paliwanag.
+ * Arrears
+   * Definition: Perang utang o bayarin na dapat ay nabayaran na sa takdang petsa pero lampas na at hindi pa rin nababayaran (overdue).
+   * Paliwanag: Kapag sinabing nasa arrears ang upa sa bahay, bayad sa kuryente, o hulog sa motor, ibig sabihin ay may naipong atraso o past-due na balance na kailangan pang habulin at bayaran.
+Gusto mo pa bang dagdagan sa letrang A o lumipat na tayo sa letrang B?
+
+Narito ang ika-labindalawang batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Physics & Engineering
+ * Ablation
+   * Definition: Ang unti-unting pagtanggal, pagkasira, o pagkawala ng materyal mula sa ibabaw ng isang bagay dahil sa pagkatunaw, pagsingaw, o pagguho.
+   * Paliwanag: Ginagamit ito sa iba't ibang larangan—halimbawa, sa spacecraft, may heat shield na sadyang natutunaw (ablation) para dalhin palayo ang matinding init habang bumabalik sa Earth. Sa medisina naman, ginagamit ang laser o init para sunugin ang sirang tissue sa katawan.
+ * Altimeter
+   * Definition: Instrumento na sumusukat sa taas (altitude) ng isang bagay mula sa isang takdang antas, karaniwang mula sa sea level.
+   * Paliwanag: Mahalagang gamit ito sa cockpit ng eroplano at ng mga mountain climber. Karaniwan itong gumagana sa pamamagitan ng pagsukat sa air pressure—habang tumataas ka, bumababa ang pressure ng hangin, at kino-convert iyon ng altimeter sa metro o feet.
+ * Anemometer
+   * Definition: Kagamitan na ginagamit sa meteorology upang sukatin ang bilis at presyon ng hangin.
+   * Paliwanag: Madalas itong mukhang maliliit na tasa (cups) na umiikot sa dulo ng poste sa mga weather station. Mas mabilis umikot ang mga tasa, mas malakas ang hangin—ito ang ginagamit para malaman kung gaano kalakas ang bagyo.
+ * Angular Momentum
+   * Definition: Sukat ng dami ng pag-ikot (rotational motion) ng isang bagay, na nakadepende sa masa, bilis ng pag-ikot, at kung gaano kalayo ang masa mula sa gitna.
+   * Paliwanag: Magandang halimbawa nito ang mga figure skater: kapag nakabuka ang braso nila habang umiikot, medyo mabagal sila; pero kapag bigla nilang itiniklop ang braso nila malapit sa katawan, biglang bumibilis ang ikot nila dahil napananatili ang angular momentum.
+ * Antimatter
+   * Definition: Uri ng matter na binubuo ng mga antiparticle na may parehong masa sa normal na matter pero may kabaligtarang electrical charge.
+   * Paliwanag: Kung ang electron ay negatibo, ang positron (antimatter nito) ay positibo. Kapag nagdikit ang normal na matter at antimatter, nagpapa-annihilate o nagpapawalang-bisa sila sa isa't isa at naglalabas ng napakalaking enerhiya.
+ * Arthropod
+   * Definition: Pinakamalaking grupo ng mga hayop na walang gulugod (invertebrates) na may matigas na balot sa labas (exoskeleton), nakapares at magkadugtong na paa, at may mga segment ang katawan.
+   * Paliwanag: Kabilang dito ang mga insekto (langgam, paru-paro), gagamba, alupihan, at mga crustacean (alimasag, hipon). Tinatayang mahigit 80% ng lahat ng kilalang uri ng hayop sa mundo ay arthropod.
+Society, History & Language
+ * Acronym
+   * Definition: Isang salitang nabuo mula sa mga unang letra ng isang parirala at binibigkas bilang iisang salita.
+   * Paliwanag: Halimbawa nito ang NASA, NATO, UNESCO, at RADAR. Kung binibigkas mo naman nang isa-isa ang mga letra (tulad ng FBI o CPU), mas tumpak itong tawaging initialism.
+ * Anathema
+   * Definition: Isang tao, bagay, o ideya na labis na kinamumuhian, iniiwasan, o itinatakwil.
+   * Paliwanag: Dati itong ginagamit bilang pormal na sumpa o pagtitiwalag sa simbahan. Sa modernong usapan, kapag sinabi mong "Ang korapsyon ay anathema sa magandang pamamahala," ibig sabihin ay lubos itong salungat at hindi katanggap-tanggap.
+ * Antiquity
+   * Definition: Ang sinaunang panahon ng kasaysayan ng tao, lalo na bago ang Middle Ages, kabilang ang sibilisasyon ng Greece, Rome, at Egypt.
+   * Paliwanag: Ginagamit din ang plural na antiquities para tukuyin ang mga sinaunang bagay, estatwa, o barya na nagmula sa napakatandang panahon na iyon.
+ * Auspice
+   * Definition: Proteksyon, suporta, o patnubay mula sa isang tao, organisasyon, o awtoridad (madalas gamitin sa pariralang "under the auspices of").
+   * Paliwanag: Halimbawa, kung ang isang tournament ay ginanap "under the auspices of the local government," ibig sabihin ay suportado, kinikilala, at pinamamahalaan ito sa ilalim ng proteksyon o awtoridad ng lokal na pamahalaan.
+Business & Economics
+ * Acquisition
+   * Definition: Ang proseso ng pagbili o pagkuha ng isang kompanya sa kontrol o pagmamay-ari ng isa pang kompanya (o ng isang asset).
+   * Paliwanag: Madalas itong marinig sa balitang pangnegosyo (halimbawa, nang bilhin ng Facebook/Meta ang Instagram at WhatsApp). Iba ito sa merger kung saan dalawang kompanya ang nagsasanib bilang pantay na bagong kompanya.
+ * Affiliate
+   * Definition: Isang tao o kompanya na opisyal na konektado o nakipagtulungan sa isang mas malaking organisasyon o brand.
+   * Paliwanag: Pamilyar ito sa affiliate marketing sa TikTok o Shopee: nagpo-promote ka ng produkto gamit ang sarili mong link, at kapag may bumili sa link mo, binibigyan ka ng komisyon ng seller.
+Gusto mo pa bang magpatuloy sa letrang A o lumipat na tayo sa letrang B?
+
+Narito ang ika-labintatlong batch ng mga Wikipedia terminology sa letrang A (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Biology & Electrical
+ * Amber
+   * Definition: Nanigas at naging fossil na dagta (resin) mula sa mga sinaunang puno na kadalasang may ginintuan o kulay-kahel na kintab.
+   * Paliwanag: Sikat ito dahil minsan ay nakukulong at napreserba sa loob nito ang mga sinaunang insekto, dahon, o alikabok nang milyon-milyong taon (katulad ng pinagmulan ng dinosaur DNA sa pelikulang Jurassic Park).
+ * Amoeba
+   * Definition: Napakaliit at iisang-cell (single-celled) na organismong nabubuhay sa tubig na kayang magbago ng hugis gamit ang mga galaw ng bahagi nito na tinatawag na pseudopods.
+   * Paliwanag: Makikita lang ito sa ilalim ng microscope. Gumagalaw ito at "nilalamon" ang pagkain sa pamamagitan ng pagbalot sa maliliit na bacteria gamit ang malambot at nagbabago-bagong katawan nito.
+ * Ampacity
+   * Definition: Ang pinakamataas na dami ng kuryente (amperes) na kayang dalhin ng isang wire o cable nang hindi sobrang umiinit o natutunaw ang insulation nito.
+   * Paliwanag: Kaya magkaiba ang kapal ng wire ng ilaw at ng aircon—mas mataas ang ampacity ng makapal na wire. Kung magkakabit ka ng malakas na appliance sa manipis na extension wire na mababa ang ampacity, pwedeng mag-overheat ito at magsimula ng sunog.
+ * Anemone
+   * Definition: Tumutukoy sa isang klase ng hayop sa dagat (sea anemone) na kamukha ng bulaklak pero malapit na kamag-anak ng dikya (jellyfish) at korales.
+   * Paliwanag: Kahit mukhang halaman sa ilalim ng dagat, isa itong carnivorous na hayop na may mga galamay na nakakakuryente o nakakatusok ng maliliit na isda—pero paboritong tirahan ito ng clownfish (tulad ni Nemo) dahil immune sila sa kamandag nito.
+ * Angiosperm
+   * Definition: Pinakamalaking grupo ng mga halaman na namumulaklak at gumagawa ng mga buto na nakapaloob sa loob ng isang prutas.
+   * Paliwanag: Halos lahat ng kilala nating puno at halaman sa paligid—mula sa mangga, palay, kamatis, at rosas—ay angiosperm. Ito ang kabaligtaran ng gymnosperm (tulad ng pine tree) na walang bulaklak at prutas.
+ * Atrophy
+   * Definition: Ang unti-unting pagliit, paghina, o pagkapayat ng isang kalamnan (muscle) o bahagi ng katawan dahil sa kawalan ng gamit, sakit, o kakulangan sa sustansya.
+   * Paliwanag: Halimbawa, kapag na-cast o nakasemento ang nabaling binti mo nang ilang buwan at hindi mo naigagalaw, mapapansin mong pumapayat at humihina ang kalamnan sa binting iyon—iyon ay muscle atrophy.
+Society, History & Belief
+ * Abolitionism
+   * Definition: Ang makasaysayang kilusang panlipunan at pampulitika na nanawagan at lumaban upang tuluyang ipagbawal at wakasan ang pang-aalipin (slavery).
+   * Paliwanag: Isa ito sa pinakamahalagang kilusan sa karapatang pantao noong ika-18 at ika-19 na siglo, na nagresulta sa pagpapalaya ng milyon-milyong alipin at pagpasa ng mga batas laban sa slave trade.
+ * Adage
+   * Definition: Isang lumang kasabihan o salawikain na matagal nang ginagamit dahil itinuturing itong naglalaman ng karaniwang katotohanan o aral.
+   * Paliwanag: Halimbawa nito ang "Better late than never" o "Practice makes perfect." Parang kapatid ito ng aphorism at proverb, pero mas binibigyang-diin sa adage na subok na ito ng panahon.
+ * Aftermath
+   * Definition: Ang mga epekto, bunga, o kalagayan na naiwan pagkatapos ng isang malaki, masama, o nakagigimbal na pangyayari.
+   * Paliwanag: Madalas itong gamitin sa balita kapag pinag-uusapan ang pinsala at sitwasyon pagkatapos ng isang malakas na bagyo, lindol, o digmaan (halimbawa: "sa aftermath ng bagyo, libo-libo ang nawalan ng kuryente").
+ * Animism
+   * Definition: Paniniwala na ang lahat ng bagay sa kalikasan—tulad ng mga puno, bato, ilog, bundok, at hayop—ay may sariling espiritu o buhay na kaluluwa.
+   * Paliwanag: Ito ang sinaunang paniniwala ng maraming katutubong kultura sa buong mundo, kabilang ang mga sinaunang Pilipino bago dumating ang mga Espanyol (halimbawa, ang paggalang sa mga diwata at anito sa kagubatan at ilog).
+Law & Governance
+ * Amendment
+   * Definition: Pormal na pagbabago, pagdaragdag, o pagwawasto na ginagawa sa isang nakasulat na batas, konstitusyon, o legal na kontrata.
+   * Paliwanag: Dahil nagbabago ang panahon, inaayos din ng gobyerno ang mga lumang batas gamit ang amendment para manatili itong makabuluhan at patas—gaya ng mga sikat na Amendments sa Konstitusyon ng Estados Unidos.
+ * Arson
+   * Definition: Krimen ng sinasadya at ilegal na pagsunog sa ari-arian, gusali, bahay, o kagubatan ng iba (o kahit sariling ari-arian para makapanloko sa insurance).
+   * Paliwanag: Hindi ito aksidenteng sunog dahil sa short circuit o nakalimutang kalan; para maging arson, kailangang patunayan na talagang binalak at sinadya itong silaban.
+Gusto mo pa bang magpatuloy sa letrang A o lumipat na tayo sa letrang B?

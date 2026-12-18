@@ -1,0 +1,2078 @@
+[
+ {
+  "term": "Adaptation",
+  "cat": "s",
+  "emoji": "🌵☀️🦎",
+  "def": "Proseso ng pagbabago ng katangian o pag-uugali ng isang buhay na organismo upang mas umangkop sa kanyang kapaligiran.",
+  "pal": "Sa paglipas ng panahon, nag-a-adjust ang mga hayop at halaman para mabuhay. Halimbawa, ang mga cactus sa disyerto ay may makakapal na tangkay para mag-imbak ng tubig at mga tinik imbes na dahon para hindi matuyuan sa sobrang init.",
+  "img": {
+   "pic": "adaptation.jpg",
+   "file": "File:Carnegiea gigantea in Saguaro National Park near Tucson, Arizona during November (58).jpg",
+   "author": "WClarke",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson,_Arizona_during_November_(58).jpg"
+  }
+ },
+ {
+  "term": "Algorithm",
+  "cat": "s",
+  "emoji": "📋➡️💻",
+  "def": "Sunod-sunod at tiyak na hakbang o panuntunan na ginagamit upang malutas ang isang problema o makagawa ng kalkulasyon.",
+  "pal": "Parang recipe sa pagluluto—may step 1, step 2, hanggang sa matapos. Sa teknolohiya, ito ang sinusunod ng mga app tulad ng TikTok o YouTube para hulaan kung anong video ang susunod mong gustong panoorin base sa mga dati mong pinanood.",
+  "img": {
+   "pic": "algorithm.jpg",
+   "file": "File:GCD through successive subtractions.svg",
+   "author": "Arthur Baelde",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GCD_through_successive_subtractions.svg"
+  }
+ },
+ {
+  "term": "Antibiotic",
+  "cat": "s",
+  "emoji": "💊🦠🚫",
+  "def": "Uri ng gamot na idinisenyo upang patayin o pigilan ang pagdami ng bacteria sa katawan.",
+  "pal": "Ginagamit ito kapag may bacterial infection tulad ng UTI o pulmonya. Mahalagang tandaan na hindi ito gumagana sa mga virus tulad ng simpleng sipon o trangkaso, kaya hindi dapat umiinom nito nang walang reseta.",
+  "img": {
+   "pic": "antibiotic.jpg",
+   "file": "File:Staphylococcus aureus (AB Test).jpg",
+   "author": "CDC / Provider: Don Stalons",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_(AB_Test).jpg"
+  }
+ },
+ {
+  "term": "Artificial Intelligence (AI)",
+  "cat": "s",
+  "emoji": "🤖🧠💬",
+  "def": "Sangay ng computer science na gumagawa ng mga sistemang kayang magsagawa ng mga gawaing karaniwang nangangailangan ng talino ng tao.",
+  "pal": "Tinuturuan ang computer na matuto mula sa maraming data para makaintindi ng wika, makakilala ng mukha sa litrato, o makapagbigay ng sagot—gaya ng mga voice assistant, spam filter sa email, at chatbot.",
+  "img": {
+   "pic": "artificial-intelligence.jpg",
+   "file": "File:Honda ASIMO (ver. 2011) 2011 Tokyo Motor Show.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Honda_ASIMO_(ver._2011)_2011_Tokyo_Motor_Show.jpg"
+  }
+ },
+ {
+  "term": "Atmosphere",
+  "cat": "s",
+  "emoji": "🌍☁️🛡️",
+  "def": "Ang patong o layer ng mga gas na bumabalot sa isang planeta o iba pang celestial body dahil sa gravity.",
+  "pal": "Ito ang nagsisilbing \"kumot\" ng Earth. Bukod sa pagbibigay ng oxygen na hinihinga natin, sinasala nito ang matinding init at radiation mula sa araw para hindi tayo masunog at manatiling sakto ang temperatura ng mundo.",
+  "img": {
+   "pic": "atmosphere.jpg",
+   "file": "File:Top of Atmosphere.jpg",
+   "author": "NASA Earth Observatory",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Top_of_Atmosphere.jpg"
+  }
+ },
+ {
+  "term": "Atom",
+  "cat": "s",
+  "emoji": "⚛️🧱",
+  "def": "Ang pinakamaliit na yunit ng ordinaryong matter na nagtataglay pa rin ng kemikal na katangian ng isang element.",
+  "pal": "Lahat ng nakikita at nahahawakan mo—mula sa tubig hanggang sa bakal at katawan ng tao—ay gawa sa bilyon-bilyong atom. Kung ikukumpara sa Lego, ang atom ang pinakamaliit na piraso na bumubuo sa lahat ng bagay.",
+  "img": {
+   "pic": "atom.jpg",
+   "file": "File:Helium atom QM.svg",
+   "author": "User:Yzmo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Helium_atom_QM.svg"
+  }
+ },
+ {
+  "term": "Anthropology",
+  "cat": "c",
+  "emoji": "🧑‍🤝‍🧑🌏🍲",
+  "def": "Siyentipikong pag-aaral sa sangkatauhan, kabilang ang ebolusyon, kultura, wika, at panlipunang pamumuhay ng tao.",
+  "pal": "Pinag-aaralan dito kung bakit magkakaiba ang kaugalian ng mga tao sa iba't ibang panig ng mundo—mula sa pagkain, paniniwala, hanggang sa kung paano sila nakikitungo sa pamilya at komunidad.",
+  "img": {
+   "pic": "anthropology.jpg",
+   "file": "File:Bronislawmalinowski.jpg",
+   "author": "Unknown",
+   "license": "No restrictions",
+   "source": "https://commons.wikimedia.org/wiki/File:Bronislawmalinowski.jpg"
+  }
+ },
+ {
+  "term": "Archaeology",
+  "cat": "c",
+  "emoji": "⛏️🏺🦴",
+  "def": "Pag-aaral sa nakaraan at sinaunang kultura ng tao sa pamamagitan ng paghukay at pagsusuri ng mga naiwang pisikal na bagay (artifacts).",
+  "pal": "Parang mga detective ng kasaysayan ang mga archaeologist. Humuhukay sila ng mga lumang palayok, kasangkapan, buto, at guho ng gusali upang malaman kung paano namuhay ang mga tao libo-libong taon na ang nakalipas kahit walang nakasulat na libro tungkol dito.",
+  "img": {
+   "pic": "archaeology.jpg",
+   "file": "File:Dolina-Pano-3 (cropped).jpg",
+   "author": "Mario Modesto Mata",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dolina-Pano-3_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Algebra",
+  "cat": "p",
+  "emoji": "✖️➕❓",
+  "def": "Sangay ng matematika na gumagamit ng mga letra at simbolo upang kumatawan sa mga numero at halaga sa mga formula at equation.",
+  "pal": "Imbes na puro numero lang ang kinukuwenta, gumagamit ito ng mga letra tulad ng x para hanapin ang nawawalang halaga. Halimbawa, kung may ₱500 ka at gumastos ka ng x pero may natira pang ₱150, tinutulungan ka ng algebra na mahanap agad na ₱350 ang nagastos mo.",
+  "img": {
+   "pic": "algebra.jpg",
+   "file": "File:Roots of a quadratic function via the quadratic formula.png",
+   "author": "Jacob Rus",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Roots_of_a_quadratic_function_via_the_quadratic_formula.png"
+  }
+ },
+ {
+  "term": "Anarchy",
+  "cat": "p",
+  "emoji": "🏛️❌🔥",
+  "def": "Kalagayan ng isang lipunan kung saan walang kinikilalang gobyerno, pinuno, o pormal na awtoridad na nagpapatupad ng batas.",
+  "pal": "Sa ganitong sitwasyon, walang sentral na pamahalaan na namamahala sa pulisya, korte, o pambansang patakaran. Madalas itong iniuugnay sa kaguluhan, bagaman sa pilosopiya ay may mga naniniwala ring kaya ng mga taong magtulungan nang kusa nang walang gobyerno.",
+  "img": {
+   "pic": "anarchy.jpg",
+   "file": "File:Battle strike 1934.jpg",
+   "author": "Photographer not credited",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Battle_strike_1934.jpg"
+  }
+ },
+ {
+  "term": "Asset",
+  "cat": "p",
+  "emoji": "🏠💰📈",
+  "def": "Anumang bagay o pag-aari na may halagang pang-ekonomiya at inaasahang magbibigay ng pakinabang o kita sa hinaharap.",
+  "pal": "Sa madaling salita, ito ang mga bagay na nagpapasok ng pera o may maibebentang halaga. Halimbawa, ang lupang pinapaupahan, kagamitan sa negosyo, o perang nakalagay sa bangko ay mga asset; kabaligtaran ito ng liability (utang o gastusin).",
+  "img": {
+   "pic": "asset.jpg",
+   "file": "File:Gold bullion 2.jpg",
+   "author": "Szaaman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg"
+  }
+ },
+ {
+  "term": "Autonomy",
+  "cat": "p",
+  "emoji": "🗽🔑🏝️",
+  "def": "Karapatan o kakayahan ng isang tao, grupo, o rehiyon na pamahalaan at pagdesisyunan ang sarili nito nang malaya mula sa kontrol ng iba.",
+  "pal": "Kapag may autonomy ang isang lugar o organisasyon, sila ang nagtatakda ng sarili nilang patakaran at badyet nang hindi na kailangang humingi ng pahintulot sa mas mataas na pinuno sa bawat galaw nila.",
+  "img": {
+   "pic": "autonomy.jpg",
+   "file": "File:Marawi Grand Mosque top view (Disalongan Street, Marawi, Lanao Del Sur; 10-14-2023).jpg",
+   "author": "Patrickroque01",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marawi_Grand_Mosque_top_view_(Disalongan_Street,_Marawi,_Lanao_Del_Sur;_10-14-2023).jpg"
+  }
+ },
+ {
+  "term": "Acceleration",
+  "cat": "s",
+  "emoji": "🚗💨⏩",
+  "def": "Ang sukat ng bilis ng pagbabago ng velocity (tulin at direksyon) ng isang bagay sa loob ng isang takdang oras.",
+  "pal": "Hindi lang ito basta \"mabilis\"—ito ay ang pagbilis o pagbagal ng galaw. Halimbawa, kapag nakasakay ka sa kotse at biglang tinapakan ng driver ang silinyador mula 20 km/h papuntang 60 km/h, ramdam mo ang pagdiin ng likod mo sa upuan dahil sa acceleration.",
+  "img": {
+   "pic": "acceleration.jpg",
+   "file": "File:Maryland_Army_National_Guard_(3290671976).jpg",
+   "author": "The National Guard",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Maryland_Army_National_Guard_(3290671976).jpg"
+  }
+ },
+ {
+  "term": "Acoustics",
+  "cat": "s",
+  "emoji": "🔊🎵🎭",
+  "def": "Sangay ng physics na nakatuon sa pag-aaral ng mga mechanical wave sa gas, likido, at solid, kabilang ang tunog at vibration.",
+  "pal": "Ito ang dahilan kung bakit malinaw ang boses sa loob ng sinehan o recording studio pero maalingawngaw sa loob ng walang lamang kwarto. Ginagamit ang acoustics sa pagdidisenyo ng mga speaker, instrumento, at mga gusali para makontrol ang tunog.",
+  "img": {
+   "pic": "acoustics.jpg",
+   "file": "File:AugustRecordingSonJarochoWikiLearning020.jpg",
+   "author": "Thelmadatter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AugustRecordingSonJarochoWikiLearning020.jpg"
+  }
+ },
+ {
+  "term": "Aerodynamics",
+  "cat": "s",
+  "emoji": "✈️🌬️🏎️",
+  "def": "Pag-aaral sa paggalaw ng hangin at kung paano ito nakikipag-ugnayan sa mga solidong bagay na dumadaan dito.",
+  "pal": "Kaya patulis ang unahan ng eroplano at racing car ay para madaling \"hiwain\" ang hangin at hindi sila mapabagal ng air resistance. Kung mas aerodynamic ang isang sasakyan, mas mabilis ito at mas matipid sa gasolina.",
+  "img": {
+   "pic": "aerodynamics.jpg",
+   "file": "File:Airplane vortex edit.jpg",
+   "author": "NASA Langley Research Center (NASA-LaRC), Edited by Fir0002",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg"
+  }
+ },
+ {
+  "term": "Allergy",
+  "cat": "s",
+  "emoji": "🤧🥜🦐",
+  "def": "Sobrang reaksyon ng immune system ng katawan laban sa isang karaniwang hindi nakakapinsalang bagay (allergen).",
+  "pal": "Nagkakamali ang katawan sa pag-aakala na kalaban ang alikabok, pollen, o pagkain tulad ng hipon at mani. Bilang depensa, naglalabas ito ng kemikal na nagdudulot ng pagbahing, pangangati, pantal, o hirap sa paghinga.",
+  "img": {
+   "pic": "allergy.jpg",
+   "file": "File:Hives2010.JPG",
+   "author": "James Heilman, MD",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hives2010.JPG"
+  }
+ },
+ {
+  "term": "API (Application Programming Interface)",
+  "cat": "s",
+  "emoji": "📱🤵🍽️",
+  "def": "Set ng mga panuntunan at protocol na nagbibigay-daan sa magkaibang software application upang makapag-usap at makapagpalitan ng data.",
+  "pal": "Parang waiter sa restaurant ang API. Ikaw (ang app) ang nagbibigay ng order, ang API ang nagdadala ng request sa kusina (ang server), at ibinabalik nito sa'yo ang pagkain (ang data)—halimbawa, kapag ginagamit ng isang delivery app ang Google Maps para ipakita kung nasaan na ang rider mo.",
+  "img": {
+   "pic": "api.jpg",
+   "file": "File:20261024 API.svg",
+   "author": "RCraig09",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20261024_API.svg"
+  }
+ },
+ {
+  "term": "Astrophysics",
+  "cat": "s",
+  "emoji": "🌌🕳️☀️",
+  "def": "Sangay ng space science na gumagamit ng mga batas ng physics at chemistry upang ipaliwanag ang pagkabuo, pag-iral, at pagkamatay ng mga bagay sa kalawakan.",
+  "pal": "Kung ang astronomy ay nagmamasid at nagtatala kung nasaan ang mga bituin at planeta, ang astrophysics naman ang sumasagot sa tanong na \"bakit\" at \"paano\"—gaya ng kung paano nabubuo ang black hole o bakit umiinit ang araw.",
+  "img": {
+   "pic": "astrophysics.jpg",
+   "file": "File:Black_hole_-_Messier_87_crop_max_res.jpg",
+   "author": "Event Horizon Telescope, uploader cropped and converted TIF to JPG",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+  }
+ },
+ {
+  "term": "Aesthetics",
+  "cat": "c",
+  "emoji": "🎨🖼️✨",
+  "def": "Sangay ng pilosopiya na tumatalakay sa kalikasan ng kagandahan, sining, at paghatol sa panlasa.",
+  "pal": "Pinag-aaralan nito kung ano ang nagpapaganda sa isang painting, musika, pelikula, o disenyo ng bahay. Sa modernong gamit sa social media, madalas itong tumutukoy sa isang partikular na visual theme o \"vibe\" ng mga litrato o kwarto.",
+  "img": {
+   "pic": "aesthetics.jpg",
+   "file": "File:VanGogh-starry night ballance1.jpg",
+   "author": "Vincent van Gogh",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+  }
+ },
+ {
+  "term": "Agriculture",
+  "cat": "c",
+  "emoji": "🌾🚜🐄",
+  "def": "Ang sistematikong pagtatanim ng mga pananim at pagpaparami ng mga hayop upang makalikha ng pagkain, tela, at iba pang hilaw na materyales.",
+  "pal": "Ito ang pundasyon ng kabihasnan ng tao. Dahil natutong magtanim ng palay, gulay, at mag-alaga ng manok at baka ang mga sinaunang tao imbes na mangaso lang araw-araw, nakapagtayo sila ng mga permanenteng bayan at lungsod.",
+  "img": {
+   "pic": "agriculture.jpg",
+   "file": "File:PivotWithDrops.JPG",
+   "author": "Laura Wilson farm , USDA Natural Resources Conservation Service",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG"
+  }
+ },
+ {
+  "term": "Allegory",
+  "cat": "c",
+  "emoji": "🐷📖🎭",
+  "def": "Isang akda, tula, o sining na may nakatagong kahulugan sa likod ng literal na kuwento, na karaniwang tumatalakay sa moralidad o politika.",
+  "pal": "Sa ibabaw, parang simpleng kuwento lang ito (halimbawa, kuwento tungkol sa mga hayop sa bukid), pero sa totoo lang ay sumisimbolo pala ang bawat karakter sa mga totoong politiko o pangyayari sa lipunan.",
+  "img": {
+   "pic": "allegory.jpg",
+   "file": "File:Platon Cave Sanraedam 1604.jpg",
+   "author": "Jan Saenredam / After Cornelis van Haarlem",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg"
+  }
+ },
+ {
+  "term": "Altruism",
+  "cat": "c",
+  "emoji": "🤲❤️🎁",
+  "def": "Paniniwala at pagkilos kung saan inuuna ang kapakanan at kabutihan ng iba nang walang inaasahang kapalit.",
+  "pal": "Halimbawa nito ang pagbibigay ng donasyon nang hindi nagpapakilala o pagtulong sa estranghero kahit walang makakakita o magbibigay ng reward sa'yo—ginagawa ito dahil lang sa malasakit.",
+  "img": {
+   "pic": "altruism.jpg",
+   "file": "File:Belisaire demandant l'aumone Jacques-Louis David.jpg",
+   "author": "Jacques-Louis David",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Belisaire_demandant_l%27aumone_Jacques-Louis_David.jpg"
+  }
+ },
+ {
+  "term": "Arbitration",
+  "cat": "p",
+  "emoji": "🧑‍⚖️🤝⚖️",
+  "def": "Alternatibong paraan ng paglutas ng alitan sa labas ng korte kung saan isang neutral na ikatlong partido ang nagpapasya matapos marinig ang parehong panig.",
+  "pal": "Imbes na magdemanda sa korte na kadalasang matagal at magastos, pumapayag ang dalawang nag-aaway na kompanya o tao na kumuha ng isang eksperto (arbitrator) na magdedesisyon kung sino ang tama, at susundin nila ang hatol nito.",
+  "img": {
+   "pic": "arbitration.jpg",
+   "file": "File:CourtGavel.JPG",
+   "author": "Jonathunder",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG"
+  }
+ },
+ {
+  "term": "Austerity",
+  "cat": "p",
+  "emoji": "✂️💸🏛️",
+  "def": "Set ng mga patakarang pang-ekonomiya na ipinapatupad ng gobyerno upang bawasan ang paggastos ng estado at kontrolin ang lumalaking utang ng bansa.",
+  "pal": "Parang pagtitipid ng pamilya kapag baon sa utang: binabawasan ng gobyerno ang budget sa mga proyekto o benepisyo at minsan ay nagtataas ng buwis para makabayad sa utang, kahit na madalas itong magpabagal sa paglago ng ekonomiya sa simula.",
+  "img": {
+   "pic": "austerity.jpg",
+   "file": "File:2010-2011 Greek protests collage.png",
+   "author": "Philly boy92",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-2011_Greek_protests_collage.png"
+  }
+ },
+ {
+  "term": "Absolute Zero",
+  "cat": "s",
+  "emoji": "🥶🌡️❄️",
+  "def": "Ang pinakamababang posibleng temperatura sa uniberso (-273.15 °C o 0 Kelvin), kung saan halos humihinto na ang galaw ng mga atom.",
+  "pal": "Kapag mainit ang isang bagay, mabilis ang paggalaw ng mga atom sa loob nito; kapag malamig, bumabagal sila. Sa absolute zero, wala nang kahit anong init na matitira kaya hindi na kayang palamigin pa ang isang bagay nang higit doon.",
+  "img": {
+   "pic": "absolute-zero.jpg",
+   "file": "File:CelsiusKelvin.svg",
+   "author": "Celsius_kelvin_estandar_1954.png: Homo logos derivative work: kismalac",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CelsiusKelvin.svg"
+  }
+ },
+ {
+  "term": "Acid",
+  "cat": "s",
+  "emoji": "🍋🧪⚠️",
+  "def": "Kemikal na naglalabas ng hydrogen ions kapag natunaw sa tubig at may pH level na mas mababa sa 7.",
+  "pal": "Kilala ang mga mahihinang acid sa maasim nilang lasa, gaya ng kalamansi (citric acid) at suka (acetic acid). Ang mga matatapang na acid naman sa laboratoryo o baterya ng sasakyan ay kayang makasunog ng balat at tumunaw ng metal.",
+  "img": {
+   "pic": "acid.jpg",
+   "file": "File:Zn reaction with HCl.JPG",
+   "author": "Chemicalinterest",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Zn_reaction_with_HCl.JPG"
+  }
+ },
+ {
+  "term": "Alloy",
+  "cat": "s",
+  "emoji": "🔩🔥🏗️",
+  "def": "Isang metal na nabuo sa pamamagitan ng paghahalo ng dalawa o higit pang kemikal na element, kung saan kahit isa ay metal.",
+  "pal": "Minsan masyadong malambot o madaling kalawangin ang purong metal. Kaya pinaghahalo ito—halimbawa, hinahalo ang iron at carbon para makagawa ng steel na mas matibay para sa mga gusali, o copper at tin para makagawa ng bronze.",
+  "img": {
+   "pic": "alloy.jpg",
+   "file": "File:Alloy and metal samples - Beryllium-Copper, Inconel, Steel, Titanium, Aluminum, Magnesium.jpg",
+   "author": "Bill Abbott",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alloy_and_metal_samples_-_Beryllium-Copper,_Inconel,_Steel,_Titanium,_Aluminum,_Magnesium.jpg"
+  }
+ },
+ {
+  "term": "Alternating Current (AC)",
+  "cat": "s",
+  "emoji": "⚡🔌🔁",
+  "def": "Uri ng daloy ng kuryente na regular at paulit-ulit na nagpapalit ng direksyon sa loob ng isang circuit.",
+  "pal": "Ito ang kuryenteng galing sa poste at pumapasok sa mga saksakan ng bahay natin. Pinili ito para sa mga power grid dahil madali nitong naililipat ang kuryente sa malalayong lugar nang hindi nawawala ang maraming enerhiya, kumpara sa Direct Current (DC) ng mga baterya.",
+  "img": {
+   "pic": "alternating-current.jpg",
+   "file": "File:500kV_3-Phase_Transmission_Lines.png",
+   "author": "Varistor60",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png"
+  }
+ },
+ {
+  "term": "Amplitude",
+  "cat": "s",
+  "emoji": "🌊📏🔊",
+  "def": "Ang pinakamataas na distansya o lakas ng isang wave (alon) mula sa kanyang gitnang posisyon (equilibrium).",
+  "pal": "Kung titingnan mo ang alon sa dagat, ang amplitude ang taas ng alon mula sa patag na tubig. Sa tunog naman, ito ang nagtatakda kung gaano kalakas o kahina ang naririnig mo—mas mataas ang amplitude, mas malakas ang volume.",
+  "img": {
+   "pic": "amplitude.jpg",
+   "file": "File:Porto Covo Outubro 2014-3.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Porto_Covo_Outubro_2014-3.jpg"
+  }
+ },
+ {
+  "term": "Anemia",
+  "cat": "s",
+  "emoji": "🩸😵‍💫🥱",
+  "def": "Kondisyon sa medisina kung saan kulang ang malulusog na red blood cells o hemoglobin sa dugo upang magdala ng sapat na oxygen sa katawan.",
+  "pal": "Dahil kulang sa oxygen ang mga kalamnan at utak, madaling mapagod, mahilo, o mamutla ang taong may anemia. Kadalasan itong sanhi ng kakulangan sa iron sa pagkain o sobrang pagkawala ng dugo.",
+  "img": {
+   "pic": "anemia.jpg",
+   "file": "File:Iron deficiency anemia blood film.jpg",
+   "author": "Dr Graham Beards",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iron_deficiency_anemia_blood_film.jpg"
+  }
+ },
+ {
+  "term": "Aboriginal",
+  "cat": "c",
+  "emoji": "🪃🦘🏜️",
+  "def": "Tumutukoy sa mga pinakaunang katutubong tao, hayop, o halaman na orihinal na nagmula at nanirahan sa isang partikular na rehiyon.",
+  "pal": "Madalas itong gamitin para tukuyin ang mga katutubong grupo na naroon na sa isang lupain libo-libong taon bago pa dumating ang mga dayuhang mananakop, tulad ng mga Aboriginal Australians.",
+  "img": {
+   "pic": "aboriginal.jpg",
+   "file": "File:Australian Aboriginal Flag.svg",
+   "author": "Original: Harold Thomas; Vectorization: Trisreed",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg"
+  }
+ },
+ {
+  "term": "Acculturation",
+  "cat": "c",
+  "emoji": "✈️🍛🌍",
+  "def": "Proseso ng pagbabago sa kultura at sikolohiya ng isang tao o grupo bunga ng matagalang pakikipag-ugnayan sa ibang kultura.",
+  "pal": "Kapag ang isang Pilipino ay lumipat sa ibang bansa, natututo siyang magsalita ng wika nila at sumabay sa mga kaugalian doon, pero pinapanatili pa rin niya ang pagiging Pilipino sa bahay (tulad ng pagkain ng adobo o pagmamano).",
+  "img": {
+   "pic": "acculturation.jpg",
+   "file": "File:Map of the Filipino Diaspora in the World.svg",
+   "author": "Allice Hunter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Filipino_Diaspora_in_the_World.svg"
+  }
+ },
+ {
+  "term": "Agnosticism",
+  "cat": "c",
+  "emoji": "🤷❓🙏",
+  "def": "Pilosopikal na pananaw na ang pag-iral ng Diyos o ng mga bagay na supernatural ay kasalukuyang hindi alam o imposibleng mapatunayan ng kaalaman ng tao.",
+  "pal": "Ang isang agnostic ay hindi nagsasabing \"May Diyos\" at hindi rin nagsasabing \"Walang Diyos.\" Sa halip, inaamin niyang kulang ang ebidensya ng tao para masagot ito nang may 100% katiyakan.",
+  "img": {
+   "pic": "agnosticism.jpg",
+   "file": "File:Thomas Henry Huxley. Photograph by Lock & Whitfield. Wellcome V0026596.jpg",
+   "author": "Unknown",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thomas_Henry_Huxley._Photograph_by_Lock_%26_Whitfield._Wellcome_V0026596.jpg"
+  }
+ },
+ {
+  "term": "Atheism",
+  "cat": "c",
+  "emoji": "🚫🙏🔬",
+  "def": "Ang kawalan ng paniniwala o ang pagtanggi sa paniniwalang mayroong Diyos o mga diyos.",
+  "pal": "Kabaligtaran ito ng theism (paniniwala sa Diyos). Ang mga atheist ay karaniwang nakabase sa siyentipikong ebidensya at lohika, at hindi naniniwala sa anumang supernatural na lumikha.",
+  "img": {
+   "pic": "atheism.jpg",
+   "file": "File:Atheist Bus Campaign Citaro.jpg",
+   "author": "Dan Etherington from London, UK",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Atheist_Bus_Campaign_Citaro.jpg"
+  }
+ },
+ {
+  "term": "Amnesty",
+  "cat": "p",
+  "emoji": "🕊️📜🔓",
+  "def": "Opisyal na aksyon ng gobyerno na nagpapawalang-bisa sa parusa o kasalanan ng isang grupo ng mga tao, karaniwang para sa mga paglabag na may kinalaman sa politika.",
+  "pal": "Ginagamit ito ng estado upang magkaroon ng kapayapaan o pagkakaisa. Halimbawa, nagbibigay ng amnesty ang presidente sa mga rebeldeng sumusuko at nagbabalik-loob sa gobyerno para makapagsimula sila ng bagong buhay nang hindi nakukulong.",
+  "img": {
+   "pic": "amnesty.jpg",
+   "file": "File:White Doves at the Blue Mosque (5778806606).jpg",
+   "author": "Peretz Partensky from San Francisco, USA",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_Doves_at_the_Blue_Mosque_(5778806606).jpg"
+  }
+ },
+ {
+  "term": "Antitrust",
+  "cat": "p",
+  "emoji": "🏢🚫👑",
+  "def": "Koleksyon ng mga batas na idinisenyo upang hadlangan ang hindi patas na gawain sa negosyo, tulad ng monopoly at pag-uusap sa presyo (price-fixing).",
+  "pal": "Pinoprotektahan ng batas na ito ang mga mamimili. Kung pinapayagan ang iisang kompanya lang na kontrolin ang lahat ng internet o kuryente sa buong bansa, maaari nilang itaas ang presyo kahit gusto nila; pinipigilan ito ng antitrust laws para manatiling patas ang labanan ng mga negosyo.",
+  "img": {
+   "pic": "antitrust.jpg",
+   "file": "File:Standard oil octopus loc color.jpg",
+   "author": "Udo Keppler",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg"
+  }
+ },
+ {
+  "term": "Absorption",
+  "cat": "s",
+  "emoji": "🧽💧☀️",
+  "def": "Proseso sa pisika, kimika, o biyolohiya kung saan sinisipsip o kinukuha ng isang bagay ang enerhiya, likido, o sustansya mula sa labas.",
+  "pal": "Katulad ito ng espongha na sumisipsip ng tubig. Sa katawan ng tao, nangyayari ang absorption sa bituka kapag sinisipsip nito ang mga bitamina at sustansya mula sa kinain natin papunta sa dugo; sa liwanag naman, kaya mainit isuot ang itim na damit sa arawan ay dahil mas maraming init ang sinisipsip nito.",
+  "img": {
+   "pic": "absorption.jpg",
+   "file": "File:Éponge_type_3_(1).jpg",
+   "author": "Lionel Allorge",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg"
+  }
+ },
+ {
+  "term": "Alkali",
+  "cat": "s",
+  "emoji": "🧼🫧🧴",
+  "def": "Uri ng kemikal na base na natutunaw sa tubig, may pH level na mas mataas sa 7, at kayang i-neutralize ang acid.",
+  "pal": "Kabaligtaran ito ng acid. Madalas itong madulas sa pakiramdam at mapait ang lasa, gaya ng sabon, baking soda, at bleach. Ginagamit ang mga mahihinang alkali sa mga gamot na antacid para pawiin ang sobrang asim ng tiyan.",
+  "img": {
+   "pic": "alkali.jpg",
+   "file": "File:Handmade soap cropped and simplified.jpg",
+   "author": "Malene Thyssen, simplified by HLHJ",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg"
+  }
+ },
+ {
+  "term": "Amphibian",
+  "cat": "s",
+  "emoji": "🐸💧🌿",
+  "def": "Grupo ng mga cold-blooded na hayop na may gulugod (vertebrates) na kayang mabuhay pareho sa tubig at sa lupa.",
+  "pal": "Halimbawa nito ang mga palaka, toad, at salamander. Karaniwang nagsisimula sila sa tubig habang bata pa (tulad ng butete o tadpole na may hasang) at nagkakaroon ng baga para makahinga sa lupa paglaki nila.",
+  "img": {
+   "pic": "amphibian.jpg",
+   "file": "File:Litoria phyllochroa.JPG",
+   "author": "User:Froggydarb",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Litoria_phyllochroa.JPG"
+  }
+ },
+ {
+  "term": "Antioxidant",
+  "cat": "s",
+  "emoji": "🫐🍅🛡️",
+  "def": "Molekula o substansya na pumipigil o nagpapabagal sa oxidation, isang kemikal na reaksyon na nakakasira sa mga cell ng katawan.",
+  "pal": "Parang \"bodyguard\" ng mga cell ang antioxidants laban sa mga nakakasirang free radicals mula sa polusyon, stress, o usok. Makukuha ito sa mga makukulay na prutas at gulay tulad ng berries, kamatis, at green tea.",
+  "img": {
+   "pic": "antioxidant.jpg",
+   "file": "File:Blueberries.jpg",
+   "author": "The original Uploader was Oven Fresh at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg"
+  }
+ },
+ {
+  "term": "Asteroid",
+  "cat": "s",
+  "emoji": "☄️🪨🪐",
+  "def": "Maliit at mabatong bagay na umiikot sa araw, na mas maliit kaysa planeta at kadalasang matatagpuan sa pagitan ng Mars at Jupiter.",
+  "pal": "Ito ang mga natirang bato at alikabok noong nabubuo pa lang ang ating Solar System bilyon-bilyong taon na ang nakalipas. Hindi katulad ng kometa na gawa sa yelo at may buntot, ang asteroid ay purong bato o metal lang.",
+  "img": {
+   "pic": "asteroid.jpg",
+   "file": "File:243 ida crop.jpg",
+   "author": "243_ida.jpg: NASA/JPL derivative work: Chzz ►",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:243_ida_crop.jpg"
+  }
+ },
+ {
+  "term": "Augmented Reality (AR)",
+  "cat": "s",
+  "emoji": "📱👓🐉",
+  "def": "Teknolohiya na nagdaragdag ng mga digital na larawan, tunog, o impormasyon sa ibabaw ng totoong mundong nakikita sa camera o screen.",
+  "pal": "Hindi ito tulad ng Virtual Reality (VR) na nasa loob ka ng isang pekeng mundo; sa AR, nakikita mo pa rin ang totoong paligid mo pero may nadagdag na digital object. Halimbawa nito ang mga filter sa TikTok o Instagram, at ang larong Pokémon GO.",
+  "img": {
+   "pic": "augmented-reality.jpg",
+   "file": "File:Augmented Reality for eCommerce.jpg",
+   "author": "ChristinaC.",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Augmented_Reality_for_eCommerce.jpg"
+  }
+ },
+ {
+  "term": "Alchemy",
+  "cat": "c",
+  "emoji": "⚗️🪙🧙",
+  "def": "Sinaunang tradisyon ng pag-aaral sa kalikasan at pilosopiya na nagtangkang gawing ginto ang mga ordinaryong metal at makahanap ng lunas sa pagtanda.",
+  "pal": "Kahit hindi nagtagumpay ang mga alchemist na gawing ginto ang tingga (lead), ang mga eksperimento nila sa pagtunaw at paghahalo ng mga kemikal ang naging pundasyon at pinagmulan ng modernong chemistry.",
+  "img": {
+   "pic": "alchemy.jpg",
+   "file": "File:E-codices zbz-Ms-Rh-0172 044 max copy.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:E-codices_zbz-Ms-Rh-0172_044_max_copy.jpg"
+  }
+ },
+ {
+  "term": "Anachronism",
+  "cat": "c",
+  "emoji": "🤴⌚✈️",
+  "def": "Pagkakamali sa pagkakasunod-sunod ng panahon kung saan ang isang bagay, tao, o salita ay inilagay sa panahong hindi pa ito umiiral o lipas na.",
+  "pal": "Halimbawa, kung nanonood ka ng pelikula tungkol kay Jose Rizal noong 1890s pero may nakita kang naka-suot ng wristwatch o may dumaang eroplano sa background—iyon ay isang anachronism dahil wala pang ganoong teknolohiya noong panahong iyon.",
+  "img": {
+   "pic": "anachronism.jpg",
+   "file": "File:Cesare Gennari Orfeo.jpg",
+   "author": "Cesare Gennari",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cesare_Gennari_Orfeo.jpg"
+  }
+ },
+ {
+  "term": "Aristocracy",
+  "cat": "c",
+  "emoji": "👑🏰🎩",
+  "def": "Sistema ng pamamahala o uri ng lipunan kung saan ang kapangyarihan ay hawak ng isang maliit na grupo ng mga marangal, mayaman, o may dugong-bughaw na pamilya.",
+  "pal": "Sa ganitong lipunan, ipinapasa ang posisyon, titulo (tulad ng Duke o Lord), at yaman sa pamamagitan ng lahi o kapanganakan imbes na iboto ng mga ordinaryong mamamayan.",
+  "img": {
+   "pic": "aristocracy.jpg",
+   "file": "File:Henry Howard, 6th Duke of Norfolk.jpg",
+   "author": "John Michael Wright",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Henry_Howard,_6th_Duke_of_Norfolk.jpg"
+  }
+ },
+ {
+  "term": "Assimilation",
+  "cat": "c",
+  "emoji": "🫗☕🎨",
+  "def": "Proseso kung saan unti-unting tinatanggap ng isang minoryang grupo ang kultura, wika, at gawi ng mas malaking grupo hanggang sa mawala ang pagkakaiba nila.",
+  "pal": "Kung sa acculturation ay pinapanatili mo pa rin ang sarili mong kultura habang nakikisama sa iba, sa assimilation naman ay tuluyan nang natutunaw at napapalitan ang dati mong kultura ng kultura ng bagong lipunan.",
+  "img": {
+   "pic": "assimilation.jpg",
+   "file": "File:TheMeltingpot1.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:TheMeltingpot1.jpg"
+  }
+ },
+ {
+  "term": "Arbitrage",
+  "cat": "p",
+  "emoji": "🛒💱💵",
+  "def": "Estratehiya sa pananalapi kung saan sabay na binibili at ibinebenta ang parehong asset o produkto sa magkaibang merkado upang kumita sa pagkakaiba ng presyo.",
+  "pal": "Halimbawa, kung ang isang dolyar o stock ay mabibili ng ₱57.50 sa isang platform pero maibebenta agad ng ₱58.00 sa kabilang platform, ang ₱0.50 na kita nang walang malaking risk ay tinatawag na arbitrage.",
+  "img": {
+   "pic": "arbitrage.jpg",
+   "file": "File:Western_Union_Philippines.jpg",
+   "author": "w:en:User:FoxLad",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Western_Union_Philippines.jpg"
+  }
+ },
+ {
+  "term": "Audit",
+  "cat": "p",
+  "emoji": "🔍📒🧾",
+  "def": "Opisyal at masusing pagsusuri sa mga financial record, sistema, o proseso ng isang organisasyon upang matiyak na tama at tapat ito.",
+  "pal": "Ginagawa ito ng mga accountant o auditor para makita kung tugma ang nakasulat sa libro sa totoong perang pumasok at lumabas, at para mahuli kung may pagkakamali, nakawan, o paglabag sa batas.",
+  "img": {
+   "pic": "audit.jpg",
+   "file": "File:Audit.jpg",
+   "author": "KG Shreyas Thimmaiah",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Audit.jpg"
+  }
+ },
+ {
+  "term": "Analog",
+  "cat": "s",
+  "def": "Sistema ng pagtatala, pagpapadala, o pagpapakita ng impormasyon gamit ang tuloy-tuloy (continuous) na signal imbes na discrete na bilang na 0 at 1.",
+  "pal": "Kabaligtaran ito ng digital. Halimbawa nito ang lumang orasan na may umiikot na kamay, plaka ng musika (vinyl), at thermometer na may mercury—kumikilos o nagbabago ito nang tuloy-tuloy habang nagbabago ang oras, tunog, o temperatura.",
+  "img": {
+   "pic": "analog.jpg",
+   "file": "File:Vinilos distintos tamaños.jpg",
+   "author": "Banfield",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vinilos_distintos_tama%C3%B1os.jpg"
+  }
+ },
+ {
+  "term": "Anode",
+  "cat": "s",
+  "def": "Ang electrode kung saan pumapasok ang karaniwang kuryente (o lumalabas ang mga electron sa loob ng device) sa isang electrical component tulad ng baterya o LED.",
+  "pal": "Sa isang simpleng circuit o LED, may dalawang terminal: anode at cathode. Madaling tandaan na sa diode o LED, ang anode ang karaniwang positive (+) na paa (kadalasang mas mahaba) kung saan mo ikinakabit ang positive na wire para umilaw ito.",
+  "img": {
+   "pic": "anode.jpg",
+   "file": "File:Zinc anode 2.svg",
+   "author": "Original work:File:Zinc anode 2.png by User:MichelJullian (talk) Derivative work: KES47 (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zinc_anode_2.svg"
+  }
+ },
+ {
+  "term": "Antibody",
+  "cat": "s",
+  "def": "Espesyal na protina na ginagawa ng immune system upang makilala, kumapit, at neutralisahin ang mga dayuhang bagay tulad ng bacteria at virus.",
+  "pal": "Parang mga \"security guard\" o \"smart missile\" ito ng katawan. Kapag nagkasakit ka o nabakunahan, gumagawa ang katawan ng antibody na tanda ang mukha ng kalabang mikrobyo para kapag bumalik ito, madali na itong mapuksa.",
+  "img": {
+   "pic": "antibody.jpg",
+   "file": "File:Antibody.svg",
+   "author": "Fvasconcellos 19:03, 6 May 2007 (UTC)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Antibody.svg"
+  }
+ },
+ {
+  "term": "Antigen",
+  "cat": "s",
+  "def": "Anumang sangkap o mikrobyo mula sa labas (o loob ng katawan) na nagtutulak sa immune system na gumawa ng antibody bilang depensa.",
+  "pal": "Kung ang antibody ang guwardiya, ang antigen naman ang \"ID badge\" ng magnanakaw o kalaban. Ito ang bahagi ng virus, bacteria, o pollen na nakikita ng katawan bilang banta, kaya dito nagre-react ang immune system.",
+  "img": {
+   "pic": "antigen.jpg",
+   "file": "File:Coronavirus. SARS-CoV-2.png",
+   "author": "Alexey Solodovnikov (Idea, Producer, CG, Editor), Valeria Arkhipova (Scientific Сonsultant)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coronavirus._SARS-CoV-2.png"
+  }
+ },
+ {
+  "term": "Apoptosis",
+  "cat": "s",
+  "def": "Ang natural at nakaprogramang pagkamatay ng isang cell (programmed cell death) sa loob ng katawan ng isang buhay na organismo.",
+  "pal": "Hindi ito aksidente o pagkasira ng cell, kundi kusang \"pagpapaalam\" ng mga lumang cell o mga cell na may sira para hindi sila makasama at maging kanser. Nakakatulong ito para manatiling malusog at maayos ang mga tissue sa katawan natin.",
+  "img": {
+   "pic": "apoptosis.jpg",
+   "file": "File:Apoptosis DU145 cells mosaic.jpg",
+   "author": "Egelberg",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apoptosis_DU145_cells_mosaic.jpg"
+  }
+ },
+ {
+  "term": "Aurora",
+  "cat": "s",
+  "def": "Natural na palabas ng makukulay na ilaw sa kalangitan malapit sa North Pole (Aurora Borealis) o South Pole (Aurora Australis) dahil sa pagtama ng solar wind sa atmosphere.",
+  "pal": "Kapag nagpapadala ang araw ng mga charged particles papunta sa Earth, dinadala sila ng magnetic field ng planeta sa mga pole. Pagbangga nila sa oxygen at nitrogen sa taas ng hangin, nagkakaroon ng berdeng, kulay-rosas, o lilang liwanag sa gabi.",
+  "img": {
+   "pic": "aurora.jpg",
+   "file": "File:Aurora borealis over Eielson Air Force Base, Alaska.jpg",
+   "author": "United States Air Force photo by Senior Airman Joshua Strang",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+  }
+ },
+ {
+  "term": "Aphorism",
+  "cat": "c",
+  "def": "Maikli, malaman, at madalas matalinong pahayag o kasabihan na naglalaman ng isang pangkalahatang katotohanan o aral sa buhay.",
+  "pal": "Parang isang quote na madaling tandaan dahil diretso sa punto. Halimbawa nito ang \"Actions speak louder than words\" o \"If it ain't broke, don't fix it.\"",
+  "img": {
+   "pic": "aphorism.jpg",
+   "file": "File:Hippocrates.jpg",
+   "author": "Unidentified engraver",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hippocrates.jpg"
+  }
+ },
+ {
+  "term": "Archipelago",
+  "cat": "c",
+  "def": "Isang grupo o kadena ng mga isla na magkakalapit at matatagpuan sa iisang dagat o karagatan.",
+  "pal": "Ang Pilipinas ay isang magandang halimbawa ng archipelago dahil binubuo ito ng libo-libong pulo na pinaghiwa-hiwalay ng tubig pero magkakaugnay sa isang bansa. Ganoon din ang Indonesia at Japan.",
+  "img": {
+   "pic": "archipelago.jpg",
+   "file": "File:Aegeansea.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aegeansea.jpg"
+  }
+ },
+ {
+  "term": "Asylum",
+  "cat": "c",
+  "def": "Proteksyon na ibinibigay ng isang bansa sa isang dayuhang tumatakas mula sa sarili niyang bayan dahil sa digmaan, pang-aapi, o panganib sa buhay.",
+  "pal": "Kapag nanganganib ang buhay ng isang tao sa kanyang bansa (halimbawa dahil sa politika o relihiyon), maaari siyang humingi ng political asylum sa ibang gobyerno upang legal siyang makapanirahan doon nang ligtas.",
+  "img": {
+   "pic": "asylum.jpg",
+   "file": "File:Kiziba refugee camp.jpg",
+   "author": "Jean Claude Uwihoreye",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kiziba_refugee_camp.jpg"
+  }
+ },
+ {
+  "term": "Avant-garde",
+  "cat": "c",
+  "def": "Tumutukoy sa mga tao, sining, musika, o ideya na eksperimental, bago, at nauuna sa karaniwang uso sa kanilang panahon.",
+  "pal": "Kapag sinabing avant-garde ang isang fashion show, kanta, o pelikula, ibig sabihin ay kakaiba ito, sumusuway sa nakasanayang estilo, at sumusubok ng bagong paraan ng pagpapahayag na kadalasang nagbubukas ng pinto para sa mga susunod na uso.",
+  "img": {
+   "pic": "avant-garde.jpg",
+   "file": "File:The Love of Zero, 35mm film Robert Florey1928.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Love_of_Zero,_35mm_film_Robert_Florey1928.jpg"
+  }
+ },
+ {
+  "term": "Amortization",
+  "cat": "p",
+  "def": "Proseso ng unti-unting pagbabayad ng utang sa pamamagitan ng pantay-pantay na hulog sa loob ng takdang panahon, kasama ang prinsipal at interes.",
+  "pal": "Ito ang pamilyar na monthly amortization kapag kumuha ka ng bahay, kotse, o motorsiklo na hulugan. Sa mga unang buwan, mas malaki ang bahaging napupunta sa interes, at habang tumatagal ay lumalaki naman ang nababawas sa mismong halaga ng utang.",
+  "img": {
+   "pic": "amortization.jpg",
+   "file": "File:30 year mortgage calculator.webp",
+   "author": "Wikideas1",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp"
+  }
+ },
+ {
+  "term": "Appreciation",
+  "cat": "p",
+  "def": "Ang pagtaas ng halaga o presyo ng isang asset, ari-arian, o pera sa paglipas ng panahon.",
+  "pal": "Kabaligtaran ito ng depreciation (pagbaba ng halaga). Halimbawa, kung bumili ka ng lupa na nagkakahalaga ng ₱500,000 at pagkalipas ng limang taon ay naging ₱800,000 na ito, ang ₱300,000 na dagdag ay ang appreciation ng iyong lupa.",
+  "img": {
+   "pic": "appreciation.jpg",
+   "file": "File:Katsura Imperial Villa in Spring.jpg",
+   "author": "John Chang",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Katsura_Imperial_Villa_in_Spring.jpg"
+  }
+ },
+ {
+  "term": "Airfoil",
+  "cat": "s",
+  "def": "Espesyal na hugis ng pakpak ng eroplano, propeller, o elisi na idinisenyo upang makalikha ng lift (paitaas na puwersa) kapag dumadaloy ang hangin dito.",
+  "pal": "Karaniwang mas kurba ang ibabaw at mas patag ang ilalim ng airfoil. Dahil mas mabilis ang daloy ng hangin sa ibabaw kaysa sa ilalim, mas mababa ang air pressure sa taas at natutulak nito pataas ang eroplano para makalipad.",
+  "img": {
+   "pic": "airfoil.jpg",
+   "file": "File:Examples of Airfoils.svg",
+   "author": "Olivier Cleynen",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Examples_of_Airfoils.svg"
+  }
+ },
+ {
+  "term": "Allele",
+  "cat": "s",
+  "def": "Isa sa dalawa o higit pang alternatibong bersyon ng isang gene na matatagpuan sa parehong lugar sa chromosome.",
+  "pal": "Nakukuha mo ang isang allele mula sa nanay mo at isa mula sa tatay mo. Halimbawa, ang gene para sa kulay ng mata ay may magkaibang allele—isa para sa kayumanggi (brown) at isa para sa asul (blue)—at ang kombinasyon nito ang nagtatakda ng kulay ng mata mo.",
+  "img": {
+   "pic": "allele.jpg",
+   "file": "File:Farbverlauf Augenfarben.jpg",
+   "author": "LeuschteLampe",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Farbverlauf_Augenfarben.jpg"
+  }
+ },
+ {
+  "term": "Ammeter",
+  "cat": "s",
+  "def": "Instrumentong ginagamit upang sukatin ang lakas ng daloy ng kuryente (electric current) sa isang circuit, na ipinapakita sa yunit na amperes (amps).",
+  "pal": "Parang \"metro ng tubig\" pero para sa kuryente. Ikinakabit ito nang in series (kailangan dumaan sa kanya ang kuryente) para malaman kung gaano karaming amps ang hinihila ng isang gadget, baterya, o circuit.",
+  "img": {
+   "pic": "ammeter.jpg",
+   "file": "File:Amperemeter hg.jpg",
+   "author": "Hannes Grobe (talk)",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amperemeter_hg.jpg"
+  }
+ },
+ {
+  "term": "Anabolism",
+  "cat": "s",
+  "def": "Bahagi ng metabolism kung saan pinagdugtong-dugtong ng katawan ang maliliit na molekula upang makabuo ng mas malalaking estruktura tulad ng kalamnan at tissue.",
+  "pal": "Ito ang \"pabrika ng pagbuo\" sa katawan at gumagamit ito ng enerhiya. Kapag nag-ehersisyo ka at kumain ng protina para lumaki ang muscles mo, anabolism ang prosesong nagaganap; kabaligtaran ito ng catabolism (pagdurog ng pagkain para gawing enerhiya).",
+  "img": {
+   "pic": "anabolism.jpg",
+   "file": "File:103 Metabolism.jpg",
+   "author": "OpenStax",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:103_Metabolism.jpg"
+  }
+ },
+ {
+  "term": "Archimedes' Principle",
+  "cat": "s",
+  "def": "Prinsipyo sa pisika na nagsasabing ang isang bagay na nakalubog sa likido ay itinutulak pataas ng puwersang (buoyant force) katumbas ng timbang ng likidong napalitan nito.",
+  "pal": "Ito ang dahilan kung bakit lumulutang ang malalaking barkong gawa sa bakal kahit mabigat sila. Dahil sa malawak at guwang na hugis ng barko, malaking dami ng tubig ang \"itinutulak\" nito palabas, kaya malakas din ang puwersang nagbubuhat dito pataas.",
+  "img": {
+   "pic": "archimedes-principle.jpg",
+   "file": "File:Buoyancy.svg",
+   "author": "Original: Yupi666 Vector: Pbrks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buoyancy.svg"
+  }
+ },
+ {
+  "term": "Asteroid Belt",
+  "cat": "s",
+  "def": "Malawak na rehiyon sa Solar System sa pagitan ng orbit ng Mars at Jupiter na puno ng libo-libong bato at asteroid na umiikot sa araw.",
+  "pal": "Parang isang malaking \"highway ng mga bato\" sa kalawakan. Nananatili silang kalat-kalat at hindi nabuo bilang isang planeta dahil sa malakas na gravity ng katabing planetang Jupiter na patuloy na gumugulo sa kanila.",
+  "img": {
+   "pic": "asteroid-belt.jpg",
+   "file": "File:Asteroid belt positions-en.png",
+   "author": "Thunkii",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Asteroid_belt_positions-en.png"
+  }
+ },
+ {
+  "term": "Absurdism",
+  "cat": "c",
+  "def": "Pilosopikal na pananaw na ang paghahanap ng tao ng malalim na kahulugan sa buhay ay sumasalungat sa tahimik at walang-pakialam na uniberso.",
+  "pal": "Ayon dito, imposibleng mahanap ng tao ang \"tunay at nakatakdang kahulugan\" ng lahat ng bagay—at tinatawag itong the absurd. Pero imbes na malungkot, ang hamon ay tanggapin ito at maging malaya sa paggawa ng sarili mong saya at layunin sa buhay.",
+  "img": {
+   "pic": "absurdism.jpg",
+   "file": "File:Sisyphus by von Stuck.jpg",
+   "author": "Franz von Stuck",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sisyphus_by_von_Stuck.jpg"
+  }
+ },
+ {
+  "term": "Allegiance",
+  "cat": "c",
+  "def": "Katapatan, debosyon, at paninindigan ng isang tao sa isang bansa, gobyerno, pinuno, o prinsipyo.",
+  "pal": "Halimbawa nito ang panunumpa sa watawat (Pledge of Allegiance), kung saan ipinapahayag ng isang mamamayan na tapat siya at susuporta sa kanyang bansa.",
+  "img": {
+   "pic": "allegiance.jpg",
+   "file": "File:PledgeOfAllegiance1899.jpg",
+   "author": "Frances Benjamin Johnston (1864-1952) photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PledgeOfAllegiance1899.jpg"
+  }
+ },
+ {
+  "term": "Ambiguity",
+  "cat": "c",
+  "def": "Katangian ng isang salita, pangungusap, o sitwasyon na may higit sa isang posibleng kahulugan at maaaring maunawaan sa magkaibang paraan.",
+  "pal": "Halimbawa, kung may nagsabing \"Nakita ko siya na may hawak na teleskopyo,\" malabo kung ikaw ang gumamit ng teleskopyo para makita siya, o siya ang may hawak ng teleskopyo. Sa panitikan at komedya, sinasadya ito minsan para maging malikhain o nakakatawa.",
+  "img": {
+   "pic": "ambiguity.jpg",
+   "file": "File:Alice 05a-1116x1492.jpg",
+   "author": "Sir John Tenniel",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alice_05a-1116x1492.jpg"
+  }
+ },
+ {
+  "term": "Axiom",
+  "cat": "c",
+  "def": "Isang pahayag o prinsipyo na itinuturing na malinaw at totoo na kaya hindi na kailangang patunayan pa, at ginagamit bilang batayan ng iba pang argumento o matematika.",
+  "pal": "Ito ang pinaka-pundasyon ng lohika. Halimbawa, \"Ang kabuuan ay mas malaki kaysa sa alinmang bahagi nito\" o \"Kung ang A = B at B = C, edi A = C.\" Tanggap na itong totoo para makapagpatuloy sa mas kumplikadong pag-aaral.",
+  "img": {
+   "pic": "axiom.jpg",
+   "file": "File:Parallel postulate en.svg",
+   "author": "Dickdock",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Parallel_postulate_en.svg"
+  }
+ },
+ {
+  "term": "Accrual",
+  "cat": "p",
+  "def": "Paraan ng accounting kung saan itinatala ang kita o gastos sa sandaling naganap ang transaksyon, kahit hindi pa ito nababayaran o natatanggap nang cash.",
+  "pal": "Halimbawa, kung nagtrabaho ka ngayong Disyembre pero sa Enero ka pa sasahod, sa accrual accounting, itinatala na ng kompanya ang sweldo mo bilang gastos ng Disyembre dahil doon mo ito kinita.",
+  "img": {
+   "pic": "accrual.jpg",
+   "file": "File:Kalender Indonesia.jpg",
+   "author": "Rantemario",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kalender_Indonesia.jpg"
+  }
+ },
+ {
+  "term": "Actuary",
+  "cat": "p",
+  "def": "Propesyonal na gumagamit ng matematika, statistics, at financial theory upang kalkulahin ang panganib (risk) at kawalang-katiyakan sa negosyo, lalo na sa insurance at pensiyon.",
+  "pal": "Sila ang mga \"math wizard\" sa likod ng mga insurance company. Kinukuwenta nila kung gaano kalaki ang tsansang magkasakit, maaksidente, o mabuhay nang matagal ang mga tao para malaman kung magkano ang dapat na bayad sa insurance (premium) nang hindi malugi ang kompanya.",
+  "img": {
+   "pic": "actuary.jpg",
+   "file": "File:Coast review (1910) (14760820941).jpg",
+   "author": "Internet Archive Book Images",
+   "license": "No restrictions",
+   "source": "https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg"
+  }
+ },
+ {
+  "term": "Adhesion",
+  "cat": "s",
+  "def": "Ang puwersang pang-akit sa pagitan ng mga molekula ng dalawang magkaibang materyales na nagiging sanhi upang dumikit sila sa isa't isa.",
+  "pal": "Iba ito sa cohesion (pagdikit ng magkaparehong molekula). Magandang halimbawa ng adhesion ang mga patak ng ulan na kumakapit sa salamin ng bintana, o ang pandikit (glue) na nagdidikit ng papel sa kahoy.",
+  "img": {
+   "pic": "adhesion.jpg",
+   "file": "File:Spider web Luc Viatour.jpg",
+   "author": "Luc Viatour",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg"
+  }
+ },
+ {
+  "term": "Aerosol",
+  "cat": "s",
+  "def": "Koleksyon ng napakaliliit na solidong partikulo o patak ng likido na nakalutang sa loob ng hangin o gas.",
+  "pal": "Kabilang dito ang natural na ulap, hamog (fog), at usok, pati na rin ang mga gawa ng tao tulad ng spray paint, pabango, o deodorant na may pressurized can na naglalabas ng pino at lumulutang na ambon.",
+  "img": {
+   "pic": "aerosol.jpg",
+   "file": "File:Wildfire smoke aerosol.jpg",
+   "author": "Steve1941",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wildfire_smoke_aerosol.jpg"
+  }
+ },
+ {
+  "term": "Alveoli",
+  "cat": "s",
+  "def": "Napakaliliit at maliliit-lobong air sacs sa pinakadulo ng mga daluyan ng hangin sa loob ng baga kung saan nagaganap ang palitan ng oxygen at carbon dioxide.",
+  "pal": "Para silang milyun-milyong maliliit na kumpol ng ubas sa loob ng baga natin. Dito dumadaan ang oxygen na nilalanghap natin papunta sa dugo, at dito rin inilalabas ng dugo ang carbon dioxide para ibuga natin palabas.",
+  "img": {
+   "pic": "alveoli.jpg",
+   "file": "File:Alveolus diagram.svg",
+   "author": "LadyofHats",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alveolus_diagram.svg"
+  }
+ },
+ {
+  "term": "Amino Acid",
+  "cat": "s",
+  "def": "Organikong molekula na nagsisilbing building block o pangunahing sangkap sa pagbuo ng protein sa katawan ng lahat ng buhay na organismo.",
+  "pal": "Kung ang protina ay isang kwintas, ang bawat bead o butil na bumubuo dito ay isang amino acid. Kailangan natin ito para sa pagpapalaki ng kalamnan, pag-aayos ng sugat, at paggawa ng hormones at enzymes.",
+  "img": {
+   "pic": "amino-acid.jpg",
+   "file": "File:L-amino acid structure.svg",
+   "author": "Smokefoot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:L-amino_acid_structure.svg"
+  }
+ },
+ {
+  "term": "Amplifier",
+  "cat": "s",
+  "def": "Elektronikong device o circuit na nagpapalakas ng amplitude (lakas o boltahe) ng isang mahinang signal gamit ang dagdag na power.",
+  "pal": "Pamilyar ito sa mga sound system: mahina lang ang signal na galing sa mikropono o cellphone, kaya pinapadaan muna ito sa amplifier para lumakas at kayaning patunugin nang malakas ang malalaking speaker.",
+  "img": {
+   "pic": "amplifier.jpg",
+   "file": "File:McIntosh MC2505.jpg",
+   "author": "Justin Davis",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:McIntosh_MC2505.jpg"
+  }
+ },
+ {
+  "term": "Antenna",
+  "cat": "s",
+  "def": "Konduktor na metal na ginagamit upang magpadala (transmit) o tumanggap (receive) ng mga electromagnetic wave tulad ng radio, TV, o Wi-Fi signal.",
+  "pal": "Parang \"tenga\" at \"bibig\" ito ng mga wireless device. Ginagawa nitong kuryente ang mga alon ng signal na lumilipad sa hangin para mabasa ng cellphone, radyo, o router mo.",
+  "img": {
+   "pic": "antenna.jpg",
+   "file": "File:A television antenna in Kakinada.JPG",
+   "author": "Adityamadhav83",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG"
+  }
+ },
+ {
+  "term": "Apathy",
+  "cat": "c",
+  "def": "Kawalan ng damdamin, interes, malasakit, o sigla sa mga bagay-bagay, tao, o pangyayari sa paligid.",
+  "pal": "Hindi ito basta katamaran lang; kapag may apathy ang isang tao, parang \"wala siyang pakialam\" kahit may maganda o masamang mangyari—maaaring senyales ito ng sobrang stress, pagkabigla, o depresyon.",
+  "img": {
+   "pic": "apathy.jpg",
+   "file": "File:Challenge vs skill.svg",
+   "author": "Oliverbeatson",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Challenge_vs_skill.svg"
+  }
+ },
+ {
+  "term": "Apprenticeship",
+  "cat": "c",
+  "def": "Sistema ng pagsasanay kung saan nagtatrabaho at natututo ang isang baguhan (apprentice) sa ilalim ng gabay ng isang bihasang eksperto (master).",
+  "pal": "Sa halip na puro libro lang sa eskwelahan, hands-on ang pagkatuto dito—gaya ng isang baguhang electrician, mekaniko, o kusinero na sumasama araw-araw sa eksperto hanggang sa maging bihasa rin siya sa trabaho.",
+  "img": {
+   "pic": "apprenticeship.jpg",
+   "file": "File:Apprenticeship.jpg",
+   "author": "Repro. of painting by (Louis-?)Emile Adan (1839-1937), copyrighted by Braun &amp; Co., N.Y.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Apprenticeship.jpg"
+  }
+ },
+ {
+  "term": "Archetype",
+  "cat": "c",
+  "def": "Isang paulit-ulit at pangkalahatang modelo ng karakter, simbolo, o tema sa mga kuwento, mitolohiya, at sikolohiya na madaling makilala ng halos lahat ng kultura.",
+  "pal": "Halimbawa ng mga archetype sa pelikula at nobela ang \"The Hero\" (ang bida na nagliligtas sa iba), \"The Mentor\" (ang matandang guro na nagbibigay ng payo), o \"The Villain\" (ang kontrabida). Kahit magkaiba ang kuwento, laging nandiyan ang mga papel na ito.",
+  "img": {
+   "pic": "archetype.jpg",
+   "file": "File:Achilles fighting against Memnon Leiden Rijksmuseum voor Oudheden.jpg",
+   "author": "Jona Lendering",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Achilles_fighting_against_Memnon_Leiden_Rijksmuseum_voor_Oudheden.jpg"
+  }
+ },
+ {
+  "term": "Autocracy",
+  "cat": "c",
+  "def": "Sistema ng gobyerno kung saan ang ganap at walang-limitasyong kapangyarihan ay hawak lamang ng iisang pinuno (autocrat).",
+  "pal": "Hindi katulad ng demokrasya kung saan naghahati-hati sa kapangyarihan ang kongreso, korte, at presidente, sa autocracy ay iisang tao lang ang nasusunod sa batas, militar, at patakaran nang walang pwedeng kumontra.",
+  "img": {
+   "pic": "autocracy.jpg",
+   "file": "File:Louis XIV of France.jpg",
+   "author": "Hyacinthe Rigaud",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg"
+  }
+ },
+ {
+  "term": "Adjudication",
+  "cat": "p",
+  "def": "Ang pormal na proseso ng paggawa ng legal na desisyon o paghatol ng isang korte o hukom sa isang alitan o kaso.",
+  "pal": "Ito ang pagtimbang ng ebidensya at batas ng isang judge para pormal nang isara ang isang away o kaso at sabihin kung sino ang may pananagutan o kung sino ang nanalo.",
+  "img": {
+   "pic": "adjudication.jpg",
+   "file": "File:ICJ-CJI hearing 1.jpg",
+   "author": "Jeroen Bouman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ICJ-CJI_hearing_1.jpg"
+  }
+ },
+ {
+  "term": "Affidavit",
+  "cat": "p",
+  "def": "Nakasulat na pahayag ng katotohanan na sinumpaan ng gumawa nito sa harap ng notaryo o opisyal na may awtoridad upang magamit bilang ebidensya.",
+  "pal": "Kapag gumagawa ka ng Affidavit of Loss para sa nawalang ID, pinipirmahan mo ito sa harap ng abogado at sumusumpa kang totoo ang nakasulat doon—kung magsisinungaling ka, pwede kang makasuhan ng perjury.",
+  "img": {
+   "pic": "affidavit.jpg",
+   "file": "File:Vasil Levski's Affidavit.jpg",
+   "author": "Vasil Levski (1836–1873)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vasil_Levski%27s_Affidavit.jpg"
+  }
+ },
+ {
+  "term": "Actuator",
+  "cat": "s",
+  "def": "Bahagi ng isang makina o sistema na responsable sa paggalaw o pagkontrol ng isang mekanismo, na ginagawang pisikal na kilos ang enerhiya (tulad ng kuryente o air pressure).",
+  "pal": "Kung ang sensor ang \"mata\" ng robot o Arduino project, ang actuator naman ang \"kalamnan\" nito. Halimbawa nito ang mga motor, servo, at solenoid na nagpapaikot ng gulong, nagbubukas ng balbula, o nagtutulak ng lever.",
+  "img": {
+   "pic": "actuator.jpg",
+   "file": "File:3417 09 Servogetriebe.jpg",
+   "author": "SEW-EURODRIVE GmbH &amp; Co KG",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:3417_09_Servogetriebe.jpg"
+  }
+ },
+ {
+  "term": "Adrenaline",
+  "cat": "s",
+  "def": "Hormone at neurotransmitter na inilalabas ng adrenal glands kapag nakakaramdam ang katawan ng stress, takot, o matinding panganib.",
+  "pal": "Ito ang nasa likod ng \"fight-or-flight\" response. Kapag nagulat ka o nasa panganib, bumibilis ang tibok ng puso mo, lumalawak ang baga, at biglang lumalakas ang katawan mo para makatakbo o makalaban nang mas mabilis.",
+  "img": {
+   "pic": "adrenaline.jpg",
+   "file": "File:Epinephrine chemical structure.svg",
+   "author": "AlyInWikiWonderland",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Epinephrine_chemical_structure.svg"
+  }
+ },
+ {
+  "term": "Algae",
+  "cat": "s",
+  "def": "Malawak na grupo ng mga organismong nakakapag-photosynthesis (karaniwang nakatira sa tubig) na walang tunay na ugat, tangkay, o dahon tulad ng mga karaniwang halaman.",
+  "pal": "Kabilang dito ang mga berdeng lumot sa tubig hanggang sa malalaking seaweed (tulad ng nori sa sushi). Napakahalaga nila dahil sila ang gumagawa ng malaking porsyento ng oxygen na hinihinga natin sa buong mundo.",
+  "img": {
+   "pic": "algae.jpg",
+   "file": "File:NSW seabed 1.JPG",
+   "author": "Toby Hudson",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NSW_seabed_1.JPG"
+  }
+ },
+ {
+  "term": "Analog-to-Digital Converter (ADC)",
+  "cat": "s",
+  "def": "Elektronikong circuit o chip na nagko-convert ng tuloy-tuloy (analog) na signal, tulad ng boltahe o tunog, patungo sa mga numerong (digital) maiintindihan ng computer.",
+  "pal": "Hindi naiintindihan ng microcontroller o computer ang direktang tunog o init. Kaya kapag nagsalita ka sa mikropono o gumamit ng temperature sensor sa Arduino, ginagawa ng ADC na mga 0 at 1 ang senyas na iyon para ma-proseso ng computer.",
+  "img": {
+   "pic": "analog-to-digital-converter.jpg",
+   "file": "File:AD570JD.jpg",
+   "author": "Mister rf",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AD570JD.jpg"
+  }
+ },
+ {
+  "term": "Anesthesia",
+  "cat": "s",
+  "def": "Kontrolado at pansamantalang pagkawala ng pakiramdam o sakit sa isang bahagi ng katawan (local) o sa buong katawan (general) sa pamamagitan ng gamot.",
+  "pal": "Ito ang ginagamit bago ang operasyon o bunot ng ngipin para hindi makaramdam ng kirot ang pasyente habang ginagamot siya ng doktor o dentista.",
+  "img": {
+   "pic": "anesthesia.jpg",
+   "file": "File:A gray wolf being radio-collared.jpg",
+   "author": "William Campbell",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg"
+  }
+ },
+ {
+  "term": "Arch",
+  "cat": "s",
+  "def": "Kurbadong estruktura sa arkitektura na sumusuporta sa bigat ng gusali o tulay sa pamamagitan ng paglilipat ng puwersa pababa at palabas sa magkabilang gilid nito.",
+  "pal": "Napakatibay ng hugis na ito—kahit wala nang bakal sa loob, kaya ng mga sinaunang bato na tulay at katedral na tumayo nang libo-libong taon dahil nagtutulakan at naghahawakan nang mahigpit ang mga batong bumubuo sa arch.",
+  "img": {
+   "pic": "arch.jpg",
+   "file": "File:St Louis Gateway Arch.jpg",
+   "author": "Bev Sykes from Davis, CA, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Louis_Gateway_Arch.jpg"
+  }
+ },
+ {
+  "term": "Alibi",
+  "cat": "c",
+  "def": "Depensa o pahayag ng isang taong inaakusahan ng krimen na nagsasabing wala siya sa lugar ng insidente nang mangyari ito.",
+  "pal": "Halimbawa, kung sinabing nagnakaw ang isang tao sa Manila noong alas-8 ng gabi, pero may resibo siya at CCTV na nasa Bulacan siya nang oras na iyon—iyon ang kanyang alibi na nagpapatunay na hindi siya maaaring gumawa ng krimen.",
+  "img": {
+   "pic": "alibi.jpg",
+   "file": "File:Three Surveillance cameras.jpg",
+   "author": "Hustvedt",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Three_Surveillance_cameras.jpg"
+  }
+ },
+ {
+  "term": "Alliteration",
+  "cat": "c",
+  "def": "Istilo sa pagsulat o pagsasalita kung saan inuulit ang tunog ng unang katinig (consonant) sa magkakasunod o magkakalapit na salita.",
+  "pal": "Madalas itong gamitin sa mga tula, tongue twister, rap lyrics, at pangalan ng brand para maging masarap pakinggan at madaling tandaan—tulad ng \"Peter Piper picked a peck of pickled peppers\" o \"PayPal\" at \"Coca-Cola.\"",
+  "img": {
+   "pic": "alliteration.jpg",
+   "file": "File:GlasgowViaVeritasVita.jpg",
+   "author": "Vysotsky",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GlasgowViaVeritasVita.jpg"
+  }
+ },
+ {
+  "term": "Animosity",
+  "cat": "c",
+  "def": "Matindi at matagalang galit, hinanakit, o poot sa isang tao o grupo.",
+  "pal": "Hindi ito simpleng tampuhan lang; ito ay malalim na sama ng loob o pagkamuhi na madalas nagpapahirap sa dalawang panig na magkaayos o mag-usap nang mahinahon.",
+  "img": {
+   "pic": "animosity.jpg",
+   "file": "File:Angry-2766265 960 720.jpg",
+   "author": "Peter Ziegler",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Angry-2766265_960_720.jpg"
+  }
+ },
+ {
+  "term": "Antagonist",
+  "cat": "c",
+  "def": "Karakter, puwersa, o bagay sa isang kuwento na humahadlang o kumakalaban sa pangunahing tauhan (protagonist).",
+  "pal": "Madalas natin itong tawaging \"kontrabida,\" pero hindi palaging masamang tao ang antagonist—pwede ring isang mahigpit na kalikasan (gaya ng bagyo sa survival movie) o sariling kahinaan ng bida na pumipigil sa kanyang makamit ang layunin niya.",
+  "img": {
+   "pic": "antagonist.jpg",
+   "file": "File:Massalitinov and Knipper in Hamlet 1911.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Massalitinov_and_Knipper_in_Hamlet_1911.jpg"
+  }
+ },
+ {
+  "term": "Acre",
+  "cat": "p",
+  "def": "Yunit ng sukat ng lawak ng lupa na ginagamit sa imperial at US customary system, na katumbas ng humigit-kumulang 4,047 square meters (o 0.405 hectares).",
+  "pal": "Kung nahihirapan kang i-visualize ang isang acre, katumbas ito ng halos isang American football field (o halos tatlong-kapat ng isang karaniwang soccer field).",
+  "img": {
+   "pic": "acre.jpg",
+   "file": "File:Acre superimposed over football fields.svg",
+   "author": "Modification by Jc3s5h of image by DanMS who in turn modified Xyzzy's work.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acre_superimposed_over_football_fields.svg"
+  }
+ },
+ {
+  "term": "Appraisal",
+  "cat": "p",
+  "def": "Pormal na pagtatasa o pagsusuri sa halaga, presyo, o kalidad ng isang ari-arian, negosyo, o trabaho ng isang empleyado.",
+  "pal": "Bago magpautang ang bangko para sa isang bahay, nagpapadala sila ng appraiser para tiyakin kung magkano talaga ang market value ng bahay. Sa trabaho naman, ang performance appraisal ang pag-evaluate ng manager kung maayos ang trabaho mo.",
+  "img": {
+   "pic": "appraisal.jpg",
+   "file": "File:Leihhaus 20140220.jpg",
+   "author": "Norbert Utz",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Leihhaus_20140220.jpg"
+  }
+ },
+ {
+  "term": "Adsorption",
+  "cat": "s",
+  "def": "Proseso kung saan dumidikit o kumakapit ang mga molekula ng gas, likido, o tunaw na bagay sa ibabaw (surface) ng isang solidong materyal.",
+  "pal": "Huwag itong ipagkamali sa absorption (kung saan hinihigop ito papasok sa loob parang espongha). Sa adsorption, parang mga langgam lang sa ibabaw ng pader—nakadikit lang sila sa labas. Ganito gumagana ang activated charcoal na sumasalo ng amoy at dumi sa ibabaw nito.",
+  "img": {
+   "pic": "adsorption.jpg",
+   "file": "File:BET Multilayer Adsorption.svg",
+   "author": "Life of Riley",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BET_Multilayer_Adsorption.svg"
+  }
+ },
+ {
+  "term": "Algorithmic Bias",
+  "cat": "s",
+  "def": "Sistematiko at hindi patas na pagkakamali sa isang computer system o AI na nagdudulot ng hindi pantay na resulta laban sa ilang grupo ng tao.",
+  "pal": "Dahil natututo ang AI sa datos na ginawa ng tao, kung ang datos na ginamit sa pagsasanay nito ay may kinikilingan o kulang (halimbawa, mas maraming litrato ng isang lahi o kasarian), matututunan at uulitin din ng computer ang ganitong pagkiling sa mga desisyon nito.",
+  "img": {
+   "pic": "algorithmic-bias.jpg",
+   "file": "File:02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+   "author": "Jennifer A. Jacobi, Eric A. Benson, and Gregory D. Linden",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:02-Sandvig-Seeing-the-Sort-2014-WEB.png"
+  }
+ },
+ {
+  "term": "Alternator",
+  "cat": "s",
+  "def": "Elektrikal na generator na ginagawang Alternating Current (AC) ang mekanikal na enerhiya.",
+  "pal": "Sa loob ng kotse o motorsiklo, ito ang umiikot gamit ang makina para patuloy na i-charge ang baterya at patakbuhin ang mga ilaw, aircon, at radyo habang umaandar ka.",
+  "img": {
+   "pic": "alternator.jpg",
+   "file": "File:Gorskii 04414u.jpg",
+   "author": "Sergei Prokudin-Gorskii",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gorskii_04414u.jpg"
+  }
+ },
+ {
+  "term": "Ampere",
+  "cat": "s",
+  "def": "Ang pangunahing yunit ng sukat para sa lakas ng daloy ng kuryente (electric current) sa International System of Units (SI).",
+  "pal": "Kung ang tubig sa hose ang kuryente, ang voltage ay ang lakas ng presyon ng tubig, at ang ampere (amps) naman ay kung gaano karaming tubig ang dumadaloy bawat segundo. Kaya mas mabilis mag-charge ang charger na may 3A kaysa sa 1A (basta suportado ng phone).",
+  "img": {
+   "pic": "ampere.jpg",
+   "file": "File:Ampere Andre 1825.jpg",
+   "author": "Ambroise Tardieu",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ampere_Andre_1825.jpg"
+  }
+ },
+ {
+  "term": "Aquifer",
+  "cat": "s",
+  "def": "Layer ng buhaghag na bato, buhangin, o graba sa ilalim ng lupa na kayang mag-imbak at magpadaloy ng tubig-tabang (groundwater).",
+  "pal": "Para itong malaking \"natural na tangke ng tubig\" sa ilalim ng lupa. Kapag humuhukay ng balon o nagpapalabas ng tubig mula sa poso at deep well, sa aquifer nanggagaling ang tubig na nakukuha natin.",
+  "img": {
+   "pic": "aquifer.jpg",
+   "file": "File:Groundwater flow.svg",
+   "author": "T.C. Winter, J.W. Harvey, O.L. Franke, and W.M. Alley",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Groundwater_flow.svg"
+  }
+ },
+ {
+  "term": "Asymptote",
+  "cat": "s",
+  "def": "Isang linya sa matematika na patuloy na nilalapitan ng kurba ng isang graph habang lumalayo ito, pero hindi nito kailanman nadidikit o natatawid.",
+  "pal": "Isipin mong palagi kang lumalakad ng kalahati ng natitirang distansya papunta sa pader—laging paliit nang paliit ang pagitan ninyo (1m, 0.5m, 0.25m, 0.125m...), pero sa matematika ay hindi ka kailanman aabot sa eksaktong zero.",
+  "img": {
+   "pic": "asymptote.jpg",
+   "file": "File:Asymptotic curve hvo1.svg",
+   "author": "Luxure",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Asymptotic_curve_hvo1.svg"
+  }
+ },
+ {
+  "term": "Alliance",
+  "cat": "c",
+  "def": "Pormal na pagkakasundo o pagtutulungan ng dalawa o higit pang bansa, grupo, o tao para sa iisang layunin o proteksyon.",
+  "pal": "Madalas itong ginagawa sa politika at digmaan (tulad ng NATO) o sa negosyo, kung saan pinagsasama ng magkakaibigang panig ang kanilang lakas, yaman, o boses para mas madaling malampasan ang mga hamon o kalaban.",
+  "img": {
+   "pic": "alliance.jpg",
+   "file": "File:Childe Hassam - Allies Day.jpg",
+   "author": "Childe Hassam",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Childe_Hassam_-_Allies_Day.jpg"
+  }
+ },
+ {
+  "term": "Amnesia",
+  "cat": "c",
+  "def": "Bahagyang o ganap na pagkawala ng memorya na dulot ng pinsala sa utak, sakit, trauma, o matinding stress.",
+  "pal": "Hindi ito basta pagkalimot lang kung saan mo nilagay ang susi mo. Sa amnesia, nawawala ang kakayahang maalala ang mga nakaraang pangyayari (retrograde) o nahihirapang gumawa ng mga bagong alaala (anterograde).",
+  "img": {
+   "pic": "amnesia.jpg",
+   "file": "File:Types of Retrograde Amnesia Flowchart.svg",
+   "author": "Dinosaurchicken03",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Types_of_Retrograde_Amnesia_Flowchart.svg"
+  }
+ },
+ {
+  "term": "Anecdote",
+  "cat": "c",
+  "def": "Maikli at kadalasang nakakaaliw o kawili-wiling kuwento tungkol sa isang totoong pangyayari o tao.",
+  "pal": "Madalas itong gamitin sa mga talumpati, blog, o kuwentuhan para mas madaling maintindihan ang isang punto—pero tandaan na ang anecdote ay personal na kuwento lang at hindi sapat bilang siyentipikong ebidensya.",
+  "img": {
+   "pic": "anecdote.jpg",
+   "file": "File:John Everett Millais (1829-1896) - The Boyhood of Raleigh - N01691 - National Gallery.jpg",
+   "author": "John Everett Millais",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg"
+  }
+ },
+ {
+  "term": "Antonym",
+  "cat": "c",
+  "def": "Salita na may kabaligtaran o kasalungat na kahulugan kumpara sa isa pang salita.",
+  "pal": "Kabaligtaran ito ng synonym (magkapareho ng ibig sabihin). Simpleng halimbawa ng antonyms ay hot at cold, fast at slow, o light at dark.",
+  "img": {
+   "pic": "antonym.jpg",
+   "file": "File:Yin and Yang symbol.svg",
+   "author": "Klem",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Yin_and_Yang_symbol.svg"
+  }
+ },
+ {
+  "term": "Acquittal",
+  "cat": "p",
+  "def": "Opisyal na hatol ng korte na nagsasabing not guilty (walang sala) ang akusado sa krimeng ibinintang sa kanya dahil kulang ang ebidensya.",
+  "pal": "Kapag na-acquit ang isang tao, malaya na siya sa kaso at sa ilalim ng batas na double jeopardy, hindi na siya maaaring litisin muli para sa eksaktong parehong krimen.",
+  "img": {
+   "pic": "acquittal.jpg",
+   "file": "File:Eureka Rebellion Prisoners Released.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eureka_Rebellion_Prisoners_Released.jpg"
+  }
+ },
+ {
+  "term": "Annuity",
+  "cat": "p",
+  "def": "Kontrata sa insurance o pananalapi kung saan tumatanggap ang isang tao ng regular at tiyak na halaga ng pera sa takdang panahon (tulad ng buwan-buwan o taon-taon).",
+  "pal": "Karaniwan itong ginagamit bilang plano sa pagreretiro: naghuhulog ka ng pera habang nagtatrabaho pa, at kapag nagretiro ka na, ang insurance company naman ang magbibigay sa'yo ng parang \"sariling pensiyon\" buwan-buwan.",
+  "img": {
+   "pic": "annuity.jpg",
+   "file": "File:RetirementHome.JPG",
+   "author": "Etan J. Tal",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RetirementHome.JPG"
+  }
+ },
+ {
+  "term": "Albedo",
+  "cat": "s",
+  "def": "Sukat kung gaano kalaking bahagi ng liwanag ng araw ang tinatalbog (reflect) ng ibabaw ng isang planeta o bagay pabalik sa kalawakan.",
+  "pal": "Ang bagay na puti tulad ng yelo o ulap ay may mataas na albedo dahil ibinabalik nito ang halos lahat ng init at liwanag. Ang madilim na bagay tulad ng aspalto o dagat ay may mababang albedo dahil sinisipsip nito ang init kaya mabilis uminit.",
+  "img": {
+   "pic": "albedo.jpg",
+   "file": "File:Greenland Albedo Change.png",
+   "author": "Map by NOAA’s climate.gov team, based on NASA satellite data processed by Jason Box, Byrd Polar Rese",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Greenland_Albedo_Change.png"
+  }
+ },
+ {
+  "term": "Aneurysm",
+  "cat": "s",
+  "def": "Mapanganib na paglobo o pamamaga sa bahagi ng pader ng isang ugat (blood vessel) dahil sa panghihina nito.",
+  "pal": "Parang mahinang parte ng goma ng gulong o lobo na umuumbok kapag pinumpan ng hangin. Kung hindi maagapan at pumutok ito sa utak o pangunahing ugat sa katawan, nagdudulot ito ng matinding pagdurugo sa loob.",
+  "img": {
+   "pic": "aneurysm.jpg",
+   "file": "File:Aneurysem.jpg",
+   "author": "Lucien Monfils",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aneurysem.jpg"
+  }
+ },
+ {
+  "term": "Aperture",
+  "cat": "s",
+  "def": "Ang butas o siwang sa loob ng lens ng camera o teleskopyo na kumokontrol kung gaano karaming liwanag ang pumapasok papunta sa sensor.",
+  "pal": "Parang balintataw (pupil) ng mata natin—lumalaki ito kapag madilim para makakita nang mas malinaw, at lumiliit kapag sobrang liwanag. Sa photography, ito rin ang nagdidikta kung gaano kalabo (blurry) ang background sa litrato (f-stop).",
+  "img": {
+   "pic": "aperture.jpg",
+   "file": "File:Lenses with different apertures.jpg",
+   "author": "KoeppiK",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lenses_with_different_apertures.jpg"
+  }
+ },
+ {
+  "term": "Artery",
+  "cat": "s",
+  "def": "Malaki at malakas na ugat na nagdadala ng dugong mayaman sa oxygen mula sa puso patungo sa iba't ibang bahagi ng katawan.",
+  "pal": "Kung ang vein ang nagbabalik ng dugo pabalik sa puso, ang artery naman ang \"highway palabas.\" Dahil malakas ang buga ng puso, makapal at nababanat ang pader ng mga artery para kayanin ang mataas na presyon ng dugo.",
+  "img": {
+   "pic": "artery.jpg",
+   "file": "File:Artery.svg",
+   "author": "Kelvinsong",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Artery.svg"
+  }
+ },
+ {
+  "term": "Atmospheric Pressure",
+  "cat": "s",
+  "def": "Ang puwersa o bigat na ipinapatong ng hangin sa ibabaw ng Earth dahil sa paghila ng gravity.",
+  "pal": "Kahit hindi natin nararamdaman, may bigat ang hangin sa ibabaw ng ulo natin. Mas mataas ang pressure sa tabing-dagat (sea level), at bumababa ito habang umaakyat ka sa mataas na bundok o kapag lumilipad sa eroplano—kaya minsan \"nabibingi\" o pumuputok ang tenga mo sa pagbabago ng altitude.",
+  "img": {
+   "pic": "atmospheric-pressure.jpg",
+   "file": "File:Dosen-barometer.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dosen-barometer.jpg"
+  }
+ },
+ {
+  "term": "Attenuation",
+  "cat": "s",
+  "def": "Unti-unting paghina ng lakas ng isang signal (tulad ng Wi-Fi, tunog, o kuryente) habang naglalakbay ito sa mahabang distansya o dumadaan sa isang materyal.",
+  "pal": "Ito ang dahilan kung bakit malakas ang Wi-Fi kapag malapit ka sa router, pero humihina o nawawala na kapag lumayo ka o kapag may makapal na konkretong pader sa pagitan ninyo.",
+  "img": {
+   "pic": "attenuation.jpg",
+   "file": "File:D-Link DI-524.jpg",
+   "author": "Weihao Chiu @ Chinese Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:D-Link_DI-524.jpg"
+  }
+ },
+ {
+  "term": "Absolution",
+  "cat": "c",
+  "def": "Pormal na pagpapawalang-sala o pagpapatawad sa kasalanan o pagkakamali ng isang tao, karaniwang ginagamit sa relihiyon at batas.",
+  "pal": "Sa simbahan, ito ang pagdedeklara ng pari na pinatawad na ang mga kasalanan matapos mangumpisal. Sa pang-araw-araw na salita, ito ang pag-alis ng sisi o pananagutan sa isang tao.",
+  "img": {
+   "pic": "absolution.jpg",
+   "file": "File:Artgate Fondazione Cariplo - Molteni Giuseppe, La confessione.jpg",
+   "author": "Giuseppe Molteni",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Artgate_Fondazione_Cariplo_-_Molteni_Giuseppe,_La_confessione.jpg"
+  }
+ },
+ {
+  "term": "Adversary",
+  "cat": "c",
+  "def": "Isang tao, grupo, o bansa na kalaban o katunggali ng isa pa sa isang laban, kompetisyon, o digmaan.",
+  "pal": "Mas pormal itong salita kaysa sa enemy. Ginagamit ito sa sports, korte, at cybersecurity (tulad ng mga hacker na sumusubok pumasok sa system).",
+  "img": {
+   "pic": "adversary.jpg",
+   "file": "File:ChessSet.jpg",
+   "author": "Alan Light",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg"
+  }
+ },
+ {
+  "term": "Anagram",
+  "cat": "c",
+  "def": "Salita o parirala na nabuo sa pamamagitan ng pagbabalasa o pag-aayos ulit ng lahat ng eksaktong letra ng isa pang salita.",
+  "pal": "Isang sikat na halimbawa ay ang salitang \"LISTEN\"—kapag binalasa mo ang mga letra nito nang walang dinadagdag o tinatanggal, makakabuo ka ng \"SILENT.\" Isa pang halimbawa ang \"EARTH\" at \"HEART.\"",
+  "img": {
+   "pic": "anagram.jpg",
+   "file": "File:Anagram Listen = Silent.gif",
+   "author": "Logos9",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anagram_Listen_%3D_Silent.gif"
+  }
+ },
+ {
+  "term": "Astrolabe",
+  "cat": "c",
+  "def": "Sinaunang instrumento sa astronomiya at nabigasyon na ginamit upang sukatin ang taas ng mga bituin at araw sa kalangitan.",
+  "pal": "Bago naimbento ang modernong GPS at compass, ito ang \"smartphone\" ng mga sinaunang manlalayag at astronomo—ginagamit nila ito para malaman ang oras, kung nasaan silang bahagi ng mundo, at kung saang direksyon sila papunta.",
+  "img": {
+   "pic": "astrolabe.jpg",
+   "file": "File:Khalili Collection Islamic Art sci 0430 back.jpg",
+   "author": "Khalili Collections",
+   "license": "CC BY-SA 3.0 igo",
+   "source": "https://commons.wikimedia.org/wiki/File:Khalili_Collection_Islamic_Art_sci_0430_back.jpg"
+  }
+ },
+ {
+  "term": "Affluence",
+  "cat": "p",
+  "def": "Kalagayan ng pagkakaroon ng maraming pera, ari-arian, at kaginhawahan sa buhay; kasaganaan.",
+  "pal": "Kapag sinabing affluent neighborhood, ibig sabihin ay isang lugar na puro mayayaman o komportable ang pamumuhay ng mga nakatira.",
+  "img": {
+   "pic": "affluence.jpg",
+   "file": "File:Palacio de Sobrellano, Comillas.jpg",
+   "author": "Rodelar",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Palacio_de_Sobrellano,_Comillas.jpg"
+  }
+ },
+ {
+  "term": "Annexation",
+  "cat": "p",
+  "def": "Pormal at kadalasang sapilitang pagsasama o pagkuha ng isang bansa sa teritoryo ng ibang bansa upang maging bahagi ng sarili nitong lupain.",
+  "pal": "Hindi ito simpleng pagbisita o pangangalakal; kapag nagkaroon ng annexation, opisyal nang inaangkin at ipinapasailalim ng sumakop na bansa ang lugar na iyon sa sarili nitong gobyerno at batas.",
+  "img": {
+   "pic": "annexation.jpg",
+   "file": "File:Jerusalem Law חוק יסוד- ירושלים בירת ישראל.jpg",
+   "author": "אני צילמתי - את הדף הרשמי של החוק בחתימת רה\"מ והנשיא",
+   "license": "Attribution",
+   "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Law_%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93-_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_%D7%91%D7%99%D7%A8%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C.jpg"
+  }
+ },
+ {
+  "term": "Aeration",
+  "cat": "s",
+  "def": "Proseso ng pagpapapasok o paghahalo ng hangin sa isang likido o solidong bagay tulad ng tubig o lupa.",
+  "pal": "Ginagawa ito sa mga aquarium o fish pond gamit ang air pump para magkaroon ng oxygen na mahihinga ang mga isda. Sa paghahalaman naman, binubungkal ang lupa (aeration) para makahinga ang mga ugat ng halaman.",
+  "img": {
+   "pic": "aeration.jpg",
+   "file": "File:Amaterske akvarium.jpg",
+   "author": "User Aleš Tošovský",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Amaterske_akvarium.jpg"
+  }
+ },
+ {
+  "term": "Aileron",
+  "cat": "s",
+  "def": "Nakakabit at gumagalaw na bahagi sa dulo ng likurang gilid ng pakpak ng eroplano na kumokontrol sa pagtagilid (roll) nito.",
+  "pal": "Kapag liliko ang eroplano, hindi ito katulad ng kotse na pumipihit lang nang patag. Gumagalaw nang magkasalungat ang kaliwa at kanang aileron (isa pataas, isa pababa) para itagilid ang eroplano bago lumiko.",
+  "img": {
+   "pic": "aileron.jpg",
+   "file": "File:Aileron roll.gif",
+   "author": "Editor: Nancy Hall; Glenn Research Center, NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aileron_roll.gif"
+  }
+ },
+ {
+  "term": "Alkaloid",
+  "cat": "s",
+  "def": "Grupo ng mga natural na kemikal na naglalaman ng nitrogen na karaniwang nagmumula sa mga halaman at may malakas na epekto sa katawan ng tao.",
+  "pal": "Kabilang sa mga pamilyar na alkaloid ang caffeine (sa kape), nicotine (sa tabako), at morphine (malakas na gamot sa sakit). Kadalasang mapait ang lasa ng mga ito at ginawa ng halaman bilang depensa laban sa mga insekto.",
+  "img": {
+   "pic": "alkaloid.jpg",
+   "file": "File:Papaver somniferum 2021 G4.jpg",
+   "author": "George Chernilevsky",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_2021_G4.jpg"
+  }
+ },
+ {
+  "term": "Allotrope",
+  "cat": "s",
+  "def": "Dalawa o higit pang magkaibang pisikal na anyo ng iisang kemikal na element sa parehong kalagayan (solid, liquid, o gas).",
+  "pal": "Isang sikat na halimbawa ang carbon. Kahit parehong purong carbon atom lang ang bumubuo sa kanila, nagiging napakatigas at makinang na diamond ito sa isang pagkakaayos, at nagiging malambot at itim na graphite (ang tasa ng lapis) sa ibang pagkakaayos.",
+  "img": {
+   "pic": "allotrope.jpg",
+   "file": "File:Diamond and graphite.jpg",
+   "author": "User:Itub",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diamond_and_graphite.jpg"
+  }
+ },
+ {
+  "term": "Andromeda Galaxy",
+  "cat": "s",
+  "def": "Isang malaking spiral galaxy na pinakamalapit na malaking kapitbahay ng ating Milky Way Galaxy, na nasa layong humigit-kumulang 2.5 million light-years.",
+  "pal": "Ito ang pinakamalayong bagay na kaya mong makita ng hubad na mata sa napakadilim na gabi. Ayon sa mga astronomo, magbabanggaan at magsasanib ang Andromeda at Milky Way makalipas ang humigit-kumulang 4.5 bilyong taon.",
+  "img": {
+   "pic": "andromeda-galaxy.jpg",
+   "file": "File:M31-Andromede-16-09-2023-Hamois.jpg",
+   "author": "Lviatour",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+  }
+ },
+ {
+  "term": "Anion",
+  "cat": "s",
+  "def": "Isang atom o molekula na may negatibong (-) electrical charge dahil nakakuha o nagdagdag ito ng isa o higit pang electron.",
+  "pal": "Kabaligtaran ito ng cation (positibong charge). Dahil negatibo ang charge ng anion, naaakit ito papunta sa anode (positibong terminal) kapag dumadaloy ang kuryente sa isang likido o baterya.",
+  "img": {
+   "pic": "anion.jpg",
+   "file": "File:Ionic bonding.svg",
+   "author": "EliseEtc / vectorised from Ionic bonding.png",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ionic_bonding.svg"
+  }
+ },
+ {
+  "term": "Almanac",
+  "cat": "c",
+  "def": "Taunang publikasyon o libro na naglalaman ng kalendaryo at mahahalagang datos tulad ng taya ng panahon, pagtaas at pagbaba ng tubig (tides), at posisyon ng araw at buwan.",
+  "pal": "Noong wala pang internet at weather app, dito nagbabase ang mga magsasaka, mangingisda, at estudyante para malaman kung kailan ang tamang panahon ng pagtatanim o kung kailan ang susunod na eclipse.",
+  "img": {
+   "pic": "almanac.jpg",
+   "file": "File:OldMooresAlmanac1862.jpg",
+   "author": "Old Moore's Almanac",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:OldMooresAlmanac1862.jpg"
+  }
+ },
+ {
+  "term": "Ambivalence",
+  "cat": "c",
+  "def": "Estado ng pagkakaroon ng magkasalungat na damdamin o opinyon (halimbawa, sabay na gusto at ayaw) tungkol sa iisang tao, bagay, o desisyon.",
+  "pal": "Halimbawa, kapag binigyan ka ng promotion sa trabaho pero kailangan mong lumipat sa malayong lugar—natutuwa ka dahil tataas ang sweldo mo, pero nalulungkot ka rin dahil mapapalayo ka sa pamilya. Iyon ang ambivalence.",
+  "img": {
+   "pic": "ambivalence.jpg",
+   "file": "File:Mosaic depicting theatrical masks of Tragedy and Comedy (Thermae Decianae).jpg",
+   "author": "Carole Raddato from FRANKFURT, Germany (FollowingHadrian); derivative work: Speravir",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_theatrical_masks_of_Tragedy_and_Comedy_(Thermae_Decianae).jpg"
+  }
+ },
+ {
+  "term": "Anthology",
+  "cat": "c",
+  "def": "Koleksyon ng mga piling kuwento, tula, sanaysay, kanta, o short film mula sa iisang tema na magkakasamang inilathala sa iisang libro o palabas.",
+  "pal": "Sa TV o Netflix, parang mga serye tulad ng Black Mirror kung saan bawat episode ay may sariling kuwento at bagong artista pero iisa ang tema—ito ay isang anthology series.",
+  "img": {
+   "pic": "anthology.jpg",
+   "file": "File:SanDiegoCityCollegeLearningResource - bookshelf.jpg",
+   "author": "Joe Crawford from Moorpark, California, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg"
+  }
+ },
+ {
+  "term": "Appellation",
+  "cat": "c",
+  "def": "Pormal o opisyal na pangalan, titulo, o tawag sa isang tao, lugar, o bagay.",
+  "pal": "Bukod sa pangalan ng tao, ginagamit din ito sa mga produkto na ipinangalan sa lugar kung saan sila ginawa—halimbawa, ang Champagne ay maaari lang itawag sa sparkling wine na talagang galing sa rehiyon ng Champagne sa France.",
+  "img": {
+   "pic": "appellation.jpg",
+   "file": "File:Glass of champagne.jpg",
+   "author": "bgvjpe",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Glass_of_champagne.jpg"
+  }
+ },
+ {
+  "term": "Arbitrary",
+  "cat": "p",
+  "def": "Batay lamang sa pansariling kagustuhan, hula, o biglaang desisyon sa halip na sa malinaw na dahilan, lohika, o sistema.",
+  "pal": "Kapag sinabing arbitrary rule, ibig sabihin ay parang \"trip lang\" o walang patas at malinaw na batayan—halimbawa, kung biglang pinauwi ng guard ang lahat ng naka-suot ng asul na sapatos nang walang paliwanag.",
+  "img": {
+   "pic": "arbitrary.jpg",
+   "file": "File:6sided dice (cropped).jpg",
+   "author": "Diacritica",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:6sided_dice_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Arrears",
+  "cat": "p",
+  "def": "Perang utang o bayarin na dapat ay nabayaran na sa takdang petsa pero lampas na at hindi pa rin nababayaran (overdue).",
+  "pal": "Kapag sinabing nasa arrears ang upa sa bahay, bayad sa kuryente, o hulog sa motor, ibig sabihin ay may naipong atraso o past-due na balance na kailangan pang habulin at bayaran.",
+  "img": {
+   "pic": "arrears.jpg",
+   "file": "File:Payday loan shop window.jpg",
+   "author": "Gregory F. Maxwell &lt;gmaxwell@gmail.com&gt; PGP:0xB0413BFA",
+   "license": "GFDL 1.2",
+   "source": "https://commons.wikimedia.org/wiki/File:Payday_loan_shop_window.jpg"
+  }
+ },
+ {
+  "term": "Ablation",
+  "cat": "s",
+  "def": "Ang unti-unting pagtanggal, pagkasira, o pagkawala ng materyal mula sa ibabaw ng isang bagay dahil sa pagkatunaw, pagsingaw, o pagguho.",
+  "pal": "Ginagamit ito sa iba't ibang larangan—halimbawa, sa spacecraft, may heat shield na sadyang natutunaw (ablation) para dalhin palayo ang matinding init habang bumabalik sa Earth. Sa medisina naman, ginagamit ang laser o init para sunugin ang sirang tissue sa katawan.",
+  "img": {
+   "pic": "ablation.jpg",
+   "file": "File:Ablation of quartz glass in a flashtube.jpg",
+   "author": "Zaereth (talk) 01:36, 28 July 2010 (UTC)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ablation_of_quartz_glass_in_a_flashtube.jpg"
+  }
+ },
+ {
+  "term": "Altimeter",
+  "cat": "s",
+  "def": "Instrumento na sumusukat sa taas (altitude) ng isang bagay mula sa isang takdang antas, karaniwang mula sa sea level.",
+  "pal": "Mahalagang gamit ito sa cockpit ng eroplano at ng mga mountain climber. Karaniwan itong gumagana sa pamamagitan ng pagsukat sa air pressure—habang tumataas ka, bumababa ang pressure ng hangin, at kino-convert iyon ng altimeter sa metro o feet.",
+  "img": {
+   "pic": "altimeter.jpg",
+   "file": "File:3-Pointer Altimeter.svg",
+   "author": "Bsayusd at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:3-Pointer_Altimeter.svg"
+  }
+ },
+ {
+  "term": "Anemometer",
+  "cat": "s",
+  "def": "Kagamitan na ginagamit sa meteorology upang sukatin ang bilis at presyon ng hangin.",
+  "pal": "Madalas itong mukhang maliliit na tasa (cups) na umiikot sa dulo ng poste sa mga weather station. Mas mabilis umikot ang mga tasa, mas malakas ang hangin—ito ang ginagamit para malaman kung gaano kalakas ang bagyo.",
+  "img": {
+   "pic": "anemometer.jpg",
+   "file": "File:Wea00920.jpg",
+   "author": "photographer: Archival Photograph by Mr. Sean Linehan, NOS, NGS",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wea00920.jpg"
+  }
+ },
+ {
+  "term": "Angular Momentum",
+  "cat": "s",
+  "def": "Sukat ng dami ng pag-ikot (rotational motion) ng isang bagay, na nakadepende sa masa, bilis ng pag-ikot, at kung gaano kalayo ang masa mula sa gitna.",
+  "pal": "Magandang halimbawa nito ang mga figure skater: kapag nakabuka ang braso nila habang umiikot, medyo mabagal sila; pero kapag bigla nilang itiniklop ang braso nila malapit sa katawan, biglang bumibilis ang ikot nila dahil napananatili ang angular momentum.",
+  "img": {
+   "pic": "angular-momentum.jpg",
+   "file": "File:Gyroskop.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gyroskop.jpg"
+  }
+ },
+ {
+  "term": "Antimatter",
+  "cat": "s",
+  "def": "Uri ng matter na binubuo ng mga antiparticle na may parehong masa sa normal na matter pero may kabaligtarang electrical charge.",
+  "pal": "Kung ang electron ay negatibo, ang positron (antimatter nito) ay positibo. Kapag nagdikit ang normal na matter at antimatter, nagpapa-annihilate o nagpapawalang-bisa sila sa isa't isa at naglalabas ng napakalaking enerhiya.",
+  "img": {
+   "pic": "antimatter.jpg",
+   "file": "File:PositronDiscovery.png",
+   "author": "Carl D. Anderson (1905–1991)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PositronDiscovery.png"
+  }
+ },
+ {
+  "term": "Arthropod",
+  "cat": "s",
+  "def": "Pinakamalaking grupo ng mga hayop na walang gulugod (invertebrates) na may matigas na balot sa labas (exoskeleton), nakapares at magkadugtong na paa, at may mga segment ang katawan.",
+  "pal": "Kabilang dito ang mga insekto (langgam, paru-paro), gagamba, alupihan, at mga crustacean (alimasag, hipon). Tinatayang mahigit 80% ng lahat ng kilalang uri ng hayop sa mundo ay arthropod.",
+  "img": {
+   "pic": "arthropod.jpg",
+   "file": "File:Arthropoda collage.png",
+   "author": "Cédric Aria, Fangchen Zhao, Han Zeng, Jin Guo, Maoyan Zhu Diego C. García-Bellido, Jean Vannier, Des",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arthropoda_collage.png"
+  }
+ },
+ {
+  "term": "Acronym",
+  "cat": "c",
+  "def": "Isang salitang nabuo mula sa mga unang letra ng isang parirala at binibigkas bilang iisang salita.",
+  "pal": "Halimbawa nito ang NASA, NATO, UNESCO, at RADAR. Kung binibigkas mo naman nang isa-isa ang mga letra (tulad ng FBI o CPU), mas tumpak itong tawaging initialism.",
+  "img": {
+   "pic": "acronym.jpg",
+   "file": "File:NASA logo.svg",
+   "author": "National Aeronautics and Space Administration",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NASA_logo.svg"
+  }
+ },
+ {
+  "term": "Anathema",
+  "cat": "c",
+  "def": "Isang tao, bagay, o ideya na labis na kinamumuhian, iniiwasan, o itinatakwil.",
+  "pal": "Dati itong ginagamit bilang pormal na sumpa o pagtitiwalag sa simbahan. Sa modernong usapan, kapag sinabi mong \"Ang korapsyon ay anathema sa magandang pamamahala,\" ibig sabihin ay lubos itong salungat at hindi katanggap-tanggap.",
+  "img": {
+   "pic": "anathema.jpg",
+   "file": "File:Giorgio Vasari, Scomunica di Federico II da parte di Gregorio IX, 1572-73, 03 (cropped).jpg",
+   "author": "Giorgio Vasari",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Giorgio_Vasari,_Scomunica_di_Federico_II_da_parte_di_Gregorio_IX,_1572-73,_03_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Antiquity",
+  "cat": "c",
+  "def": "Ang sinaunang panahon ng kasaysayan ng tao, lalo na bago ang Middle Ages, kabilang ang sibilisasyon ng Greece, Rome, at Egypt.",
+  "pal": "Ginagamit din ang plural na antiquities para tukuyin ang mga sinaunang bagay, estatwa, o barya na nagmula sa napakatandang panahon na iyon.",
+  "img": {
+   "pic": "antiquity.jpg",
+   "file": "File:The Parthenon in Athens.jpg",
+   "author": "Steve Swayne",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  }
+ },
+ {
+  "term": "Auspice",
+  "cat": "c",
+  "def": "Proteksyon, suporta, o patnubay mula sa isang tao, organisasyon, o awtoridad (madalas gamitin sa pariralang \"under the auspices of\").",
+  "pal": "Halimbawa, kung ang isang tournament ay ginanap \"under the auspices of the local government,\" ibig sabihin ay suportado, kinikilala, at pinamamahalaan ito sa ilalim ng proteksyon o awtoridad ng lokal na pamahalaan.",
+  "img": {
+   "pic": "auspice.jpg",
+   "file": "File:Augur, Nordisk familjebok.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Augur,_Nordisk_familjebok.png"
+  }
+ },
+ {
+  "term": "Acquisition",
+  "cat": "p",
+  "def": "Ang proseso ng pagbili o pagkuha ng isang kompanya sa kontrol o pagmamay-ari ng isa pang kompanya (o ng isang asset).",
+  "pal": "Madalas itong marinig sa balitang pangnegosyo (halimbawa, nang bilhin ng Facebook/Meta ang Instagram at WhatsApp). Iba ito sa merger kung saan dalawang kompanya ang nagsasanib bilang pantay na bagong kompanya.",
+  "img": {
+   "pic": "acquisition.jpg",
+   "file": "File:Hermandad - friendship.jpg",
+   "author": "Rufino",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg"
+  }
+ },
+ {
+  "term": "Affiliate",
+  "cat": "p",
+  "def": "Isang tao o kompanya na opisyal na konektado o nakipagtulungan sa isang mas malaking organisasyon o brand.",
+  "pal": "Pamilyar ito sa affiliate marketing sa TikTok o Shopee: nagpo-promote ka ng produkto gamit ang sarili mong link, at kapag may bumili sa link mo, binibigyan ka ng komisyon ng seller.",
+  "img": {
+   "pic": "affiliate.jpg",
+   "file": "File:Shopping online with bank card.jpg",
+   "author": "Bogdan Hoyaux / European Commission",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"
+  }
+ },
+ {
+  "term": "Amber",
+  "cat": "s",
+  "def": "Nanigas at naging fossil na dagta (resin) mula sa mga sinaunang puno na kadalasang may ginintuan o kulay-kahel na kintab.",
+  "pal": "Sikat ito dahil minsan ay nakukulong at napreserba sa loob nito ang mga sinaunang insekto, dahon, o alikabok nang milyon-milyong taon (katulad ng pinagmulan ng dinosaur DNA sa pelikulang Jurassic Park).",
+  "img": {
+   "pic": "amber.jpg",
+   "file": "File:Amber2.jpg",
+   "author": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amber2.jpg"
+  }
+ },
+ {
+  "term": "Amoeba",
+  "cat": "s",
+  "def": "Napakaliit at iisang-cell (single-celled) na organismong nabubuhay sa tubig na kayang magbago ng hugis gamit ang mga galaw ng bahagi nito na tinatawag na pseudopods.",
+  "pal": "Makikita lang ito sa ilalim ng microscope. Gumagalaw ito at \"nilalamon\" ang pagkain sa pamamagitan ng pagbalot sa maliliit na bacteria gamit ang malambot at nagbabago-bagong katawan nito.",
+  "img": {
+   "pic": "amoeba.jpg",
+   "file": "File:Amoeba collage.jpg",
+   "author": "Respectively: NIAID, Cymothoa exigua, ja:User:NEON / User:NEON_ja, Jacob Lorenzo-Morales, Naveed A. ",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amoeba_collage.jpg"
+  }
+ },
+ {
+  "term": "Ampacity",
+  "cat": "s",
+  "def": "Ang pinakamataas na dami ng kuryente (amperes) na kayang dalhin ng isang wire o cable nang hindi sobrang umiinit o natutunaw ang insulation nito.",
+  "pal": "Kaya magkaiba ang kapal ng wire ng ilaw at ng aircon—mas mataas ang ampacity ng makapal na wire. Kung magkakabit ka ng malakas na appliance sa manipis na extension wire na mababa ang ampacity, pwedeng mag-overheat ito at magsimula ng sunog.",
+  "img": {
+   "pic": "ampacity.jpg",
+   "file": "File:Extension cord.JPG",
+   "author": "Taylor Cedarmas",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Extension_cord.JPG"
+  }
+ },
+ {
+  "term": "Anemone",
+  "cat": "s",
+  "def": "Tumutukoy sa isang klase ng hayop sa dagat (sea anemone) na kamukha ng bulaklak pero malapit na kamag-anak ng dikya (jellyfish) at korales.",
+  "pal": "Kahit mukhang halaman sa ilalim ng dagat, isa itong carnivorous na hayop na may mga galamay na nakakakuryente o nakakatusok ng maliliit na isda—pero paboritong tirahan ito ng clownfish (tulad ni Nemo) dahil immune sila sa kamandag nito.",
+  "img": {
+   "pic": "anemone.jpg",
+   "file": "File:Anemones5.jpg",
+   "author": "Aviad2001",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anemones5.jpg"
+  }
+ },
+ {
+  "term": "Angiosperm",
+  "cat": "s",
+  "def": "Pinakamalaking grupo ng mga halaman na namumulaklak at gumagawa ng mga buto na nakapaloob sa loob ng isang prutas.",
+  "pal": "Halos lahat ng kilala nating puno at halaman sa paligid—mula sa mangga, palay, kamatis, at rosas—ay angiosperm. Ito ang kabaligtaran ng gymnosperm (tulad ng pine tree) na walang bulaklak at prutas.",
+  "img": {
+   "pic": "angiosperm.jpg",
+   "file": "File:Ranunculus repens 1 (cropped).JPG",
+   "author": "Aiwok",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ranunculus_repens_1_(cropped).JPG"
+  }
+ },
+ {
+  "term": "Atrophy",
+  "cat": "s",
+  "def": "Ang unti-unting pagliit, paghina, o pagkapayat ng isang kalamnan (muscle) o bahagi ng katawan dahil sa kawalan ng gamit, sakit, o kakulangan sa sustansya.",
+  "pal": "Halimbawa, kapag na-cast o nakasemento ang nabaling binti mo nang ilang buwan at hindi mo naigagalaw, mapapansin mong pumapayat at humihina ang kalamnan sa binting iyon—iyon ay muscle atrophy.",
+  "img": {
+   "pic": "atrophy.jpg",
+   "file": "File:Mouse with spinal muscular atrophy.jpg",
+   "author": "US National Institute of Health",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mouse_with_spinal_muscular_atrophy.jpg"
+  }
+ },
+ {
+  "term": "Abolitionism",
+  "cat": "c",
+  "def": "Ang makasaysayang kilusang panlipunan at pampulitika na nanawagan at lumaban upang tuluyang ipagbawal at wakasan ang pang-aalipin (slavery).",
+  "pal": "Isa ito sa pinakamahalagang kilusan sa karapatang pantao noong ika-18 at ika-19 na siglo, na nagresulta sa pagpapalaya ng milyon-milyong alipin at pagpasa ng mga batas laban sa slave trade.",
+  "img": {
+   "pic": "abolitionism.jpg",
+   "file": "File:Frederick Douglass (circa 1879) (cropped).jpg",
+   "author": "George Kendall Warren",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Adage",
+  "cat": "c",
+  "def": "Isang lumang kasabihan o salawikain na matagal nang ginagamit dahil itinuturing itong naglalaman ng karaniwang katotohanan o aral.",
+  "pal": "Halimbawa nito ang \"Better late than never\" o \"Practice makes perfect.\" Parang kapatid ito ng aphorism at proverb, pero mas binibigyang-diin sa adage na subok na ito ng panahon.",
+  "img": {
+   "pic": "adage.jpg",
+   "file": "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+   "author": "Joseph-Siffred Duplessis",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Aftermath",
+  "cat": "c",
+  "def": "Ang mga epekto, bunga, o kalagayan na naiwan pagkatapos ng isang malaki, masama, o nakagigimbal na pangyayari.",
+  "pal": "Madalas itong gamitin sa balita kapag pinag-uusapan ang pinsala at sitwasyon pagkatapos ng isang malakas na bagyo, lindol, o digmaan (halimbawa: \"sa aftermath ng bagyo, libo-libo ang nawalan ng kuryente\").",
+  "img": {
+   "pic": "aftermath.jpg",
+   "file": "File:Haiyan 2013-11-07 1345Z (alternate, borderless).png",
+   "author": "NASA, LAADS Web, HDF File processed by Supportstorm",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Haiyan_2013-11-07_1345Z_(alternate,_borderless).png"
+  }
+ },
+ {
+  "term": "Animism",
+  "cat": "c",
+  "def": "Paniniwala na ang lahat ng bagay sa kalikasan—tulad ng mga puno, bato, ilog, bundok, at hayop—ay may sariling espiritu o buhay na kaluluwa.",
+  "pal": "Ito ang sinaunang paniniwala ng maraming katutubong kultura sa buong mundo, kabilang ang mga sinaunang Pilipino bago dumating ang mga Espanyol (halimbawa, ang paggalang sa mga diwata at anito sa kagubatan at ilog).",
+  "img": {
+   "pic": "animism.jpg",
+   "file": "File:Anitos of Northern tribes (c. 1900, Philippines).jpg",
+   "author": "Frederic H. Sawyer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Anitos_of_Northern_tribes_(c._1900,_Philippines).jpg"
+  }
+ },
+ {
+  "term": "Amendment",
+  "cat": "p",
+  "def": "Pormal na pagbabago, pagdaragdag, o pagwawasto na ginagawa sa isang nakasulat na batas, konstitusyon, o legal na kontrata.",
+  "pal": "Dahil nagbabago ang panahon, inaayos din ng gobyerno ang mga lumang batas gamit ang amendment para manatili itong makabuluhan at patas—gaya ng mga sikat na Amendments sa Konstitusyon ng Estados Unidos.",
+  "img": {
+   "pic": "amendment.jpg",
+   "file": "File:Bill of Rights - DPLA - a65f6d0b6210c18d17c596908ebcf270 (page 1).jpg",
+   "author": "National Archives and Records Administration. Office of the Federal Register. 4/1/1985",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg"
+  }
+ },
+ {
+  "term": "Arson",
+  "cat": "p",
+  "def": "Krimen ng sinasadya at ilegal na pagsunog sa ari-arian, gusali, bahay, o kagubatan ng iba (o kahit sariling ari-arian para makapanloko sa insurance).",
+  "pal": "Hindi ito aksidenteng sunog dahil sa short circuit o nakalimutang kalan; para maging arson, kailangang patunayan na talagang binalak at sinadya itong silaban.",
+  "img": {
+   "pic": "arson.jpg",
+   "file": "File:Fire inside an abandoned convent in Massueville, Quebec, Canada.jpg",
+   "author": "Sylvain Pedneault",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire_inside_an_abandoned_convent_in_Massueville,_Quebec,_Canada.jpg"
+  }
+ }
+]

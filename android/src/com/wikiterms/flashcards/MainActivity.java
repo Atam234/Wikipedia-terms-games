@@ -46,9 +46,9 @@ public class MainActivity extends Activity {
     static final int[] CAT_COLORS = {0xFF1E7BE6, 0xFF9B4DCA, 0xFF12A36B};
 
     static final class Term {
-        final String t, c, e, d, p, author, license, source;
+        final String t, c, e, d, p, author, license, source, pic;
         final int n;
-        Term(int i, String[] r) { n = i; t = r[0]; c = r[1]; e = r[2]; d = r[3]; p = r[4]; author = r[5]; license = r[6]; source = r[7]; }
+        Term(int i, String[] r) { n = i; t = r[0]; c = r[1]; e = r[2]; d = r[3]; p = r[4]; author = r[5]; license = r[6]; source = r[7]; pic = r[8]; }
     }
 
     final List<Term> all = new ArrayList<Term>();
@@ -93,7 +93,7 @@ public class MainActivity extends Activity {
 
         TextView title = tv("Letrang A Flashcards", 26, Color.WHITE, true);
         root.addView(title);
-        TextView sub = tv("48 terms mula sa Wikipedia", 14, 0xEEFFFFFF, false);
+        TextView sub = tv(Terms.A.length + " terms mula sa Wikipedia", 14, 0xEEFFFFFF, false);
         root.addView(sub);
 
         LinearLayout tabRow = new LinearLayout(this);
@@ -298,7 +298,7 @@ public class MainActivity extends Activity {
 
     void showCredits() {
         StringBuilder sb = new StringBuilder("Ang mga larawan ay galing sa Wikimedia Commons at ginamit ayon sa kanilang lisensya.\n\n");
-        for (Term x : all) sb.append(x.t).append("\n").append(x.author).append(" · ").append(x.license).append("\n").append(x.source).append("\n\n");
+        for (Term x : all) if (!x.pic.isEmpty()) sb.append(x.t).append("\n").append(x.author).append(" · ").append(x.license).append("\n").append(x.source).append("\n\n");
         TextView t = tv("", 13, INK, false);
         t.setAutoLinkMask(android.text.util.Linkify.WEB_URLS);
         t.setText(sb.toString());
@@ -457,7 +457,7 @@ public class MainActivity extends Activity {
         return f;
     }
 
-    final LruCache<String, Bitmap> pics = new LruCache<String, Bitmap>(24 * 1024 * 1024) {
+    final LruCache<String, Bitmap> pics = new LruCache<String, Bitmap>(32 * 1024 * 1024) {
         @Override protected int sizeOf(String k, Bitmap b) { return b.getByteCount(); }
     };
 
@@ -468,7 +468,8 @@ public class MainActivity extends Activity {
         if (b != null) return b;
         InputStream in = null;
         try {
-            in = getAssets().open(String.format("pics/%02d.jpg", x.n));
+            if (x.pic.isEmpty()) return placeholder(x);
+            in = getAssets().open("pics/" + x.pic);
             BitmapFactory.Options o = new BitmapFactory.Options();
             o.inSampleSize = sample;
             b = BitmapFactory.decodeStream(in, null, o);
@@ -477,6 +478,24 @@ public class MainActivity extends Activity {
         } finally {
             try { if (in != null) in.close(); } catch (Exception ignored) { }
         }
+        return b;
+    }
+
+    /** Shown when a term has no photo yet: the term on its category colour. */
+    Bitmap placeholder(Term x) {
+        String k = x.n + "/ph";
+        Bitmap b = pics.get(k);
+        if (b != null) return b;
+        b = Bitmap.createBitmap(600, 400, Bitmap.Config.ARGB_8888);
+        android.graphics.Canvas cv = new android.graphics.Canvas(b);
+        cv.drawColor(CAT_COLORS[catIndex(x.c)]);
+        android.graphics.Paint pt = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+        pt.setColor(Color.WHITE);
+        pt.setTypeface(Typeface.DEFAULT_BOLD);
+        pt.setTextAlign(android.graphics.Paint.Align.CENTER);
+        pt.setTextSize(200);
+        cv.drawText(x.t.substring(0, 1), 300, 270, pt);
+        pics.put(k, b);
         return b;
     }
 
@@ -491,6 +510,7 @@ public class MainActivity extends Activity {
     }
 
     TextView credit(Term x) {
+        if (x.pic.isEmpty()) return tv("", 11, MUT, false);
         TextView c = tv("Larawan: " + x.author + " · " + x.license + " · Wikimedia Commons", 11, MUT, false);
         c.setSingleLine(true);
         c.setEllipsize(android.text.TextUtils.TruncateAt.END);
