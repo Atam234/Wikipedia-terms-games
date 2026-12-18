@@ -12,7 +12,7 @@ javac -nowarn -encoding UTF-8 --release 8 -classpath "$SDK" -d "$OUT/classes" \
   $(find src "$OUT/gen" -name '*.java') 2>&1 | grep -v 'warning: \[options\]' || true
 dalvik-exchange --dex --output="$OUT/classes.dex" "$OUT/classes"
 
-aapt package -f -M AndroidManifest.xml -S res -I "$SDK" -F "$OUT/unsigned.apk"
+aapt package -f -M AndroidManifest.xml -S res -A assets -0 jpg -I "$SDK" -F "$OUT/unsigned.apk"
 (cd "$OUT" && aapt add unsigned.apk classes.dex >/dev/null)
 zipalign -f -p 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
 

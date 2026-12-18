@@ -18,6 +18,11 @@ import android.view.ViewGroup;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.OvershootInterpolator;
 import android.widget.FrameLayout;
+import android.widget.ImageView;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.util.LruCache;
+import java.io.InputStream;
 import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
@@ -41,8 +46,9 @@ public class MainActivity extends Activity {
     static final int[] CAT_COLORS = {0xFF1E7BE6, 0xFF9B4DCA, 0xFF12A36B};
 
     static final class Term {
-        final String t, c, e, d, p;
-        Term(String[] r) { t = r[0]; c = r[1]; e = r[2]; d = r[3]; p = r[4]; }
+        final String t, c, e, d, p, author, license, source;
+        final int n;
+        Term(int i, String[] r) { n = i; t = r[0]; c = r[1]; e = r[2]; d = r[3]; p = r[4]; author = r[5]; license = r[6]; source = r[7]; }
     }
 
     final List<Term> all = new ArrayList<Term>();
@@ -75,7 +81,7 @@ public class MainActivity extends Activity {
         super.onCreate(b);
         getWindow().setStatusBarColor(DARK_BG);
         getWindow().setNavigationBarColor(BG);
-        for (String[] r : Terms.A) all.add(new Term(r));
+        for (int i = 0; i < Terms.A.length; i++) all.add(new Term(i, Terms.A[i]));
         for (int i = 0; i < all.size(); i++) order.add(i);
         prefs = getSharedPreferences("flashcards", MODE_PRIVATE);
         known.addAll(prefs.getStringSet("known", new HashSet<String>()));
@@ -244,6 +250,7 @@ public class MainActivity extends Activity {
                 onlyNew = !onlyNew; pos = 0; flipped = false; setMode(0); } });
         }
         addOpt(opts, "I-reset", false, new Runnable() { public void run() { confirmReset(); } });
+        addOpt(opts, "Credits ng larawan", false, new Runnable() { public void run() { showCredits(); } });
         content.addView(hs);
 
         bar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
@@ -287,6 +294,18 @@ public class MainActivity extends Activity {
                         setMode(mode);
                     }
                 }).show();
+    }
+
+    void showCredits() {
+        StringBuilder sb = new StringBuilder("Ang mga larawan ay galing sa Wikimedia Commons at ginamit ayon sa kanilang lisensya.\n\n");
+        for (Term x : all) sb.append(x.t).append("\n").append(x.author).append(" · ").append(x.license).append("\n").append(x.source).append("\n\n");
+        TextView t = tv("", 13, INK, false);
+        t.setAutoLinkMask(android.text.util.Linkify.WEB_URLS);
+        t.setText(sb.toString());
+        t.setPadding(dp(20), dp(12), dp(20), dp(12));
+        ScrollView sv = new ScrollView(this);
+        sv.addView(t);
+        new AlertDialog.Builder(this).setTitle("Credits ng larawan").setView(sv).setPositiveButton("Sarado", null).show();
     }
 
     void confirmReset() {
@@ -438,19 +457,52 @@ public class MainActivity extends Activity {
         return f;
     }
 
-    TextView emojiBox(String e, float sp) {
-        TextView t = tv(e, sp, INK, false);
-        t.setGravity(Gravity.CENTER);
-        t.setBackground(round(SOFT, 20));
-        t.setLetterSpacing(0.08f);
-        return t;
+    final LruCache<String, Bitmap> pics = new LruCache<String, Bitmap>(24 * 1024 * 1024) {
+        @Override protected int sizeOf(String k, Bitmap b) { return b.getByteCount(); }
+    };
+
+    /** Photo of a term from assets/pics, decoded at roughly the size it is shown. */
+    Bitmap pic(Term x, int sample) {
+        String key = x.n + "/" + sample;
+        Bitmap b = pics.get(key);
+        if (b != null) return b;
+        InputStream in = null;
+        try {
+            in = getAssets().open(String.format("pics/%02d.jpg", x.n));
+            BitmapFactory.Options o = new BitmapFactory.Options();
+            o.inSampleSize = sample;
+            b = BitmapFactory.decodeStream(in, null, o);
+            if (b != null) pics.put(key, b);
+        } catch (Exception ignored) {
+        } finally {
+            try { if (in != null) in.close(); } catch (Exception ignored) { }
+        }
+        return b;
+    }
+
+    ImageView picView(Term x, int sample, boolean crop, float radius) {
+        ImageView v = new ImageView(this);
+        v.setImageBitmap(pic(x, sample));
+        v.setScaleType(crop ? ImageView.ScaleType.CENTER_CROP : ImageView.ScaleType.FIT_CENTER);
+        v.setBackground(round(SOFT, radius));
+        v.setClipToOutline(true);
+        v.setContentDescription(x.t);
+        return v;
+    }
+
+    TextView credit(Term x) {
+        TextView c = tv("Larawan: " + x.author + " · " + x.license + " · Wikimedia Commons", 11, MUT, false);
+        c.setSingleLine(true);
+        c.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        return c;
     }
 
     View front(Term x) {
         LinearLayout l = new LinearLayout(this);
         l.setOrientation(LinearLayout.VERTICAL);
         l.addView(tag(x));
-        l.addView(emojiBox(x.e, 64), lp(-1, 0, 1, 12));
+        l.addView(picView(x, 1, false, 20), lp(-1, 0, 1, 12));
+        l.addView(credit(x), lp(-1, -2, 0, 4));
         TextView t = tv(x.t, 30, INK, true);
         t.setGravity(Gravity.CENTER);
         l.addView(t, lp(-1, -2, 0, 14));
@@ -469,13 +521,15 @@ public class MainActivity extends Activity {
         l.addView(tag(x));
         LinearLayout head = new LinearLayout(this);
         head.setGravity(Gravity.CENTER_VERTICAL);
-        head.addView(tv(x.e, 34, INK, false));
+        head.addView(picView(x, 4, true, 14), new LinearLayout.LayoutParams(dp(64), dp(64)));
         TextView t = tv(x.t, 24, INK, true);
         t.setPadding(dp(10), 0, 0, 0);
         head.addView(t);
         l.addView(head, lp(-1, -2, 0, 10));
         l.addView(box("Definition", x.d, 18, true), lp(-1, -2, 0, 12));
         l.addView(box("Paliwanag", x.p, 16, false), lp(-1, -2, 0, 10));
+        l.addView(picView(x, 2, false, 16), lp(-1, dp(190), 0, 12));
+        l.addView(credit(x), lp(-1, -2, 0, 4));
         return sv;
     }
 
@@ -499,7 +553,8 @@ public class MainActivity extends Activity {
         l.setOrientation(LinearLayout.VERTICAL);
         sv.addView(l);
         l.addView(tag(x));
-        l.addView(emojiBox(x.e, 56), lp(-1, dp(150), 0, 12));
+        l.addView(picView(x, 1, false, 20), lp(-1, dp(240), 0, 12));
+        l.addView(credit(x), lp(-1, -2, 0, 4));
         TextView t = tv(x.t, 28, INK, true);
         t.setGravity(Gravity.CENTER);
         l.addView(t, lp(-1, -2, 0, 12));
@@ -598,7 +653,10 @@ public class MainActivity extends Activity {
         sv.addView(c);
         c.addView(tag(qAns));
         c.addView(tv(rev ? "Anong definition ng term na ito?" : "Anong term ang tinutukoy?", 15, MUT, true), lp(-1, -2, 0, 10));
-        if (rev) c.addView(tv(qAns.e + "  " + qAns.t, 26, INK, true), lp(-1, -2, 0, 6));
+        if (rev) {
+            c.addView(picView(qAns, 2, false, 18), lp(-1, dp(200), 0, 8));
+            c.addView(tv(qAns.t, 26, INK, true), lp(-1, -2, 0, 8));
+        }
         else { TextView q = tv(qAns.d, 19, INK, true); q.setLineSpacing(0, 1.2f); c.addView(q, lp(-1, -2, 0, 6)); }
 
         for (int i = 0; i < 4; i++) {
@@ -609,11 +667,15 @@ public class MainActivity extends Activity {
                 if (o == qAns) { bg = OK; fg = Color.WHITE; }
                 else if (i == qPick) { bg = INK; fg = Color.WHITE; }
             }
-            TextView b = tv(rev ? o.d : o.e + "   " + o.t, rev ? 15 : 18, fg, !rev);
-            b.setBackground(round(bg, 16));
-            b.setPadding(dp(14), dp(12), dp(14), dp(12));
-            b.setMinHeight(dp(52));
+            LinearLayout b = new LinearLayout(this);
             b.setGravity(Gravity.CENTER_VERTICAL);
+            b.setBackground(round(bg, 16));
+            b.setPadding(dp(8), dp(8), dp(14), dp(8));
+            b.setMinimumHeight(dp(60));
+            if (!rev) b.addView(picView(o, 8, true, 12), new LinearLayout.LayoutParams(dp(52), dp(52)));
+            TextView bt = tv(rev ? o.d : o.t, rev ? 15 : 18, fg, !rev);
+            bt.setPadding(dp(rev ? 6 : 12), 0, 0, 0);
+            b.addView(bt, new LinearLayout.LayoutParams(0, -2, 1));
             c.addView(b, lp(-1, -2, 0, 10));
             b.setOnClickListener(new View.OnClickListener() {
                 public void onClick(View v) {
@@ -661,13 +723,11 @@ public class MainActivity extends Activity {
             LinearLayout tile = new LinearLayout(this);
             tile.setOrientation(LinearLayout.VERTICAL);
             tile.setGravity(Gravity.CENTER);
-            tile.setPadding(dp(8), dp(12), dp(8), dp(12));
+            tile.setPadding(dp(6), dp(6), dp(6), dp(10));
             GradientDrawable g = round(CARD, 18);
             if (known.contains(x.t)) g.setStroke(dp(3), OK);
             tile.setBackground(g);
-            TextView e = tv(x.e, 30, INK, false);
-            e.setGravity(Gravity.CENTER);
-            tile.addView(e);
+            tile.addView(picView(x, 4, true, 14), new LinearLayout.LayoutParams(-1, dp(110)));
             TextView t = tv(x.t, 15, INK, true);
             t.setGravity(Gravity.CENTER);
             tile.addView(t, lp(-1, -2, 0, 4));
