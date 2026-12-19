@@ -3,6 +3,7 @@
 
     python3 tools/flashcards.py add data/batches/FILE.txt   # parse pasted batches, skip duplicates
     python3 tools/flashcards.py images                      # find + download a photo for terms without one
+    python3 tools/flashcards.py credits                     # fill in author/license for photos fetched while rate-limited
     python3 tools/flashcards.py gen                         # write Terms.java for the Android app
     python3 tools/flashcards.py sheet OUT.png               # contact sheet of all photos, for checking
 
@@ -26,6 +27,7 @@ DATA = os.path.join(ROOT, "data", "terms.json")
 OVERRIDES = os.path.join(ROOT, "data", "image_overrides.txt")
 PICS = os.path.join(ROOT, "android", "assets", "pics")
 JAVA = os.path.join(ROOT, "android", "src", "com", "wikiterms", "flashcards", "Terms.java")
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", ".wikicache.json")
 UA = {"User-Agent": "FlashcardsBuilder/1.0 (educational flashcard app)"}
 
 # Section headings -> category. Decided by the first word of the heading.
@@ -165,8 +167,8 @@ def cmd_add(files):
 
 
 # ---------- images ----------
-def get(url, as_json=True):
-    for i in range(8):
+def get(url, as_json=True, tries=12):
+    for i in range(tries):
         try:
             b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
             if as_json:
@@ -176,14 +178,16 @@ def get(url, as_json=True):
                 return j
             return b
         except Exception as e:
-            print("   retry:", str(e)[:70], flush=True)
-            time.sleep(8 + i * 8)
+            if getattr(e, "code", None) == 404:
+                raise
+            print("   retry:", str(e)[:40], url[:90], flush=True)
+            time.sleep(min(20 + i * 20, 120))
     raise RuntimeError("giving up on " + url)
 
 
-def api(host, **params):
+def api(host, tries=12, **params):
     params.update(format="json", formatversion=2)
-    return get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(params))
+    return get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(params), tries=tries)
 
 
 def overrides():
@@ -197,13 +201,33 @@ def overrides():
     return o
 
 
-def lead_images(titles):
-    """Wikipedia article titles -> lead image file name (free images only)."""
+def lead_images_rest(titles):
+    """Wikipedia article titles -> lead image file name (Commons images only).
+    Uses the REST page summary, which is far less rate-limited than the action API."""
+    found = {}
+    for t in titles:
+        try:
+            j = get("https://en.wikipedia.org/api/rest_v1/page/summary/"
+                    + urllib.parse.quote(t.replace(" ", "_"), safe=""))
+        except Exception:
+            continue
+        src = (j.get("originalimage") or {}).get("source", "")
+        if "/wikipedia/commons/" in src:
+            parts = src.split("?")[0].split("/")
+            name = urllib.parse.unquote(parts[-2] if "/thumb/" in src else parts[-1])
+            found[t] = "File:" + name.replace("_", " ")
+        print("   lookup", t, "->", found.get(t), flush=True)
+        time.sleep(4)
+    return found
+
+
+def lead_images(titles, tries=12):
+    """Wikipedia article titles -> lead image file name (free images only), 40 titles per request."""
     found = {}
     for i in range(0, len(titles), 40):
         chunk = titles[i:i + 40]
         j = api("en.wikipedia.org", action="query", titles="|".join(chunk), prop="pageimages",
-                piprop="name", redirects=1)
+                piprop="name", redirects=1, tries=tries)
         q = j["query"]
         back = {}
         for n in q.get("normalized", []):
@@ -220,11 +244,34 @@ def lead_images(titles):
     return found
 
 
-def file_info(files):
+def thumb_host(u):
+    """Scaled thumbnails come from thumb.wikimedia.org; originals only from upload.wikimedia.org."""
+    if "/thumb/" in u:
+        return u.replace("upload.wikimedia.org", "thumb.wikimedia.org")
+    return u.replace("thumb.wikimedia.org", "upload.wikimedia.org")
+
+
+def direct_info(f):
+    """Thumbnail URL computed from the Commons file name (no API call); credits pending."""
+    import hashlib
+    name = f[5:].replace(" ", "_")
+    h = hashlib.md5(name.encode("utf-8")).hexdigest()
+    q = urllib.parse.quote(name)
+    ext = name.rsplit(".", 1)[-1].lower()
+    tn = "960px-" + q + (".png" if ext == "svg" else ".jpg" if ext in ("tif", "tiff") else "")
+    if ext in ("tif", "tiff"):
+        tn = "lossy-page1-" + tn
+    return {"file": f, "thumb": f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{tn}",
+            "orig": f"https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{q}",
+            "source": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(f.replace(" ", "_")),
+            "author": "see source", "license": "see source", "pending": True}
+
+
+def file_info(files, tries=12):
     info = {}
     for i in range(0, len(files), 40):
         j = api("commons.wikimedia.org", action="query", titles="|".join(files[i:i + 40]),
-                prop="imageinfo", iiprop="url|extmetadata|mime", iiurlwidth=800)
+                prop="imageinfo", iiprop="url|extmetadata|mime", iiurlwidth=960, tries=tries)
         norm = {n["to"]: n["from"] for n in j["query"].get("normalized", [])}
         for p in j["query"].get("pages", []):
             if not p.get("imageinfo"):
@@ -232,7 +279,7 @@ def file_info(files):
             ii = p["imageinfo"][0]
             m = ii.get("extmetadata", {})
             g = lambda k: re.sub(r"\s+", " ", re.sub("<[^>]+>", "", m.get(k, {}).get("value", ""))).strip()
-            rec = {"file": p["title"], "thumb": ii.get("thumburl", "").replace("thumb.wikimedia.org", "upload.wikimedia.org"),
+            rec = {"file": p["title"], "thumb": thumb_host(ii.get("thumburl", "")),
                    "source": ii.get("descriptionurl", ""), "author": g("Artist")[:100] or "Unknown",
                    "license": g("LicenseShortName") or "see source"}
             info[p["title"]] = rec
@@ -282,7 +329,20 @@ def cmd_images(redo=()):
         want[t["term"]] = candidates(t["term"], ov)
     direct = {term: c[0] for term, c in want.items() if c[0].startswith("File:")}
     articles = sorted({c for term, cs in want.items() if term not in direct for c in cs})
-    leads = lead_images(articles) if articles else {}
+    cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {"leads": {}, "info": {}}
+    need = [a for a in articles if a not in cache["leads"]]
+    while need:  # 40 titles per action-API call when allowed, else one through the REST summary
+        part = need[:40]
+        try:
+            got = lead_images(part, tries=1)
+        except Exception:
+            part = need[:1]
+            got = lead_images_rest(part)
+        for a in part:
+            cache["leads"][a] = got.get(a)
+        need = need[len(part):]
+        json.dump(cache, open(CACHE, "w"))
+    leads = {a: cache["leads"][a] for a in articles if cache["leads"].get(a)}
     chosen = {}
     for term, cs in want.items():
         if term in direct:
@@ -292,7 +352,22 @@ def cmd_images(redo=()):
             if c in leads:
                 chosen[term] = leads[c]
                 break
-    info = file_info(sorted(set(chosen.values()))) if chosen else {}
+    files = sorted(set(chosen.values()))
+    need = [f for f in files if f not in cache["info"]]
+    for i in range(0, len(need), 20):
+        part = need[i:i + 20]
+        try:
+            got = file_info(part, tries=2)
+        except Exception:
+            print("   Commons info is rate-limited; using direct thumbnails (credits filled in later)", flush=True)
+            break
+        for f in part:
+            cache["info"][f] = got.get(f)
+        json.dump(cache, open(CACHE, "w"))
+    info = {f: cache["info"][f] or direct_info(f) for f in files if f in cache["info"]}
+    for f in files:
+        if f not in info:
+            info[f] = direct_info(f)
     missing = []
     for t in todo:
         f = chosen.get(t["term"])
@@ -301,14 +376,33 @@ def cmd_images(redo=()):
             missing.append(t["term"])
             continue
         name = slug(t["term"]) + ".jpg"
+        if any(o is not t and (o.get("img") or {}).get("pic") == name for o in terms):
+            # e.g. "Cortex (Plant)" next to "Cortex (Cerebral Cortex)": keep the bracket in the name
+            name = re.sub(r"[^a-z0-9]+", "-", t["term"].lower()).strip("-") + ".jpg"
         try:
-            save_pic(get(rec["thumb"], as_json=False), os.path.join(PICS, name))
+            try:
+                data = get(rec["thumb"], as_json=False, tries=4)
+            except Exception:
+                if not rec.get("orig"):
+                    raise
+                data = get(rec["orig"], as_json=False, tries=4)  # small originals have no 960px thumb
+            for attempt in range(3):
+                try:
+                    save_pic(data, os.path.join(PICS, name))
+                    break
+                except Exception:
+                    if attempt == 2:
+                        raise
+                    time.sleep(15)  # a rate-limit page instead of the picture: wait and fetch again
+                    data = get(rec["thumb"], as_json=False, tries=4)
         except Exception as e:
             print("  could not save", t["term"], e)
             missing.append(t["term"])
             continue
         t["img"] = {"pic": name, "file": rec["file"], "author": rec["author"],
                     "license": rec["license"], "source": rec["source"]}
+        if rec.get("pending"):
+            t["img"]["pending"] = True
         print(f"  {t['term']}  ->  {rec['file']}  ({rec['license']})", flush=True)
         save(terms)
         time.sleep(1.5)
@@ -340,6 +434,24 @@ def cmd_gen():
     print(f"Wrote {len(terms)} terms ({n} with photos) to {os.path.relpath(JAVA, ROOT)}")
 
 
+def cmd_credits():
+    """Fill in author and license for photos downloaded while the Commons API was rate-limited."""
+    terms = load()
+    todo = [t for t in terms if (t.get("img") or {}).get("pending")]
+    files = sorted({t["img"]["file"] for t in todo})
+    print(f"{len(todo)} photos need credits ({len(files)} files).")
+    for i in range(0, len(files), 20):
+        got = file_info(files[i:i + 20])
+        for t in todo:
+            rec = got.get(t["img"]["file"])
+            if rec:
+                t["img"].update(author=rec["author"], license=rec["license"], source=rec["source"])
+                t["img"].pop("pending", None)
+        save(terms)
+    left = [t["term"] for t in terms if (t.get("img") or {}).get("pending")]
+    print("Still pending:", ", ".join(left) if left else "none")
+
+
 def cmd_sheet(out, start=0, count=60):
     from PIL import Image, ImageDraw
     terms = load()[start:start + count]
@@ -365,6 +477,8 @@ if __name__ == "__main__":
         cmd_add(a[1:])
     elif a[0] == "images":
         cmd_images(a[a.index("--redo") + 1:] if "--redo" in a else ())
+    elif a and a[0] == "credits":
+        cmd_credits()
     elif a[0] == "gen":
         cmd_gen()
     elif a[0] == "sheet":

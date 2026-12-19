@@ -3394,7 +3394,7 @@
   "def": "Device o software sa computer networking na nagdudugtong sa dalawang magkaibang local area network (LAN) upang kumilos sila bilang iisang malaking network.",
   "pal": "Parang tulay na nagkokonekta sa dalawang magkatabing subdivision—tinitingnan nito ang mga dumadaang data (MAC address) at pinapadaan lang ang mga kailangan talagang pumunta sa kabilang side para hindi bumagal ang koneksyon.",
   "img": {
-   "pic": "bridge.jpg",
+   "pic": "bridge-network-bridge.jpg",
    "file": "File:4 port netgear ethernet hub.jpg",
    "author": "The original uploader was Plugwash at Wikimedia Commons.",
    "license": "Public domain",
@@ -4959,6 +4959,3737 @@
    "author": "Bangko Sentral ng Pilipinas (Philippine Central Bank)",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Bangko_Sentral_ng_Pilipinas_2020_logo.png"
+  }
+ },
+ {
+  "term": "Cache",
+  "cat": "s",
+  "def": "Napakabilis pero maliit na uri ng memory (sa hardware o software) na nagtatago ng pansamantalang kopya ng mga madalas gamiting data upang mas mabilis itong makuha sa susunod.",
+  "pal": "Parang paglalagay ng paborito mong ballpen at notebook sa mismong desk mo imbes na kunin pa sa malayong cabinet bawat minuto. Sa browser o phone app, pinapabilis ng cache ang pag-load ng mga website na lagi mong binibisita.",
+  "img": {
+   "pic": "cache.jpg",
+   "file": "File:168 pin and 184 pin DIMM.jpg",
+   "author": "Veeblefetzer",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:168_pin_and_184_pin_DIMM.jpg"
+  }
+ },
+ {
+  "term": "Capacitor",
+  "cat": "s",
+  "def": "Elektronikong component na nag-iimbak at naglalabas ng electrical energy sa anyo ng electric field sa pagitan ng dalawang conducting plates.",
+  "pal": "Parang napakaliit na \"rechargeable battery\" na sobrang bilis mag-charge at mag-discharge. Ginagamit ito sa mga circuit para pakinisin ang boltahe (filtering), iwasan ang voltage drop, o patagalin ang isang signal (timing).",
+  "img": {
+   "pic": "capacitor.jpg",
+   "file": "File:Capacitors (7189597135).jpg",
+   "author": "Eric Schrader from San Francisco, CA, United States",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Capacitors_(7189597135).jpg"
+  }
+ },
+ {
+  "term": "Catalyst",
+  "cat": "s",
+  "def": "Isang sangkap na nagpapabilis ng chemical reaction nang hindi ito nauubos o permanenteng nababago sa proseso.",
+  "pal": "Sa katawan natin, ang mga enzymes ay catalyst na tumutulong tunawin ang pagkain nang mabilis. Sa totoong buhay, ginagamit din ang salitang ito para sa isang tao o pangyayari na nagpapasimula o nagpapabilis ng malaking pagbabago.",
+  "img": {
+   "pic": "catalyst.jpg",
+   "file": "File:Catalysts.JPG",
+   "author": "Shubhrapdil",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Catalysts.JPG"
+  }
+ },
+ {
+  "term": "Cell",
+  "cat": "s",
+  "def": "Ang pinakamaliit at pangunahing buhay na yunit na bumubuo sa lahat ng organismong may buhay (tao, hayop, halaman, at bacteria).",
+  "pal": "Kung ang bahay ay gawa sa libo-libong hollow blocks, ang katawan mo ay gawa sa trilyon-trilyong cell. May sarili silang trabaho—may muscle cells sa braso, brain cells (neurons) sa ulo, at blood cells na nagdadala ng oxygen.",
+  "img": {
+   "pic": "cell.jpg",
+   "file": "File:Typical human cell.tif",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Typical_human_cell.tif"
+  }
+ },
+ {
+  "term": "Circuit",
+  "cat": "s",
+  "def": "Isang saradong daanan (closed loop) kung saan maaaring dumaloy ang kuryente mula sa power source, dumaan sa mga component (tulad ng LED o motor), at bumalik sa pinagmulan.",
+  "pal": "Parang track ng karera: kailangan walang putol para tuloy-tuloy na umikot ang kuryente. Kapag pinindot mo ang switch para patayin ang ilaw, \"binubuksan\" mo ang circuit (open circuit) para maputol ang daloy.",
+  "img": {
+   "pic": "circuit.jpg",
+   "file": "File:Intel 8742 153056995.jpg",
+   "author": "Ioan Sameli",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Intel_8742_153056995.jpg"
+  }
+ },
+ {
+  "term": "Cloud Computing",
+  "cat": "s",
+  "def": "Ang pagbibigay ng mga serbisyo sa computer—tulad ng storage, servers, databases, at software—sa pamamagitan ng internet sa halip na sa sarili mong hard drive.",
+  "pal": "Kapag nag-save ka ng litrato sa Google Drive o naglaro ng online game, nasa \"cloud\" iyon—ibig sabihin, naka-store iyon sa malalaking server ng kompanya sa ibang bansa at naa-access mo kahit saan basta may internet.",
+  "img": {
+   "pic": "cloud-computing.jpg",
+   "file": "File:Cloud computing.svg",
+   "author": "Sam Johnston",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cloud_computing.svg"
+  }
+ },
+ {
+  "term": "Capitalism",
+  "cat": "c",
+  "def": "Sistemang pang-ekonomiya kung saan ang mga negosyo, pabrika, at yaman ay karaniwang pagmamay-ari ng mga pribadong tao o kompanya at gumagalaw batay sa tubo (profit) at kompetisyon sa merkado.",
+  "pal": "Sa sistemang ito, kung ano ang gusto at kayang bilhin ng mga tao (supply and demand) ang nagtatakda kung ano ang gagawin at magkano ito ibebenta—kumpara sa socialism kung saan gobyerno ang may malaking kontrol sa mga industriya.",
+  "img": {
+   "pic": "capitalism.jpg",
+   "file": "File:New York Stock Exchange Facade 2015.jpg",
+   "author": "Jeffrey Zeldman from Manhattan, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg"
+  }
+ },
+ {
+  "term": "Censorship",
+  "cat": "c",
+  "def": "Ang opisyal na pagpigil, pagbura, o pagbabawal sa mga aklat, balita, pelikula, o online post na itinuturing ng gobyerno o awtoridad na nakasasama, malaswa, o banta sa kapangyarihan.",
+  "pal": "Minsan ginagawa ito para protektahan ang mga bata (tulad ng age rating sa pelikula), pero madalas din itong ginagamit ng mga diktador para patahimikin ang mga kritiko at itago ang katotohanan.",
+  "img": {
+   "pic": "censorship.jpg",
+   "file": "File:The House of Leaves - Burning 4.jpg",
+   "author": "LearningLark",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_House_of_Leaves_-_Burning_4.jpg"
+  }
+ },
+ {
+  "term": "Civilization",
+  "cat": "c",
+  "def": "Isang maunlad at organisadong lipunan ng tao na may mga lungsod, sistema ng pamahalaan, pagsulat, batas, sining, at kalakalan.",
+  "pal": "Bago nabuo ang mga sibilisasyon (tulad ng Egypt, Mesopotamia, at Indus Valley), palipat-lipat lang ang mga tao sa pangangaso. Nang magtayo sila ng permanenteng bayan at sistema ng batas, doon nagsimula ang civilization.",
+  "img": {
+   "pic": "civilization.jpg",
+   "file": "File:Standard of Ur - Peace Panel - Sumer.jpg",
+   "author": "Juan Carlos Fonseca Mata",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace_Panel_-_Sumer.jpg"
+  }
+ },
+ {
+  "term": "Culture",
+  "cat": "c",
+  "def": "Ang kabuuang paraan ng pamumuhay ng isang grupo ng tao, kabilang ang kanilang wika, tradisyon, paniniwala, pagkain, musika, at pakikitungo sa isa't isa.",
+  "pal": "Sa Pilipinas, halimbawa ng ating kultura ang pagmamano, bayanihan, pagkain ng kanin sa halos lahat ng ulam, at pagiging malapit sa pamilya.",
+  "img": {
+   "pic": "culture.jpg",
+   "file": "File:9 Bisonte Magdaleniense polícromo.jpg",
+   "author": "Museo de Altamira y D. Rodríguez",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+  }
+ },
+ {
+  "term": "Constitution",
+  "cat": "p",
+  "def": "Ang pinakamataas na batas (supreme law) ng isang bansa na nagtatakda ng estruktura ng gobyerno, kapangyarihan ng mga pinuno, at mga pangunahing karapatan ng mga mamamayan.",
+  "pal": "Parang \"rulebook\" o \"manual\" ito ng buong bansa. Walang batas na pwedeng ipasa ang Kongreso o utos na pwedeng ilabas ang Presidente na labag sa nakasulat sa Constitution. Batch 2",
+  "img": {
+   "pic": "constitution.jpg",
+   "file": "File:Constitution de l'an XII. Page 1 - Archives Nationales - AE-II-1512.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Constitution_de_l%27an_XII._Page_1_-_Archives_Nationales_-_AE-II-1512.jpg"
+  }
+ },
+ {
+  "term": "Carbon Footprint",
+  "cat": "s",
+  "def": "Ang kabuuang dami ng greenhouse gases (lalo na ang carbon dioxide at methane) na nalilikha ng mga gawain ng isang tao, produkto, o kompanya.",
+  "pal": "Halimbawa, kapag madalas kang gumamit ng kuryente mula sa coal power plant o sumakay sa sasakyang gumagamit ng gasolina, mas lumalaki ang carbon footprint mo. Ang paglipat sa solar o pagbibisikleta ay nakakabawas dito.",
+  "img": {
+   "pic": "carbon-footprint.jpg",
+   "file": "File:Bełchatów Elektrownia.jpg",
+   "author": "Morgre",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Be%C5%82chat%C3%B3w_Elektrownia.jpg"
+  }
+ },
+ {
+  "term": "Cathode",
+  "cat": "s",
+  "def": "Ang electrode kung saan lumalabas ang kuryente sa isang polarized device—sa karaniwang LED o diode, ito ang negative (-) terminal.",
+  "pal": "Katambal ito ng anode (positive). Sa LED, madaling makilala ang cathode dahil ito ang mas maikling paa at may patag (flat) na gilid sa plastic na katawan ng ilaw.",
+  "img": {
+   "pic": "cathode.jpg",
+   "file": "File:Copper cathode 2.svg",
+   "author": "Original work:File:Zinc anode 2.png by User:MichelJullian (talk) Derivative work: KES47 (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Copper_cathode_2.svg"
+  }
+ },
+ {
+  "term": "Centrifugal Force",
+  "cat": "s",
+  "def": "Ang nararamdamang puwersa na tila nagtutulak palabas mula sa gitna kapag ang isang bagay ay umiikot sa bilog na landas.",
+  "pal": "Ito ang dahilan kung bakit natutulak ka sa gilid ng pinto kapag mabilis na lumiko ang kotse, o kung bakit natutuyo ang damit sa spin dryer ng washing machine—tinutulak nito ang tubig palabas sa mga butas ng drum.",
+  "img": {
+   "pic": "centrifugal-force.jpg",
+   "file": "File:Frankfurt am Main, Mainfest 2026 - swing ride.jpg",
+   "author": "Dr. Thomas Liptak",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Mainfest_2026_-_swing_ride.jpg"
+  }
+ },
+ {
+  "term": "Compiler",
+  "cat": "s",
+  "def": "Isang espesyal na computer program na nagsasalin ng source code (na isinulat ng tao sa wika tulad ng C, C++, o Java) patungo sa machine code (mga 0 at 1) na kayang basahin at patakbuhin ng processor.",
+  "pal": "Kapag pinindot mo ang \"Upload/Compile\" sa Arduino IDE o ArduinoDroid, ang compiler ang nagche-check ng mga error (tulad ng nakalimutang semicolon ;) at ginagawang binary ang code mo bago ito ipadala sa board.",
+  "img": {
+   "pic": "compiler.jpg",
+   "file": "File:JGRASP+hello world.png",
+   "author": "--CFeyecare (talk) 17:51, 28 June 2008 (UTC)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:JGRASP%2Bhello_world.png"
+  }
+ },
+ {
+  "term": "Conductor",
+  "cat": "s",
+  "def": "Materyal na nagpapahintulot sa mabilis at madaling pagdaloy ng kuryente o init (kabaligtaran ng insulator).",
+  "pal": "Halos lahat ng metal—lalo na ang copper (tanso), aluminum, at silver—ay magagandang conductor kaya gawa sa tanso ang mga wire sa bahay at sa charger ng cellphone.",
+  "img": {
+   "pic": "conductor.jpg",
+   "file": "File:Lautsprecherkabel Makro nah.jpg",
+   "author": "RobertKuhlmann",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lautsprecherkabel_Makro_nah.jpg"
+  }
+ },
+ {
+  "term": "CPU (Central Processing Unit)",
+  "cat": "s",
+  "def": "Ang pangunahing chip sa loob ng computer, smartphone, o server na nagsasagawa ng mga kalkulasyon at nagpapatakbo ng mga instruksyon ng software.",
+  "pal": "Tinatawag itong \"utak\" ng computer. Bawat pag-tap mo sa screen, pag-type, o pagbukas ng app ay pinoproseso ng CPU nang bilyon-bilyong beses bawat segundo (GHz).",
+  "img": {
+   "pic": "cpu.jpg",
+   "file": "File:Intel i9-14900KF CPU.jpg",
+   "author": "Pstrahl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg"
+  }
+ },
+ {
+  "term": "Caricature",
+  "cat": "c",
+  "def": "Larawan o paglalarawan ng isang tao kung saan sinasadyang palakihin o i-exaggerate ang kanyang pisikal na katangian o ugali upang magpatawa o pumuna.",
+  "pal": "Madalas itong makita sa mga editorial cartoon sa dyaryo—halimbawa, iginuguhit ang isang politiko na may napakalaking ulo, tenga, o ilong pero madali mo pa ring makilala kung sino siya.",
+  "img": {
+   "pic": "caricature.jpg",
+   "file": "File:John Hamilton Mortimer - A Caricature Group - Google Art Project.jpg",
+   "author": "John Hamilton Mortimer (1740 - 1779) – Artist (British) Born in Eastbourne. Died in Covent Garden. D",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Hamilton_Mortimer_-_A_Caricature_Group_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Chronology",
+  "cat": "c",
+  "def": "Ang pagkakasunod-sunod ng mga pangyayari batay sa oras o petsa kung kailan sila naganap (mula sa pinakauna hanggang sa pinakahuli).",
+  "pal": "Napakahalaga nito sa kasaysayan (timeline) at sa pagsisiyasat ng krimen—kailangan mong malaman kung alin ang nauna at alin ang nahuli para maintindihan ang sanhi at bunga.",
+  "img": {
+   "pic": "chronology.jpg",
+   "file": "File:A New Chart of History color.jpg",
+   "author": "Joseph Priestley",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_New_Chart_of_History_color.jpg"
+  }
+ },
+ {
+  "term": "Colonialism",
+  "cat": "c",
+  "def": "Patakaran o kasanayan kung saan ang isang makapangyarihang bansa ay sumasakop, kumokontrol, at nananamantala sa ibang lupain at tao upang makuha ang likas na yaman at palawakin ang teritoryo nito.",
+  "pal": "Dumanas nito ang Pilipinas sa ilalim ng Espanya (mahigit 300 taon), Estados Unidos, at Japan—na malalim na nakaapekto sa ating wika, relihiyon, pangalan, at kultura.",
+  "img": {
+   "pic": "colonialism.jpg",
+   "file": "File:Landing of Columbus (2) (cropped).jpg",
+   "author": "John Vanderlyn",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2)_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Consensus",
+  "cat": "c",
+  "def": "Pangkalahatang pagkakasundo o pagkakaisa ng karamihan o ng buong grupo tungkol sa isang desisyon o pananaw.",
+  "pal": "Hindi nito palaging kailangan na 100% pare-pareho ang gusto ng lahat—sapat na na tanggap ng grupo ang napagkasunduan at handa silang suportahan ito upang makapagpatuloy.",
+  "img": {
+   "pic": "consensus.jpg",
+   "file": "File:Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg",
+   "author": "Wikiolo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg"
+  }
+ },
+ {
+  "term": "Collateral",
+  "cat": "p",
+  "def": "Isang mahalagang ari-arian (tulad ng titulo ng lupa, bahay, o sasakyan) na isinasangla o ipinapangako ng umuutang bilang garantiya sa bangko.",
+  "pal": "Kapag hindi nabayaran ng umutang ang loan, may legal na karapatan ang bangko na kunin at ibenta ang collateral para mabawi ang perang pinahiram nila.",
+  "img": {
+   "pic": "collateral.jpg",
+   "file": "File:Leihhaus 20140220.jpg",
+   "author": "Norbert Utz",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Leihhaus_20140220.jpg"
+  }
+ },
+ {
+  "term": "Copyright",
+  "cat": "p",
+  "def": "Legal na karapatan na nagpoprotekta sa orihinal na may-akda ng isang likha (tulad ng libro, kanta, litrato, pelikula, o software code) laban sa ilegal na pagkopya o paggamit ng iba.",
+  "pal": "Ito ang dahilan kung bakit hindi mo basta pwedeng ilagay ang sikat na kanta sa background ng YouTube video mo para pagkakitaan nang walang pahintulot o lisensya mula sa artist o record label. Batch 3",
+  "img": {
+   "pic": "copyright.jpg",
+   "file": "File:Intellectual property Noun project.svg",
+   "author": "Arthur Shlain",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg"
+  }
+ },
+ {
+  "term": "Calibration",
+  "cat": "s",
+  "def": "Proseso ng pagsuri, pag-adjust, at pagtama ng isang panukat o sensor sa pamamagitan ng pagkumpara nito sa isang kilala at eksaktong pamantayan (standard).",
+  "pal": "Kahit ang mga timbangan, thermometer, o soil moisture sensor sa Arduino ay kailangan ng calibration paminsan-minsan para masigurong ang \"1 kilo\" o \"30 °C\" na ipinapakita nito ay talagang tama at hindi lumilihis.",
+  "img": {
+   "pic": "calibration.jpg",
+   "file": "File:Balance à tabac 1850.JPG",
+   "author": "Photographie personnelle User:Poussin jean",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Balance_%C3%A0_tabac_1850.JPG"
+  }
+ },
+ {
+  "term": "Centripetal Force",
+  "cat": "s",
+  "def": "Ang totoong puwersa na humihila sa isang umiikot na bagay papasok patungo sa gitna ng bilog upang mapanatili ito sa kurbadong landas.",
+  "pal": "Parang tali na hawak mo habang iniikot mo ang isang bola—ang hila ng kamay mo sa tali ang centripetal force. Sa kalawakan, ang gravity ng araw ang centripetal force na pumipigil sa Earth na lumipad nang diretso palabas ng Solar System.",
+  "img": {
+   "pic": "centripetal-force.jpg",
+   "file": "File:3A9A0218.jpg",
+   "author": "Daltoro",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:3A9A0218.jpg"
+  }
+ },
+ {
+  "term": "Chromosome",
+  "cat": "s",
+  "def": "Mahaba at mahigpit na nakabalot na hibla ng DNA at protina sa loob ng nucleus ng bawat cell na nagdadala ng mga genes (mana mula sa magulang).",
+  "pal": "Kung ang DNA ay parang napakahabang \"instruction manual\" ng katawan mo, ang mga chromosome naman ay parang mga kabanata o libro na nag-aayos nito. Ang tao ay karaniwang may 46 chromosomes (23 pares).",
+  "img": {
+   "pic": "chromosome.jpg",
+   "file": "File:NHGRI human male karyotype.png",
+   "author": "Courtesy: National Human Genome Research Institute",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NHGRI_human_male_karyotype.png"
+  }
+ },
+ {
+  "term": "Clock Speed",
+  "cat": "s",
+  "def": "Ang bilis ng pagtakbo ng isang processor (CPU o microcontroller), na sinusukat sa bilang ng cycles na nagagawa nito bawat segundo (MHz o GHz).",
+  "pal": "Halimbawa, ang Arduino Uno ay tumatakbo sa 16 MHz (16 milyong cycle bawat segundo), habang ang modernong smartphone o laptop ay umaabot sa 3 GHz+ (3 bilyong cycle bawat segundo)—mas mataas, mas mabilis ang pagproseso ng mga simpleng utos.",
+  "img": {
+   "pic": "clock-speed.jpg",
+   "file": "File:Arduino Logo.svg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Arduino_Logo.svg"
+  }
+ },
+ {
+  "term": "Combustion",
+  "cat": "s",
+  "def": "Isang mabilis na kemikal na reaksyon sa pagitan ng panggatong (fuel) at oxygen na naglalabas ng init at liwanag (apoy).",
+  "pal": "Ito ang nagpapagana sa kalan ng gas, sa internal combustion engine ng mga kotse at motorsiklo (pagsunog ng gasolina sa loob ng makina), at sa mga rocket.",
+  "img": {
+   "pic": "combustion.jpg",
+   "file": "File:Fire, Fireplace, Rostov-on-Don, Russia.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fire,_Fireplace,_Rostov-on-Don,_Russia.jpg"
+  }
+ },
+ {
+  "term": "Compression (Data Compression)",
+  "cat": "s",
+  "def": "Proseso ng pagpapaliit ng file size ng isang litrato, video, o dokumento gamit ang algorithm upang makatipid sa storage at mas mabilis maipadala sa internet.",
+  "pal": "May dalawang uri nito: lossless (tulad ng .zip o .png, walang nawawalang detalye) at lossy (tulad ng .jpg at .mp3, tinatanggal ang mga detalyeng hindi halata sa mata o tenga ng tao para mas lumiit ang file).",
+  "img": {
+   "pic": "compression.jpg",
+   "file": "File:Floppy disk 2009 G1.jpg",
+   "author": "George Chernilevsky",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg"
+  }
+ },
+ {
+  "term": "Caste System",
+  "cat": "c",
+  "def": "Mahigpit na sistema ng pagpapangkat ng mga tao sa lipunan kung saan ang posisyon, trabaho, at karapatan ng isang tao ay nakatakda na mula sa kapanganakan at mahirap baguhin.",
+  "pal": "Pinakakilala ito sa sinaunang kasaysayan ng India, kung saan ang mga tao ay ipinapanganak sa partikular na antas (mula sa mga pari at pinuno hanggang sa mga manggagawa).",
+  "img": {
+   "pic": "caste-system.jpg",
+   "file": "File:Basor Dalit caste.jpg",
+   "author": "R. V. Russell",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Basor_Dalit_caste.jpg"
+  }
+ },
+ {
+  "term": "Coup d'état",
+  "cat": "c",
+  "def": "Biglaan at madalas ilegal na pag-agaw sa kapangyarihan ng gobyerno, na karaniwang ginagawa ng militar o isang maliit na grupo sa loob ng estado.",
+  "pal": "Iba ito sa revolution (malawak na pag-aalsa ng taumbayan). Sa coup (binibigkas na \"koo\"), iisang maliit na armadong paksyon ang mabilis na pumapalit sa nakaupong pinuno.",
+  "img": {
+   "pic": "coup-d-tat.jpg",
+   "file": "File:Bouchot - Le general Bonaparte au Conseil des Cinq-Cents.jpg",
+   "author": "François Bouchot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg"
+  }
+ },
+ {
+  "term": "Cradle of Civilization",
+  "cat": "c",
+  "def": "Mga sinaunang lugar sa mundo kung saan unang nagsimulang umusbong nang magkakahiwalay ang mga lungsod, pagsulat, agrikultura, at batas.",
+  "pal": "Kabilang sa mga sikat na cradle of civilization ang Mesopotamia (Iraq), Ancient Egypt, Indus Valley, Ancient China, at Mesoamerica.",
+  "img": {
+   "pic": "cradle-of-civilization.jpg",
+   "file": "File:N-Mesopotamia and Syria english.svg",
+   "author": "Goran tek-en",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:N-Mesopotamia_and_Syria_english.svg"
+  }
+ },
+ {
+  "term": "Culinary",
+  "cat": "c",
+  "def": "Tumutukoy sa sining, agham, at kasanayan sa pagluluto at paghahanda ng pagkain.",
+  "pal": "Kapag sinabing culinary arts, hindi lang ito pagpiprito o pagsasaing—sakop nito ang balanse ng lasa, tamang temperatura, kalinisan sa kusina, at magandang paghahain (plating).",
+  "img": {
+   "pic": "culinary.jpg",
+   "file": "File:Ribot Theodule The Cook And The Cat-1.jpg",
+   "author": "Augustin Théodule Ribot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ribot_Theodule_The_Cook_And_The_Cat-1.jpg"
+  }
+ },
+ {
+  "term": "Cartel",
+  "cat": "p",
+  "def": "Lihim o pormal na samahan ng mga magkakakumpitensyang kompanya o bansa na nagkakasundo upang kontrolin ang presyo at limitahan ang supply ng isang produkto para lumaki ang kita nila.",
+  "pal": "Labag ito sa batas sa loob ng maraming bansa (antitrust) dahil pinagkakaitan nito ang mga mamimili ng patas na presyo. Sa pandaigdigang antas, isang kilalang legal na cartel ng mga bansa ang OPEC (na nag-aadjust ng supply ng langis).",
+  "img": {
+   "pic": "cartel.jpg",
+   "file": "File:Flag of OPEC.svg",
+   "author": "Zscout370",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_OPEC.svg"
+  }
+ },
+ {
+  "term": "Compound Interest",
+  "cat": "p",
+  "def": "Interes na kinukuwenta hindi lang sa orihinal mong puhunan (principal), kundi pati na rin sa mga naipong interes mula sa mga nakaraang buwan o taon.",
+  "pal": "Ito ang tinatawag na \"tubo sa ibabaw ng tubo.\" Parang snowball na bumubulusok sa bundok—maliit lang sa umpisa, pero habang tumatagal ay mabilis na lumalaki ang ipon mo (o ang utang mo, kung credit card naman ang pinag-uusapan!). Batch 4",
+  "img": {
+   "pic": "compound-interest.jpg",
+   "file": "File:Снежок1.jpg",
+   "author": "A. Sobolev",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BD%D0%B5%D0%B6%D0%BE%D0%BA1.jpg"
+  }
+ },
+ {
+  "term": "Carbon-14 Dating",
+  "cat": "s",
+  "def": "Siyentipikong pamamaraan upang malaman ang edad ng mga sinaunang organikong bagay (tulad ng buto, kahoy, o tela) sa pamamagitan ng pagsukat sa natitirang radioactive carbon sa loob nito.",
+  "pal": "Habang buhay pa ang halaman o hayop, tuloy-tuloy itong sumisipsip ng Carbon-14. Kapag namatay na ito, humihinto ito at unti-unting nababawasan ang Carbon-14 sa isang tiyak na bilis—parang orasan na nagpapakita kung gaano katagal na itong patay (hanggang mga 50,000 taon).",
+  "img": {
+   "pic": "carbon-14-dating.jpg",
+   "file": "File:The Temple Scroll (11Q20) - Google Art Project.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Temple_Scroll_(11Q20)_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Catabolism",
+  "cat": "s",
+  "def": "Bahagi ng metabolism kung saan hinahati o dinudurog ng katawan ang malalaking molekula (tulad ng pagkain) patungo sa mas maliliit na bahagi upang makagawa ng enerhiya.",
+  "pal": "Kabaligtaran ito ng anabolism (pagbuo ng muscles). Kapag kumain ka ng kanin o tinapay, ginagawa itong glucose at enerhiya ng katawan sa pamamagitan ng catabolism para makatakbo, makapag-isip, at makagalaw ka.",
+  "img": {
+   "pic": "catabolism.jpg",
+   "file": "File:Catabolism schematic.svg",
+   "author": "Original: Tim Vickers Vector: Fvasconcellos",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Catabolism_schematic.svg"
+  }
+ },
+ {
+  "term": "Cation",
+  "cat": "s",
+  "def": "Isang atom o molekula na may positibong (+) electrical charge dahil nawalan ito ng isa o higit pang electron.",
+  "pal": "Katambal ito ng anion (negatibong charge). Kapag natunaw ang asin (NaCl) sa tubig, naghihiwalay ito sa positibong sodium cation (Na+) at negatibong chloride anion (Cl-), na siyang dahilan kung bakit dumadaloy ang kuryente sa tubig-alat.",
+  "img": {
+   "pic": "cation.jpg",
+   "file": "File:Selpologne.jpg",
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Selpologne.jpg"
+  }
+ },
+ {
+  "term": "Client-Server Model",
+  "cat": "s",
+  "def": "Arkitektura sa computer networking kung saan ang mga client (tulad ng cellphone o laptop) ay humihingi ng data o serbisyo mula sa isang sentralisadong server.",
+  "pal": "Parang restaurant ulit: ikaw ang client na nakaupo at umaorder gamit ang browser mo, at ang server naman ang kusina ng Google, Facebook, o bank app na nagpoproseso at nagpapadala pabalik ng hinihingi mong impormasyon.",
+  "img": {
+   "pic": "client-server-model.jpg",
+   "file": "File:Datove centrum TCP.jpg",
+   "author": "Eclipse55",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg"
+  }
+ },
+ {
+  "term": "Condensation",
+  "cat": "s",
+  "def": "Proseso kung saan ang gas (tulad ng water vapor sa hangin) ay lumalamig at nagbabago patungo sa anyong likido.",
+  "pal": "Ito ang dahilan kung bakit \"pinagpapawisan\" o nagkakaroon ng maliliit na patak ng tubig ang labas ng malamig na baso o bote ng softdrinks—hindi ito tumatagas mula sa loob, kundi namumuong moisture mula sa mainit na hangin sa paligid.",
+  "img": {
+   "pic": "condensation.jpg",
+   "file": "File:A drop of dew on a clover.jpg",
+   "author": "MilkyWay's Stars",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_drop_of_dew_on_a_clover.jpg"
+  }
+ },
+ {
+  "term": "Convolution",
+  "cat": "s",
+  "def": "Sa matematika at AI (Convolutional Neural Networks), isang operasyon kung saan dumadaan ang isang maliit na filter sa ibabaw ng signal o larawan upang maghanap ng mga partikular na pattern tulad ng linya, hugis, o gilid.",
+  "pal": "Ito ang teknolohiyang nagbibigay ng \"mata\" sa modernong AI—para makilala ng camera kung ang nasa litrato ay mukha ng tao, pusa, o traffic sign.",
+  "img": {
+   "pic": "convolution.jpg",
+   "file": "File:Canon PowerShot A95 - front and back.jpg",
+   "author": "Fir0002 (composite version by Matt57)",
+   "license": "GFDL 1.2",
+   "source": "https://commons.wikimedia.org/wiki/File:Canon_PowerShot_A95_-_front_and_back.jpg"
+  }
+ },
+ {
+  "term": "Cacophony",
+  "cat": "c",
+  "def": "Malakas, magulo, at hindi magkatugmang halo-halong tunog o ingay na masakit o nakakairita sa tenga.",
+  "pal": "Halimbawa nito ang sabay-sabay na busina ng jeep, sigawan sa palengke, at tunog ng jackhammer sa kalsada. Kabaligtaran ito ng euphony (malambing at magandang tunog).",
+  "img": {
+   "pic": "cacophony.jpg",
+   "file": "File:Pneumatic drill.jpeg",
+   "author": "Anthony Appleyard at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pneumatic_drill.jpeg"
+  }
+ },
+ {
+  "term": "Camaraderie",
+  "cat": "c",
+  "def": "Malalim na tiwala, pagkakaibigan, at pagkakaisa ng mga taong matagal nang magkasama at may iisang pinagdaanan o layunin.",
+  "pal": "Madalas itong maramdaman sa isang basketball team, grupo ng mga sundalo, o mga katrabahong sabay-sabay na nagpuyat para tapusin ang isang mahirap na proyekto.",
+  "img": {
+   "pic": "camaraderie.jpg",
+   "file": "File:Harrison Fisher WWI American Red Cross poster.jpg",
+   "author": "Harrison Fisher",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Harrison_Fisher_WWI_American_Red_Cross_poster.jpg"
+  }
+ },
+ {
+  "term": "Chivalry",
+  "cat": "c",
+  "def": "Ang kodigo ng asal ng mga sinaunang knights sa Europa noong Middle Ages na nagbibigay-diin sa katapangan, karangalan, paggalang sa kababaihan, at pagtulong sa mahihina.",
+  "pal": "Sa modernong panahon, ginagamit na ito bilang tawag sa magalang at gentleman na kilos—tulad ng pagbubukas ng pinto para sa iba o pag-alok ng upuan sa matatanda.",
+  "img": {
+   "pic": "chivalry.jpg",
+   "file": "File:Meister der Manessischen Liederhandschrift 001.jpg",
+   "author": "Meister des Codex Manesse",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Meister_der_Manessischen_Liederhandschrift_001.jpg"
+  }
+ },
+ {
+  "term": "Cosmopolitan",
+  "cat": "c",
+  "def": "Tumutukoy sa isang lungsod o tao na bukas, sanay, at binubuo ng iba't ibang kultura, lahi, at ideya mula sa buong mundo.",
+  "pal": "Halimbawa ng mga cosmopolitan city ang Singapore, London, at Tokyo—kahit saan ka lumingon, may makikita kang pagkain, wika, at taong galing sa iba't ibang bansa.",
+  "img": {
+   "pic": "cosmopolitan.jpg",
+   "file": "File:Marina Bay Sands (I).jpg",
+   "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention ",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg"
+  }
+ },
+ {
+  "term": "Cash Flow",
+  "cat": "p",
+  "def": "Ang totoong daloy ng perang pumapasok at lumalabas sa isang negosyo o personal na pitaka sa loob ng isang takdang panahon.",
+  "pal": "Mas mahalaga ito minsan kaysa sa \"tubo sa papel\"—maaaring mukhang kumikita ang negosyo mo dahil maraming utang ang customer (accounts receivable), pero kung wala kang cash pambayad ng kuryente at sahod ngayon, may negative cash flow ka at pwedeng magsara.",
+  "img": {
+   "pic": "cash-flow.jpg",
+   "file": "File:Old National Cash Register.jpg",
+   "author": "Biser Todorov",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_National_Cash_Register.jpg"
+  }
+ },
+ {
+  "term": "Civil Law",
+  "cat": "p",
+  "def": "Sangay ng batas na humahawak sa mga alitan at karapatan sa pagitan ng mga pribadong tao o organisasyon (tulad ng kontrata, mana, pamilya, at ari-arian).",
+  "pal": "Iba ito sa Criminal Law (mga krimen laban sa estado tulad ng pagnanakaw o pagpatay, kung saan kulong ang parusa). Sa Civil Law, karaniwang bayad-pinsala o pagtupad sa kontrata ang hinihingi sa korte. Batch 5",
+  "img": {
+   "pic": "civil-law.jpg",
+   "file": "File:European Court of Human Rights, courtroom, 2014 (cropped).JPG",
+   "author": "Adrian Grycuk",
+   "license": "CC BY-SA 3.0 pl",
+   "source": "https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG"
+  }
+ },
+ {
+  "term": "Carcinogen",
+  "cat": "s",
+  "def": "Anumang sangkap, radiation, o bagay na kayang maging sanhi o magpataas ng panganib ng pagkakaroon ng kanser sa katawan ng tao o hayop.",
+  "pal": "Kilalang halimbawa nito ang usok ng sigarilyo, labis na UV rays mula sa araw, asbestos, at ilang matatapang na kemikal. Hindi ibig sabihin na magkakakanser ka agad kapag nadikit ka rito, pero tumataas ang tsansa kapag matagal o madalas ang exposure.",
+  "img": {
+   "pic": "carcinogen.jpg",
+   "file": "File:Papierosa 1 ubt 0069.jpeg",
+   "author": "© 2005 by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Papierosa_1_ubt_0069.jpeg"
+  }
+ },
+ {
+  "term": "Chlorophyll",
+  "cat": "s",
+  "def": "Ang berdeng pigment na matatagpuan sa mga halaman, algae, at ilang bacteria na sumisipsip ng liwanag ng araw para sa photosynthesis.",
+  "pal": "Ito ang dahilan kung bakit kulay berde ang karamihan sa mga dahon—sinisipsip nito ang pula at asul na liwanag ng araw para gumawa ng pagkain (glucose) at ibinabalik (ni-reflect) naman nito ang berdeng liwanag papunta sa mata natin.",
+  "img": {
+   "pic": "chlorophyll.jpg",
+   "file": "File:Mélisse Feuilles FR 2013b.jpg",
+   "author": "JLPC",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%A9lisse_Feuilles_FR_2013b.jpg"
+  }
+ },
+ {
+  "term": "Cohesion",
+  "cat": "s",
+  "def": "Ang puwersang pang-akit sa pagitan ng mga molekula ng magkaparehong materyal na nagdudugtong sa kanila.",
+  "pal": "Katambal ito ng adhesion (pagdikit ng magkaibang materyal). Dahil sa cohesion, nagkukumpol-kumpol ang mga patak ng tubig para maging bilog at nagkakaroon ng surface tension—kaya nakakalakad ang maliliit na insekto sa ibabaw ng sapa nang hindi lumulubog.",
+  "img": {
+   "pic": "cohesion.jpg",
+   "file": "File:Water strider (Gerridae sp.) Makiling.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_strider_(Gerridae_sp.)_Makiling.jpg"
+  }
+ },
+ {
+  "term": "Concurrency",
+  "cat": "s",
+  "def": "Sa computer science, ang kakayahan ng isang program na humawak at magpatakbo ng maraming gawain nang sabay-sabay o salit-salitan nang hindi hinihintay na matapos muna ang isa bago simulan ang susunod.",
+  "pal": "Parang isang chef na sabay na nagpapakulo ng sabaw, naghihiwa ng sibuyas, at nagbabantay ng prito—nakikita mong gumagalaw lahat ng trabaho nang mabilis at maayos kahit iisang kusina o CPU core lang.",
+  "img": {
+   "pic": "concurrency.jpg",
+   "file": "File:Julie child kitchen.jpg",
+   "author": "RadioFan (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg"
+  }
+ },
+ {
+  "term": "Coriolis Effect",
+  "cat": "s",
+  "def": "Ang tila paglihis ng direksyon ng hangin at alon ng dagat dahil sa pag-ikot ng Earth sa sarili nitong axis.",
+  "pal": "Ito ang dahilan kung bakit umiikot nang counter-clockwise ang mga bagyo (typhoon/hurricane) sa Northern Hemisphere (tulad sa Pilipinas) at clockwise naman sa Southern Hemisphere (tulad malapit sa Australia).",
+  "img": {
+   "pic": "coriolis-effect.jpg",
+   "file": "File:Isabel 2003-09-11 1720Z.jpg",
+   "author": "NASA/Aqua-MODIS",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Isabel_2003-09-11_1720Z.jpg"
+  }
+ },
+ {
+  "term": "Cryptography",
+  "cat": "s",
+  "def": "Agham at sining ng pagprotekta ng impormasyon at mensahe sa pamamagitan ng pag-convert nito sa sikretong code (encryption) upang ang mga awtorisadong tao lang ang makabasa.",
+  "pal": "Ito ang nagpapanatiling ligtas sa mga chat mo sa Messenger/WhatsApp, sa mga password mo, at sa online banking. Kahit maharang ng hacker ang data habang dumadaan sa internet, puro magulong titik at numero lang ang makikita niya.",
+  "img": {
+   "pic": "cryptography.jpg",
+   "file": "File:Lorenz-SZ42-2.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg"
+  }
+ },
+ {
+  "term": "Cacique",
+  "cat": "c",
+  "def": "Orihinal na tawag sa mga pinunong katutubo sa Amerika bago dumating ang mga Espanyol; sa modernong gamit sa kasaysayan at politika (lalo na sa Pilipinas at Latin America), tumutukoy sa makapangyarihang lokal na lider o landlord na may malawak na impluwensya sa isang bayan.",
+  "pal": "Sa kasaysayan ng Pilipinas, madalas itong ginagamit upang ilarawan ang mga mayayamang pamilyang naghahari sa politika at lupa sa mga probinsya (caciquism).",
+  "img": {
+   "pic": "cacique.jpg",
+   "file": "File:Acuarela de Túpac Amaru II crop.jpg",
+   "author": "AnonymousUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Acuarela_de_T%C3%BApac_Amaru_II_crop.jpg"
+  }
+ },
+ {
+  "term": "Catharsis",
+  "cat": "c",
+  "def": "Ang proseso ng pagpapalabas at paglaya mula sa matinding nakakulong na emosyon (tulad ng lungkot, galit, o stress), na nagdudulot ng pakiramdam ng ginhawa at pagkagaan.",
+  "pal": "Halimbawa nito ang pag-iyak habang nanonood ng malungkot na pelikula, pagsulat ng nararamdaman sa journal, o pakikinig sa malakas na musika kapag stress ka—parang \"emotional reset.\"",
+  "img": {
+   "pic": "catharsis.jpg",
+   "file": "File:Crying-girl.jpg",
+   "author": "Crimfants",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Crying-girl.jpg"
+  }
+ },
+ {
+  "term": "Cliché",
+  "cat": "c",
+  "def": "Isang parirala, ideya, o eksena sa kuwento na sobrang dalas nang gamitin kaya nawalan na ito ng orihinalidad, impact, o lalim.",
+  "pal": "Halimbawa ng mga cliché sa love story ang \"love at first sight\" o ang pagkabangga sa hallway sabay hulog ng mga libro; sa payo naman, \"time heals all wounds.\"",
+  "img": {
+   "pic": "clich.jpg",
+   "file": "File:Antique Valentine 1909 01.jpg",
+   "author": "Upload: Chordboard",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Antique_Valentine_1909_01.jpg"
+  }
+ },
+ {
+  "term": "Colloquialism",
+  "cat": "c",
+  "def": "Mga impormal na salita o ekspresyon na ginagamit sa pang-araw-araw at kaswal na usapan, pero hindi karaniwang ginagamit sa pormal na sulatin o akademya.",
+  "pal": "Halimbawa nito sa English ang \"gonna\", \"wanna\", o \"y'all\"; sa Tagalog naman ay ang mga salitang kanto o pinaikling salita gaya ng \"lodi\", \"charot\", o \"musta.\"",
+  "img": {
+   "pic": "colloquialism.jpg",
+   "file": "File:Two young people demonstrating a lively conversation.jpg",
+   "author": "Ananian",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg"
+  }
+ },
+ {
+  "term": "Commodity",
+  "cat": "p",
+  "def": "Isang pangunahin at hilaw na produkto o likas na yaman na maaaring ipagpalit at magkapareho ang kalidad kahit sinong kumpanya pa ang gumawa nito.",
+  "pal": "Kabilang dito ang ginto, langis (crude oil), bigas, kape, asukal, at tanso. Hindi katulad ng iPhone (na may sariling brand), ang isang kilong asukal mula sa magsasaka A ay halos pareho lang ng isang kilong asukal mula sa magsasaka B.",
+  "img": {
+   "pic": "commodity.jpg",
+   "file": "File:Gold bullion 2.jpg",
+   "author": "Szaaman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg"
+  }
+ },
+ {
+  "term": "Contempt of Court",
+  "cat": "p",
+  "def": "Ang sinasadyang pagsuway, kawalan ng galang, o paghadlang sa awtoridad, dignidad, at maayos na takbo ng isang hukuman o utos ng hukom.",
+  "pal": "Halimbawa, kung paulit-ulit kang sumisigaw at nambabastos sa judge sa loob ng courtroom, o sadyang binabalewala mo ang legal na utos (subpoena) ng korte, pwede kang patawan ng multa o ikulong dahil sa contempt of court. Batch 6",
+  "img": {
+   "pic": "contempt-of-court.jpg",
+   "file": "File:CourtGavel.JPG",
+   "author": "Jonathunder",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG"
+  }
+ },
+ {
+  "term": "Celsius",
+  "cat": "s",
+  "def": "Sukat ng temperatura (°C) kung saan nagyeyelo ang purong tubig sa 0 °C at kumukulo ito sa 100 °C sa normal na air pressure.",
+  "pal": "Ito ang karaniwang ginagamit sa Pilipinas at sa halos buong mundo (kumpara sa Fahrenheit sa US). Mas madali itong tandaan: 0 = yelo, 25–30 = komportableng init, 37 = normal na temperatura ng katawan ng tao, at 100 = kumukulong tubig.",
+  "img": {
+   "pic": "celsius.jpg",
+   "file": "File:Melting ice thermometer.jpg",
+   "author": "Ulflund",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Melting_ice_thermometer.jpg"
+  }
+ },
+ {
+  "term": "Comet",
+  "cat": "s",
+  "def": "Maliit na bagay sa kalawakan na gawa sa yelo, alikabok, at bato na nagkakaroon ng makinang na \"buntot\" kapag lumalapit sa araw.",
+  "pal": "Hindi tulad ng asteroid na purong bato lang, kapag lumapit ang kometa sa araw, natutunaw ang yelo nito at nagiging singaw at alikabok na itinutulak ng solar wind—kaya nabubuo ang mahabang buntot na laging nakaturo palayo sa araw.",
+  "img": {
+   "pic": "comet.jpg",
+   "file": "File:Comet Hale-Bopp 1995O1.jpg",
+   "author": "E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria (https://sternwarte.at)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg"
+  }
+ },
+ {
+  "term": "Comparator",
+  "cat": "s",
+  "def": "Sa electronics, isang circuit (tulad ng op-amp) na nagkukumpara ng dalawang boltahe at naglalabas ng signal (HIGH o LOW) upang sabihin kung alin ang mas malaki.",
+  "pal": "Ginagamit ito sa mga battery level indicator o automatic night light (kasama ng LDR sensor)—kung mas mababa ang liwanag kaysa sa nakatakdang limit, agad itong nagbibigay ng signal para buksan ang ilaw.",
+  "img": {
+   "pic": "comparator.jpg",
+   "file": "File:Ua741 opamp.jpg",
+   "author": "Teravolt (talk)",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ua741_opamp.jpg"
+  }
+ },
+ {
+  "term": "Conduction",
+  "cat": "s",
+  "def": "Ang paglipat ng init o kuryente mula sa isang bagay patungo sa isa pa sa pamamagitan ng direktang pagdikit ng mga molekula.",
+  "pal": "Kung mag-iiwan ka ng kutsarang bakal sa loob ng mainit na sabaw, pagkalipas ng ilang minuto ay iinit din ang hawakan nito kahit hindi nakalubog—dahil dumaan ang init mula sa sabaw paakyat sa bakal sa pamamagitan ng conduction.",
+  "img": {
+   "pic": "conduction.jpg",
+   "file": "File:Pfanne (Edelstahl).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pfanne_(Edelstahl).jpg"
+  }
+ },
+ {
+  "term": "Containerization",
+  "cat": "s",
+  "def": "Sa software development, ang pagbabalot ng isang app kasama ang lahat ng kailangan nitong library at settings sa loob ng iisang magaan na package (container, tulad ng Docker).",
+  "pal": "Ito ang solusyon sa sikat na problema ng mga programmer na \"Gumagana naman sa laptop ko, bakit ayaw sa server?\"—dahil naka-package na lahat sa container, eksaktong pareho ang takbo nito kahit saang computer ilipat.",
+  "img": {
+   "pic": "containerization.jpg",
+   "file": "File:Container 01 KMJ.jpg",
+   "author": "KMJ at German Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg"
+  }
+ },
+ {
+  "term": "Convection",
+  "cat": "s",
+  "def": "Ang paglipat ng init sa pamamagitan ng paggalaw ng likido o gas—kung saan umaakyat ang mainit na hangin/tubig at bumababa naman ang malamig.",
+  "pal": "Ito ang dahilan kung bakit nakalagay sa itaas ng pader ang aircon (para bumaba ang malamig na hangin) at nasa ilalim naman ang element ng electric kettle (para umakyat ang pinainit na tubig at uminit nang pantay ang lahat).",
+  "img": {
+   "pic": "convection.jpg",
+   "file": "File:Bernadotte Wasserkessel.jpg",
+   "author": "Holger Ellgaard",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg"
+  }
+ },
+ {
+  "term": "Canon",
+  "cat": "c",
+  "def": "Ang opisyal at kinikilalang listahan ng mga akda, pelikula, o pangyayari na itinuturing na \"totoo\" sa loob ng isang fictional universe o ng isang relihiyon.",
+  "pal": "Sa mga sikat na serye tulad ng Star Wars, Marvel, o anime, ang canon ay ang totoong storyline mula sa orihinal na creator—kabaligtaran ng filler o fan fiction na hindi opisyal na bahagi ng kuwento.",
+  "img": {
+   "pic": "canon.jpg",
+   "file": "File:Star wars2.svg",
+   "author": "Original: The Walt Disney Company, Suzy Rice Vector: Weweje",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Star_wars2.svg"
+  }
+ },
+ {
+  "term": "Charisma",
+  "cat": "c",
+  "def": "Espesyal na pang-akit, alindog, o kakayahan ng isang tao na makuha agad ang tiwala, paghanga, at inspirasyon ng ibang tao.",
+  "pal": "Ang mga charismatic na lider, guro, o artista ay madaling nakakapagpaniwala at nakakahikayat ng maraming tao hindi lang dahil sa sinasabi nila, kundi dahil sa kumpiyansa at sigla ng kanilang presensya.",
+  "img": {
+   "pic": "charisma.jpg",
+   "file": "File:Ds Martin Luther King op Schiphol, (kop), Bestanddeelnr 916-7705 (cropped).jpg",
+   "author": "Hugo van Gelderen / Anefo",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ds_Martin_Luther_King_op_Schiphol,_(kop),_Bestanddeelnr_916-7705_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Citizenship",
+  "cat": "c",
+  "def": "Ang legal na katayuan ng pagiging opisyal na miyembro ng isang bansa, na nagbibigay ng mga karapatan (tulad ng pagboto at proteksyon) at mga tungkulin (tulad ng pagbabayad ng buwis).",
+  "pal": "Makukuha ito sa pamamagitan ng kapanganakan (sa dugo ng magulang, jus sanguinis, tulad sa Pilipinas; o sa lugar kung saan ipinanganak, jus soli, tulad sa US) o sa pamamagitan ng legal na proseso (naturalization).",
+  "img": {
+   "pic": "citizenship.jpg",
+   "file": "File:Regular Philippine Passport.svg",
+   "author": "Department of Foreign Affairs Vectorization: Sean Ronquillo (Ubediplomacy)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Regular_Philippine_Passport.svg"
+  }
+ },
+ {
+  "term": "Conspiracy Theory",
+  "cat": "c",
+  "def": "Paliwanag tungkol sa isang malaking pangyayari na nagsasabing may lihim at masamang plano ang isang makapangyarihang grupo, kahit walang sapat o matibay na ebidensya.",
+  "pal": "Natural lang sa utak ng tao na maghanap ng malalim na dahilan kapag may malaking trahedya—pero kailangan laging suriin ang ebidensya bago maniwala sa mga conspiracy theory online.",
+  "img": {
+   "pic": "conspiracy-theory.jpg",
+   "file": "File:Sentinel-Homey.png",
+   "author": "ESA",
+   "license": "Attribution",
+   "source": "https://commons.wikimedia.org/wiki/File:Sentinel-Homey.png"
+  }
+ },
+ {
+  "term": "Contract",
+  "cat": "p",
+  "def": "Legal na kasunduan sa pagitan ng dalawa o higit pang panig na nagtatakda ng kanilang mga pangako, obligasyon, at karapatan, at maaaring ipatupad ng korte.",
+  "pal": "Hindi kailangang palaging sobrang kapal at puno ng salitang Ingles—kahit simpleng malinaw na kasunduan na may alok (offer), pagtanggap (acceptance), at kapalit (consideration) ay may bigat na sa batas.",
+  "img": {
+   "pic": "contract.jpg",
+   "file": "File:Fountain pen writing (literacy).jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg"
+  }
+ },
+ {
+  "term": "Currency",
+  "cat": "p",
+  "def": "Ang opisyal na sistema ng pera (barya, papel na pera, o digital na salapi) na karaniwang tinatanggap bilang pambayad sa isang bansa o rehiyon.",
+  "pal": "Halimbawa ng mga currency ang Philippine Peso (PHP), US Dollar (USD), at Japanese Yen (JPY). Ang halaga nito ay nagbabago araw-araw batay sa lakas ng ekonomiya ng bansa (exchange rate). Batch 7",
+  "img": {
+   "pic": "currency.jpg",
+   "file": "File:Font 20 peso Coin Philippines.png",
+   "author": "BSP1946",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Font_20_peso_Coin_Philippines.png"
+  }
+ },
+ {
+  "term": "Capacitor Bank",
+  "cat": "s",
+  "def": "Grupo ng maraming capacitor na pinagsama-sama (in parallel o in series) upang mag-imbak ng malaking halaga ng electrical energy o magpatatag ng boltahe sa malalaking power system.",
+  "pal": "Ginagamit ito sa mga pabrika, substation ng kuryente, at malalakas na car audio system para masiguro na hindi bumababa ang boltahe (voltage sag) kapag biglang humila ng malaking kuryente ang motor o subwoofer.",
+  "img": {
+   "pic": "capacitor-bank.jpg",
+   "file": "File:Melbourne Terminal Station.JPG",
+   "author": "Allalone89",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Melbourne_Terminal_Station.JPG"
+  }
+ },
+ {
+  "term": "Chloroplast",
+  "cat": "s",
+  "def": "Maliit na bahagi (organelle) sa loob ng mga cell ng halaman at algae kung saan nagaganap ang photosynthesis.",
+  "pal": "Parang maliliit na \"solar panel\" ito sa loob ng bawat dahon—dito nakatago ang berdeng chlorophyll na ginagamit ang sikat ng araw, tubig, at carbon dioxide para gumawa ng pagkain (asukal) at maglabas ng oxygen.",
+  "img": {
+   "pic": "chloroplast.jpg",
+   "file": "File:Chloroplast II (cropped).svg",
+   "author": "Chiswick Chap",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chloroplast_II_(cropped).svg"
+  }
+ },
+ {
+  "term": "Checksum",
+  "cat": "s",
+  "def": "Maliit at natatanging value (numero o letra) na kinukuwenta mula sa isang file o data packet upang malaman kung may naging error o nasira habang dini-download o ipinapadala ito.",
+  "pal": "Parang \"seal of integrity\" sa digital na mundo. Kapag nag-download ka ng malaking file o nagpadala ng data sa Arduino/internet, kinukuwenta ulit ng device ang checksum—kung hindi nagtugma sa orihinal, alam nitong may kulang o corrupted na bit.",
+  "img": {
+   "pic": "checksum.jpg",
+   "file": "File:ST3320620AS.jpg",
+   "author": "User5515",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg"
+  }
+ },
+ {
+  "term": "Cloning",
+  "cat": "s",
+  "def": "Ang proseso ng paggawa ng isang organismong eksaktong magkapareho ang DNA (genetic copy) mula sa isang umiiral na organismo o cell.",
+  "pal": "Nangyayari ito nang natural sa identical twins o kapag nagtanim ka ng sanga ng halaman (cutting). Sa laboratoryo naman, naging sikat ito noong 1996 nang ma-clone si Dolly the Sheep.",
+  "img": {
+   "pic": "cloning.jpg",
+   "file": "File:Flock of sheep.jpg",
+   "author": "Keith Weller",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg"
+  }
+ },
+ {
+  "term": "Continuity Test",
+  "cat": "s",
+  "def": "Mabilis na pagsubok gamit ang multimeter upang malaman kung may direkta at walang putol na daanan ng kuryente sa pagitan ng dalawang punto sa isang wire o circuit.",
+  "pal": "Isa ito sa pinakamahalagang gamit ng multimeter (yung mode na may tunog na beep!). Kapag nagdugtong ang dalawang probe sa isang wire at tumunog ito, ibig sabihin ay buo ang koneksyon at hindi putol sa loob.",
+  "img": {
+   "pic": "continuity-test.jpg",
+   "file": "File:YX360TRF(Sanwa).JPG",
+   "author": "KZang",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:YX360TRF(Sanwa).JPG"
+  }
+ },
+ {
+  "term": "Cortex (Cerebral Cortex)",
+  "cat": "s",
+  "def": "Ang pinakalabas, kulubot-kulubot na layer ng utak ng tao na responsable sa mas mataas na pag-iisip tulad ng wika, memorya, pandama, at pagpapasya.",
+  "pal": "Kaya kulubot ang utak ng tao ay para magkasya ang napakalawak na surface area ng cortex sa loob ng bungo natin. Dito nangyayari ang malalim na pag-aaral, pagpaplano, at pag-unawa sa matematika o musika.",
+  "img": {
+   "pic": "cortex.jpg",
+   "file": "File:Cerebral cortex, side view.svg",
+   "author": "Lorenzo Bandieri",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerebral_cortex,_side_view.svg"
+  }
+ },
+ {
+  "term": "Caliphate",
+  "cat": "c",
+  "def": "Isang makasaysayang Islamic state o pamahalaan na pinamumunuan ng isang Caliph—na itinuturing na political at religious successor matapos si Propeta Muhammad.",
+  "pal": "Noong Golden Age ng Islam (gaya ng Abbasid Caliphate sa Baghdad), naging sentro ito ng agham, matematika (algebra), at medisina sa buong mundo.",
+  "img": {
+   "pic": "caliphate.jpg",
+   "file": "File:Samrraa 05.jpg",
+   "author": "Fakhri Mahmood",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg"
+  }
+ },
+ {
+  "term": "Centurion",
+  "cat": "c",
+  "def": "Propesyonal na opisyal sa hukbo ng sinaunang Roma (Roman Empire) na namumuno sa isang yunit ng humigit-kumulang 80 hanggang 100 sundalo (century).",
+  "pal": "Sila ang mga bihasa at matatapang na lider sa mismong labanan—tinitiyak nila ang disiplina at maayos na pormasyon ng mga Roman soldier.",
+  "img": {
+   "pic": "centurion.jpg",
+   "file": "File:Vexilloid of the Roman Empire.svg",
+   "author": "Ssolbergj",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vexilloid_of_the_Roman_Empire.svg"
+  }
+ },
+ {
+  "term": "Codependency",
+  "cat": "c",
+  "def": "Isang hindi malusog na ugnayan kung saan labis na nakadepende ang isang tao sa pag-apruba, damdamin, o pangangailangan ng iba kapalit ng pagpapabaya sa sarili niyang kapakanan.",
+  "pal": "Halimbawa, kapag laging inuuna ng isang tao ang pag-aayos ng gulo o problema ng partner o pamilya kahit nasasaktan o nauubos na siya, dahil natatakot siyang iwanan o hindi na mahalin.",
+  "img": {
+   "pic": "codependency.jpg",
+   "file": "File:Wedding hugs.jpg",
+   "author": "Braden Kowitz",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wedding_hugs.jpg"
+  }
+ },
+ {
+  "term": "Curator",
+  "cat": "c",
+  "def": "Isang propesyonal na namamahala, nag-aalaga, at pumipili ng mga obra maestra, artifact, o koleksyon sa loob ng isang museum, art gallery, o library.",
+  "pal": "Sa modernong digital world, ginagamit na rin ang salitang curate para sa maingat na pagpili at pag-aayos ng magagandang kanta sa playlist, artikulo, o balita.",
+  "img": {
+   "pic": "curator.jpg",
+   "file": "File:Museo Chileno de Arte Precolombino - 2020 - 10.jpg",
+   "author": "LuisCG11",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg"
+  }
+ },
+ {
+  "term": "Capital Gain",
+  "cat": "p",
+  "def": "Ang kita o tubo na nakukuha kapag ibinenta mo ang isang asset (tulad ng lupa, stocks, o crypto) sa mas mataas na presyo kaysa sa presyo nang bilhin mo ito.",
+  "pal": "Halimbawa, kung bumili ka ng stock sa halagang ₱10,000 at ibinenta mo ito nang maging ₱15,000 na, ang ₱5,000 na tubo ay ang iyong capital gain (at sa maraming bansa ay may capital gains tax ito).",
+  "img": {
+   "pic": "capital-gain.jpg",
+   "file": "File:Kennet and Avon Canal Navigation 1808.jpg",
+   "author": "Edhac-Edham",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Kennet_and_Avon_Canal_Navigation_1808.jpg"
+  }
+ },
+ {
+  "term": "Caveat Emptor",
+  "cat": "p",
+  "def": "Pariralang Latin na nangangahulugang \"Let the buyer beware\"—ang prinsipyo na ang bumibili ang may responsibilidad na suriin ang kalidad ng produkto bago magbayad.",
+  "pal": "Lalo itong mahalaga kapag bumibili online o ng mga second-hand na gamit: tingnan muna ang totoong specs, reviews, at kundisyon ng item bago maglabas ng pera para hindi ma-scam. Batch 8",
+  "img": {
+   "pic": "caveat-emptor.jpg",
+   "file": "File:Puces de Montsoreau.jpg",
+   "author": "Philippe49730",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Puces_de_Montsoreau.jpg"
+  }
+ },
+ {
+  "term": "Centrifugation",
+  "cat": "s",
+  "def": "Proseso ng paghihiwalay ng mga sangkap sa isang likido (ayon sa kanilang bigat o density) sa pamamagitan ng pagpapaikot nito nang napakabilis sa isang makinang tinatawag na centrifuge.",
+  "pal": "Ginagamit ito sa mga ospital at clinic kapag nagpapa-blood test ka—iniikot ang maliit na tubo ng dugo nang libo-libong beses bawat minuto para maghiwalay ang mabigat na red blood cells sa ilalim at ang malinaw na plasma sa ibabaw.",
+  "img": {
+   "pic": "centrifugation.jpg",
+   "file": "File:Centrifuga Hermle 2.jpg",
+   "author": "Karelj",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Centrifuga_Hermle_2.jpg"
+  }
+ },
+ {
+  "term": "Circadian Rhythm",
+  "cat": "s",
+  "def": "Ang natural na \"24-hour internal clock\" ng katawan na namamahala sa ating cycle ng pagtulog, paggising, gutom, at paglabas ng hormones.",
+  "pal": "Naaapektuhan ito ng liwanag at dilim. Ito ang dahilan kung bakit inaantok ka kapag gabi at nagigising sa umaga—at kung bakit nagkaka-jet lag kapag lumipad ka sa bansang magkaiba ang time zone.",
+  "img": {
+   "pic": "circadian-rhythm.jpg",
+   "file": "File:Biological clock human.svg",
+   "author": "NoNameGYassineMrabetTalk✉ fixed by Addicted04",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg"
+  }
+ },
+ {
+  "term": "Command-Line Interface (CLI)",
+  "cat": "s",
+  "def": "Paraan ng pakikipag-usap at pagpapatakbo ng computer sa pamamagitan ng pag-type ng text commands sa halip na pag-click ng mga icon at buttons (GUI).",
+  "pal": "Ito ang itim o asul na screen ng Terminal, Command Prompt, o Linux shell. Gusto ito ng mga programmer at system admin dahil sobrang bilis at kaya nitong mag-automate ng mga paulit-ulit na gawain sa isang linya lang ng utos.",
+  "img": {
+   "pic": "command-line-interface.jpg",
+   "file": "File:Xterm.png",
+   "author": "Vidarlo at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xterm.png"
+  }
+ },
+ {
+  "term": "Conduction Band",
+  "cat": "s",
+  "def": "Sa physics ng mga materyales, ang antas ng enerhiya sa isang atom kung saan malayang nakakagalaw ang mga electron upang makabuo ng daloy ng kuryente.",
+  "pal": "Sa mga metal (tulad ng tanso), puno na ng malayang electron ang conduction band kaya madaling dumaloy ang kuryente. Sa semiconductors (tulad ng silicon sa computer chips), nakokontrol natin kung kailan papasok ang mga electron dito para magsilbing switch.",
+  "img": {
+   "pic": "conduction-band.jpg",
+   "file": "File:A piece of zone refined silicon.JPG",
+   "author": "Rasiel Suarez on behalf of Luciteria LLC",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_piece_of_zone_refined_silicon.JPG"
+  }
+ },
+ {
+  "term": "Corrosion",
+  "cat": "s",
+  "def": "Ang unti-unting pagkasira o pagkabulok ng isang metal dahil sa kemikal na reaksyon nito sa kapaligiran (lalo na sa oxygen at tubig).",
+  "pal": "Ang pinakakilalang halimbawa nito ay ang kalawang (rust) sa bakal. Kaya pinipinturahan ang mga gate o nilalagyan ng zinc (galvanized) para maprotektahan ang metal laban sa hangin at ulan.",
+  "img": {
+   "pic": "corrosion.jpg",
+   "file": "File:Rust Bolt.JPG",
+   "author": "Thester11",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rust_Bolt.JPG"
+  }
+ },
+ {
+  "term": "Cytoskeleton",
+  "cat": "s",
+  "def": "Masalimuot na network ng maliliit na hibla ng protina sa loob ng isang cell na nagbibigay ng hugis, tibay, at kakayahang gumalaw.",
+  "pal": "Parang \"kalansay\" (skeleton) at \"scaffold\" ito sa loob ng bawat cell—bukod sa pinapanatili nitong buo ang hugis ng cell, nagsisilbi rin itong \"riles ng tren\" para sa paglipat ng mga sustansya sa loob.",
+  "img": {
+   "pic": "cytoskeleton.jpg",
+   "file": "File:Animal Cell.svg",
+   "author": "Kelvinsong",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Animal_Cell.svg"
+  }
+ },
+ {
+  "term": "Canopy",
+  "cat": "c",
+  "def": "Ang mataas at makapal na \"bubong\" na nabubuo ng magkakadikit na sanga at dahon ng matataas na puno sa isang kagubatan.",
+  "pal": "Halos 90% ng sikat ng araw sa rainforest ay sinasalo ng canopy—kaya madilim at malamig sa sahig ng gubat sa ibaba, at dito sa itaas nakatira ang maraming ibon, unggoy, at insekto.",
+  "img": {
+   "pic": "canopy.jpg",
+   "file": "File:JigsawCanopy.jpg",
+   "author": "Mark J. Fisher",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:JigsawCanopy.jpg"
+  }
+ },
+ {
+  "term": "Cavalry",
+  "cat": "c",
+  "def": "Noong sinaunang kasaysayan, ang bahagi ng hukbo na nakikipaglaban habang nakasakay sa kabayo; sa modernong militar, tumutukoy na rin sa mga yunit na gumagamit ng armored vehicles at tangke.",
+  "pal": "Sila ang mabilis at malakas na taga-atake sa labanan—kaya nagmula rin ang idyomang \"the cavalry has arrived\" kapag may dumating na malaking tulong sa oras ng kagipitan.",
+  "img": {
+   "pic": "cavalry.jpg",
+   "file": "File:Edouard Detaille - Vive L'Empereur - Google Art Project.jpg",
+   "author": "Édouard Detaille",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Edouard_Detaille_-_Vive_L%27Empereur_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Cognate",
+  "cat": "c",
+  "def": "Dalawang salita sa magkaibang wika na may magkaparehong pinagmulan at kadalasang magkahawig ang baybay at kahulugan.",
+  "pal": "Maraming cognate ang Tagalog at Spanish dahil sa ating kasaysayan—halimbawa: mesa (mesa), silya (silla), bintana (ventana), at eskwelahan (escuela).",
+  "img": {
+   "pic": "cognate.jpg",
+   "file": "File:Etymological relations tree.svg",
+   "author": "Gufosowa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Etymological_relations_tree.svg"
+  }
+ },
+ {
+  "term": "Conformity",
+  "cat": "c",
+  "def": "Ang pag-aadjust ng kilos, paniniwala, o pananamit ng isang tao upang sumabay o maging katulad ng pamantayan ng nakararami o ng isang grupo.",
+  "pal": "Halimbawa nito ang pagsunod sa traffic rules o dress code, pero pwede rin itong maging negatibo (peer pressure) kapag ginagawa mo lang ang isang bagay dahil \"lahat naman sila ginagawa ito.\"",
+  "img": {
+   "pic": "conformity.jpg",
+   "file": "File:Tag des Sieges 1.JPG",
+   "author": "Nérostrateur",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Tag_des_Sieges_1.JPG"
+  }
+ },
+ {
+  "term": "Central Bank",
+  "cat": "p",
+  "def": "Ang pangunahing institusyong pinansyal ng isang bansa (tulad ng Bangko Sentral ng Pilipinas o Federal Reserve ng US) na namamahala sa pera, interest rates, at katatagan ng mga bangko.",
+  "pal": "Hindi ito bangkong pinagbubuksan mo ng personal savings account. Ito ang \"bangko ng mga bangko\" at ng gobyerno—sila ang nag-iimprenta ng pera at nagbabantay para hindi sobrang tumaas ang inflation.",
+  "img": {
+   "pic": "central-bank.jpg",
+   "file": "File:Government-Vedder-Highsmith-detail-1.jpeg",
+   "author": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly pla",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg"
+  }
+ },
+ {
+  "term": "Consumer Price Index (CPI)",
+  "cat": "p",
+  "def": "Sukatan na ginagamit ng gobyerno upang subaybayan ang karaniwang pagbabago sa presyo ng isang \"basket\" ng mga pang-araw-araw na bilihin (pagkain, kuryente, pamasahe, upa) sa paglipas ng panahon.",
+  "pal": "Ito ang pangunahing batayan para malaman ang inflation rate—kapag tumaas ang CPI kumpara noong nakaraang taon, ibig sabihin ay nagmahal ang mga bilihin at bumaba ang buying power ng pera mo. Batch 9",
+  "img": {
+   "pic": "consumer-price-index.jpg",
+   "file": "File:Stop&Shop.jpg",
+   "author": "NYC Guru",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg"
+  }
+ },
+ {
+  "term": "Crystalline",
+  "cat": "s",
+  "def": "Katangian ng isang solidong materyal kung saan ang mga atom o molekula nito ay nakaayos sa isang napakaayos, pantay, at paulit-ulit na 3D pattern (crystal lattice).",
+  "pal": "Magandang halimbawa nito ang asin, asukal, quartz, at diamond. Kabaligtaran ito ng amorphous na solid (tulad ng salamin at plastic) na magulo ang pagkakaayos ng mga atom sa loob.",
+  "img": {
+   "pic": "crystalline.jpg",
+   "file": "File:Quartz Brésil.jpg",
+   "author": "Didier Descouens",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg"
+  }
+ },
+ {
+  "term": "Cardiovascular System",
+  "cat": "s",
+  "def": "Ang sistema sa katawan ng tao at hayop na binubuo ng puso, dugo, at mga ugat (arteries, veins, capillaries) na nagdadala ng oxygen at sustansya sa buong katawan.",
+  "pal": "Parang \"delivery highway\" ng katawan—ang puso ang pump na hindi tumitigil, ang mga ugat ang kalsada, at ang dugo ang mga truck na naghahatid ng oxygen at pagkain sa bawat cell at kumukuha ng basura (tulad ng CO₂).",
+  "img": {
+   "pic": "cardiovascular-system.jpg",
+   "file": "File:Circulatory System en.svg",
+   "author": "LadyofHats, Mariana Ruiz Villarreal",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Circulatory_System_en.svg"
+  }
+ },
+ {
+  "term": "Carrier Wave",
+  "cat": "s",
+  "def": "Isang steady na electromagnetic wave (karaniwang radio wave) na binabago (modulate) upang \"magbuhat\" ng impormasyon gaya ng tunog, video, o digital data sa hangin.",
+  "pal": "Kung ang boses ng DJ sa radyo ang pasahero, ang carrier wave (halimbawa, 90.7 MHz sa FM) ang bus na nagdadala nito mula sa radio station tower hanggang sa antenna ng radyo mo.",
+  "img": {
+   "pic": "carrier-wave.jpg",
+   "file": "File:Amfm3-en-de.gif",
+   "author": "Berserkerus",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Amfm3-en-de.gif"
+  }
+ },
+ {
+  "term": "Codec",
+  "cat": "s",
+  "def": "Software o hardware na nag-e-encode (compressor) at nagde-decode (uncompressor) ng digital audio o video stream (mula sa salitang COder-DECoder).",
+  "pal": "Ito ang dahilan kung bakit gumagana nang maayos ang mga .mp4 video, .mp3 music, at video call—pinapaliit nito ang video habang ipinapadala sa internet at binubuo ulit nang mabilis sa screen ng kausap mo.",
+  "img": {
+   "pic": "codec.jpg",
+   "file": "File:Mp3 format logo.svg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mp3_format_logo.svg"
+  }
+ },
+ {
+  "term": "Conductivity",
+  "cat": "s",
+  "def": "Sukat kung gaano kadali o kahusay dumaloy ang kuryente o init sa isang materyal.",
+  "pal": "Ang mga metal tulad ng silver at copper ay may mataas na electrical conductivity (magandang wire). Ang purong tubig (distilled water) ay mababa ang conductivity, pero kapag nilagyan ng asin o mineral, tumataas agad ito.",
+  "img": {
+   "pic": "conductivity.jpg",
+   "file": "File:NatCopper.jpg",
+   "author": "Native_Copper_Macro_Digon3.jpg: “Jonathan Zander (Digon3)\" derivative work: Materialscientist (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg"
+  }
+ },
+ {
+  "term": "Cybernetics",
+  "cat": "s",
+  "def": "Agham na nag-aaral sa komunikasyon, kontrol, at feedback loops sa parehong mga makina (tulad ng robot at thermostat) at buhay na organismo (tulad ng utak at nervous system).",
+  "pal": "Halimbawa ng feedback loop: tinitingnan ng aircon ang temperatura ng kwarto; kapag malamig na, pinapatay nito ang compressor; kapag uminit ulit, binubuksan nito. Ganito rin gumagana ang automatic chicken feeder o thermostat.",
+  "img": {
+   "pic": "cybernetics.jpg",
+   "file": "File:PECO T8532-002.png",
+   "author": "Mottsarah",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PECO_T8532-002.png"
+  }
+ },
+ {
+  "term": "Cartography",
+  "cat": "c",
+  "def": "Ang sining, agham, at teknolohiya ng paggawa at pagguhit ng mga mapa.",
+  "pal": "Noong sinaunang panahon, iginuguhit ito nang mano-mano base sa mga tala ng manlalayag. Ngayon, gumagamit na ang mga cartographer ng satellites, GPS, at software tulad ng Google Maps.",
+  "img": {
+   "pic": "cartography.jpg",
+   "file": "File:World Map 1689.JPG",
+   "author": "Gerard van Schagen",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG"
+  }
+ },
+ {
+  "term": "Chauvinism",
+  "cat": "c",
+  "def": "Sobra at bulag na pagpapakita ng pagmamahal o paniniwalang nakahihigit ang sariling bansa, grupo, o kasarian (male chauvinism) kumpara sa iba.",
+  "pal": "Hindi ito malusog na patriotism (pagmamahal sa bansa na may respeto sa iba); sa chauvinism, minamaliit na ang ibang bansa o grupo para lang itaas ang sarili.",
+  "img": {
+   "pic": "chauvinism.jpg",
+   "file": "File:The American War-Dog by Oscar Cesare 1916.jpg",
+   "author": "en:Oscar Cesare",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_American_War-Dog_by_Oscar_Cesare_1916.jpg"
+  }
+ },
+ {
+  "term": "Civic Duty",
+  "cat": "c",
+  "def": "Ang mga moral o legal na responsibilidad ng bawat mamamayan para sa ikabubuti ng kanyang komunidad at bansa.",
+  "pal": "Halimbawa nito ang pagboto nang matalino tuwing eleksyon, pagbabayad ng tamang buwis, pagsunod sa batas trapiko, at pagtulong sa komunidad sa oras ng kalamidad.",
+  "img": {
+   "pic": "civic-duty.jpg",
+   "file": "File:Papeletareferendum2006.jpg",
+   "author": "Electoral Tribunal, Panama",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Papeletareferendum2006.jpg"
+  }
+ },
+ {
+  "term": "Colloquium",
+  "cat": "c",
+  "def": "Isang impormal o akademikong pagpupulong, seminar, o lecture kung saan nagpapalitan ng ideya ang mga eksperto, propesor, at estudyante tungkol sa isang espesyal na paksa.",
+  "pal": "Karaniwan itong ginagawa sa mga unibersidad para ibahagi ang mga bagong pananaliksik at makakuha ng feedback mula sa iba pang scholar.",
+  "img": {
+   "pic": "colloquium.jpg",
+   "file": "File:Afifa Afrin Discussing - Women Involvement in Bengali Wikipedia - Bengali Wikipedia 10th Anniversary Celebration - Daffodil International University - Dhaka 2015-05-30 1629-1634.tif",
+   "author": "Biswarup Ganguly",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Afifa_Afrin_Discussing_-_Women_Involvement_in_Bengali_Wikipedia_-_Bengali_Wikipedia_10th_Anniversary_Celebration_-_Daffodil_International_University_-_Dhaka_2015-05-30_1629-1634.tif"
+  }
+ },
+ {
+  "term": "Compliance",
+  "cat": "p",
+  "def": "Ang pagsunod ng isang kompanya o indibidwal sa lahat ng nakatakdang batas, regulasyon, standard, at patakaran ng industriya o gobyerno.",
+  "pal": "Halimbawa, ang isang bangko ay may compliance team para siguraduhing sumusunod sila sa mga batas laban sa money laundering at data privacy upang hindi mamultahan o maipasara.",
+  "img": {
+   "pic": "compliance.jpg",
+   "file": "File:London.bankofengland.arp.jpg",
+   "author": "Adrian Pingstone",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg"
+  }
+ },
+ {
+  "term": "Contingency Fund",
+  "cat": "p",
+  "def": "Perang sadyang itinabi bilang emergency buffer upang magamit lamang sa mga hindi inaasahang gastusin, sakuna, o krisis.",
+  "pal": "Sa personal na pananalapi, tinatawag itong emergency fund (halimbawa, 3–6 na buwang gastusin). Mahalaga ito para kapag bigla kang nagkasakit o nasiraan ng motor, hindi ka agad mababaon sa utang. Batch 10",
+  "img": {
+   "pic": "contingency-fund.jpg",
+   "file": "File:Sparschwein Haspa02.jpg",
+   "author": "GeorgHH",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sparschwein_Haspa02.jpg"
+  }
+ },
+ {
+  "term": "Capillary Action",
+  "cat": "s",
+  "def": "Ang kakayahan ng isang likido na dumaloy at umakyat sa napakakitid na espasyo o tubo (laban sa gravity) nang walang tulong ng pump.",
+  "pal": "Ito ang dahilan kung bakit sumisipsip ng tubig ang tissue paper o mitsa ng lampara, at kung paano nakakakuha ng tubig ang mga dahon sa tuktok ng matataas na puno mula sa mga ugat sa ilalim ng lupa.",
+  "img": {
+   "pic": "capillary-action.jpg",
+   "file": "File:Paper towel.jpg",
+   "author": "Santeri Viinamäki",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paper_towel.jpg"
+  }
+ },
+ {
+  "term": "Centimeter",
+  "cat": "s",
+  "def": "Yunit ng sukat ng haba sa metric system na katumbas ng 1/100 (isang-dandaang bahagi) ng isang metro o 10 millimeters.",
+  "pal": "Kung walang ruler sa tabi mo, ang lapad ng isang karaniwang kuko ng daliri o ng isang AAA battery ay humigit-kumulang 1 centimeter.",
+  "img": {
+   "pic": "centimeter.jpg",
+   "file": "File:Diverse·Maßstäbe,15.365.jpg",
+   "author": "Geof",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg"
+  }
+ },
+ {
+  "term": "Circuit Breaker",
+  "cat": "s",
+  "def": "Isang automatic electrical switch na idinisenyo upang protektahan ang circuit mula sa pinsala na dulot ng overload o short circuit.",
+  "pal": "Parang \"tagapagbantay\" ito ng kuryente sa bahay mo (nakalagay sa panel box). Kapag masyadong maraming appliance ang sabay-sabay na nakasaksak at uminit ang wire, kusang nagta-\"trip\" (pumapatay) ang breaker para maiwasan ang sunog—at pwede itong i-reset pagkatapos ayusin ang problema (di tulad ng fuse na kailangang palitan).",
+  "img": {
+   "pic": "circuit-breaker.jpg",
+   "file": "File:Jtecul.jpg",
+   "author": "own",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jtecul.jpg"
+  }
+ },
+ {
+  "term": "Clock Cycle",
+  "cat": "s",
+  "def": "Ang pinakamaliit na yugto ng oras sa pagtakbo ng isang CPU o microcontroller—ang pagitan ng dalawang magkasunod na pulso ng internal clock nito.",
+  "pal": "Parang beat ng metronome sa musika. Bawat \"tik\" ng clock cycle, nakakagawa ang processor ng isang napakasimpleng hakbang (tulad ng paglipat ng data o pag-add ng dalawang numero).",
+  "img": {
+   "pic": "clock-cycle.jpg",
+   "file": "File:Metronome.webm",
+   "author": "Daniel Eriksson",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metronome.webm"
+  }
+ },
+ {
+  "term": "Combustible",
+  "cat": "s",
+  "def": "Katangian ng isang materyal na madaling mag-apoy o masunog kapag nadikit sa init, kislap, o apoy.",
+  "pal": "Halimbawa nito ang kahoy, papel, tuyong dahon, gasolina, at alkohol. Mahalagang malaman ito sa fire safety at pagtatabi ng mga kemikal sa bahay o workshop.",
+  "img": {
+   "pic": "combustible.jpg",
+   "file": "File:GHS-pictogram-flamme.svg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-flamme.svg"
+  }
+ },
+ {
+  "term": "Core Dump",
+  "cat": "s",
+  "def": "Sa computing, isang file na nagtatala ng eksaktong estado ng working memory (RAM) ng isang program sa sandaling ito ay mag-crash o huminto nang biglaan.",
+  "pal": "Parang \"crime scene photo\" ito para sa mga programmer—binubuksan nila ang core dump para malaman kung ano ang huling ginagawa ng software bago ito pumalya.",
+  "img": {
+   "pic": "core-dump.jpg",
+   "file": "File:Windows 9X BSOD.png",
+   "author": "The original uploader was Akhristov at English Wikipedia.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Windows_9X_BSOD.png"
+  }
+ },
+ {
+  "term": "Cavalcade",
+  "cat": "c",
+  "def": "Isang pormal na parada o mahabang hanay ng mga taong nakasakay sa kabayo, sasakyan, o karwahe na gumagalaw nang sabay-sabay.",
+  "pal": "Ginagamit ito madalas sa mga parada ng fiesta, kasal, o makasaysayang pagdiriwang.",
+  "img": {
+   "pic": "cavalcade.jpg",
+   "file": "File:Cavalcade south frieze Parthenon BM.jpg",
+   "author": "Unknown artistUnknown artist",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cavalcade_south_frieze_Parthenon_BM.jpg"
+  }
+ },
+ {
+  "term": "Clandestine",
+  "cat": "c",
+  "def": "Ginagawa nang palihim, tago, at lihis sa kaalaman ng iba—kadalasang dahil ilegal ito o may malaking panganib.",
+  "pal": "Halimbawa nito ang isang clandestine meeting ng mga rebelde o secret agent noong panahon ng digmaan.",
+  "img": {
+   "pic": "clandestine.jpg",
+   "file": "File:Aldrich Ames mailbox.jpg",
+   "author": "dbking from Flickr",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aldrich_Ames_mailbox.jpg"
+  }
+ },
+ {
+  "term": "Covenant",
+  "cat": "c",
+  "def": "Isang seryoso, sagrado, at pormal na kasunduan o pangako sa pagitan ng dalawa o higit pang panig.",
+  "pal": "Madalas itong gamitin sa relihiyon (kasunduan ng Diyos at tao), batas sa lupa (mga patakaran na nakatali sa titulo ng lupa, tulad ng bawal magtayo ng pabrika sa residential subdivision), at utang sa bangko.",
+  "img": {
+   "pic": "covenant.jpg",
+   "file": "File:Tissot Moses and Joshua in the Tabernacle.jpg",
+   "author": "James Tissot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Moses_and_Joshua_in_the_Tabernacle.jpg"
+  }
+ },
+ {
+  "term": "Crucible",
+  "cat": "c",
+  "def": "Isang sisidlang gawa sa materyal na hindi natutunaw sa sobrang init (ginagamit sa pagtunaw ng metal); sa talinghaga, isang napakahirap na pagsubok na humuhubog sa tibay at karakter ng isang tao.",
+  "pal": "Kapag sinabing \"dumaan siya sa crucible,\" ibig sabihin ay nalampasan niya ang matitinding problema na nagpalakas at nagpatalas sa kanya.",
+  "img": {
+   "pic": "crucible.jpg",
+   "file": "File:Czochralski method used crucible 1.jpg",
+   "author": "No machine-readable author provided. Twisp assumed (based on copyright claims).",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Czochralski_method_used_crucible_1.jpg"
+  }
+ },
+ {
+  "term": "Capital Expenditure (CapEx)",
+  "cat": "p",
+  "def": "Malaking perang ginagastos ng isang negosyo upang bumili, magtayo, o mag-upgrade ng pangmatagalang physical assets tulad ng gusali, makina, lupa, o server.",
+  "pal": "Iba ito sa OpEx (Operating Expenses) na pang-araw-araw na gastos tulad ng kuryente, sahod, at papel. Ang CapEx ay parang pagbili mo ng bagong delivery van, habang ang OpEx naman ay ang gasolina nito buwan-buwan.",
+  "img": {
+   "pic": "capital-expenditure.jpg",
+   "file": "File:Coca-Cola delivery truck.jpg",
+   "author": "Connor Williams",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coca-Cola_delivery_truck.jpg"
+  }
+ },
+ {
+  "term": "Class Action",
+  "cat": "p",
+  "def": "Uri ng kaso sa korte kung saan isang grupo ng maraming tao na may parehong reklamo ang sabay-sabay na nagsasampa ng demanda laban sa iisang kompanya o organisasyon.",
+  "pal": "Kapag libo-libong customer ang nalugi ng ₱500 lang bawat isa dahil sa sirang produkto o scam, hindi praktikal na magdemanda nang mag-isa. Sa class action lawsuit, nagsasama-sama sila bilang iisang malakas na panig para mas madaling mapanagot ang kompanya. Batch 11",
+  "img": {
+   "pic": "class-action.jpg",
+   "file": "File:Panorama of United States Supreme Court Building at Dusk.jpg",
+   "author": "Joe Ravi",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+  }
+ },
+ {
+  "term": "Calibration Curve",
+  "cat": "s",
+  "def": "Isang graph na ginagamit sa laboratoryo at engineering upang ipakita ang ugnayan sa pagitan ng kilalang standard values at ng reading ng isang instrument o sensor.",
+  "pal": "Kapag nagko-code ka ng sensor (gaya ng gas o moisture sensor), nakakatulong ito para ma-convert mo nang tama ang raw na 0–1023 reading ng Arduino papunta sa totoong porsyento o temperatura.",
+  "img": {
+   "pic": "calibration-curve.jpg",
+   "file": "File:Spektrofotometri.jpg",
+   "author": "Skorpion87",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Spektrofotometri.jpg"
+  }
+ },
+ {
+  "term": "Cholesterol",
+  "cat": "s",
+  "def": "Isang malambot at waks na sangkap na kahawig ng taba na natural na ginagawa ng atay at nakukuha rin sa ilang pagkain mula sa hayop; mahalaga ito sa paggawa ng hormones at cell membranes.",
+  "pal": "Hindi lahat ng cholesterol ay masama. Ang HDL ay \"good cholesterol\" na naglilinis ng ugat, habang ang sobrang LDL (\"bad cholesterol\") ay maaaring magbara sa arteries at magdulot ng atake sa puso o stroke.",
+  "img": {
+   "pic": "cholesterol.jpg",
+   "file": "File:Cholesterol.svg",
+   "author": "BorisTM",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cholesterol.svg"
+  }
+ },
+ {
+  "term": "Clotting (Coagulation)",
+  "cat": "s",
+  "def": "Ang proseso kung saan nagbabago ang dugo mula sa likido patungo sa isang malapot na gel o namuong kumpol (clot) upang ihinto ang pagdurugo kapag nasugatan.",
+  "pal": "Kung wala ang prosesong ito, kahit maliit na hiwa lang sa daliri ay hindi titigil sa pagdurugo. Pero delikado rin kapag namuo ang dugo sa loob ng ugat nang walang sugat (thrombosis).",
+  "img": {
+   "pic": "clotting.jpg",
+   "file": "File:Coagulation in vivo.png",
+   "author": "Dr Graham Beards",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coagulation_in_vivo.png"
+  }
+ },
+ {
+  "term": "Closed-Loop System",
+  "cat": "s",
+  "def": "Sistema ng kontrol na gumagamit ng feedback mula sa isang sensor upang awtomatikong ayusin ang sarili at mapanatili ang gustong resulta.",
+  "pal": "Magandang halimbawa nito ang aircon na may thermostat o incubator ng itlog—kapag mainit na, bababaan nito ang heater; kapag lumamig, bubuksan ulit. Kabaligtaran ito ng open-loop (gaya ng simpleng electric fan timer na umiikot lang nang walang pakialam kung malamig na o hindi).",
+  "img": {
+   "pic": "closed-loop-system.jpg",
+   "file": "File:Egg incubator.jpg",
+   "author": "Vyperx1",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_incubator.jpg"
+  }
+ },
+ {
+  "term": "Constant",
+  "cat": "s",
+  "def": "Sa matematika at programming, isang halaga (value) na hindi nagbabago habang tumatakbo ang isang equation o computer program.",
+  "pal": "Sa math, halimbawa nito ang Pi (π ≈ 3.14159). Sa Arduino/C++ code, gumagamit ka ng const int ledPin = 13; para hindi sinasadyang mabago ng program ang numerong 13.",
+  "img": {
+   "pic": "constant.jpg",
+   "file": "File:Circle-withsegments.svg",
+   "author": "Jokes Free4Me",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Circle-withsegments.svg"
+  }
+ },
+ {
+  "term": "Cybersecurity",
+  "cat": "s",
+  "def": "Ang kasanayan at teknolohiya ng pagprotekta sa mga computer, server, cellphone, network, at personal na data mula sa digital attacks, virus, at pagnanakaw.",
+  "pal": "Mula sa simpleng paggamit ng two-factor authentication (2FA) at malalakas na password hanggang sa malalaking firewall ng bangko—lahat iyan ay bahagi ng cybersecurity.",
+  "img": {
+   "pic": "cybersecurity.jpg",
+   "file": "File:Padlock klódka ubt.JPG",
+   "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG"
+  }
+ },
+ {
+  "term": "Calligraphy",
+  "cat": "c",
+  "def": "Ang tradisyonal na sining ng maganda, maayos, at malikhaing pagsulat gamit ang espesyal na panulat, brush, o tinta.",
+  "pal": "Napakahalaga nito hindi lang sa Western art, kundi pati sa kultura ng East Asia (China, Japan, Korea) at Islamic art kung saan ginagamit itong pangunahing dekorasyon sa mga gusali at banal na aklat.",
+  "img": {
+   "pic": "calligraphy.jpg",
+   "file": "File:Letter by Ouyang Xiu.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Letter_by_Ouyang_Xiu.jpg"
+  }
+ },
+ {
+  "term": "Chasm",
+  "cat": "c",
+  "def": "Isang napakalalim na bitak, siwang, o bangin sa lupa o bato; sa talinghaga, isang napakalaking agwat sa opinyon, kultura, o katayuan sa buhay.",
+  "pal": "Halimbawa: \"May malaking chasm sa pagitan ng mayayaman at mahihirap\"—ibig sabihin ay napakalayo ng pagitan ng kanilang pamumuhay o pananaw.",
+  "img": {
+   "pic": "chasm.jpg",
+   "file": "File:Canyon River Tree (165872763).jpeg",
+   "author": "Lennart Sikkema",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg"
+  }
+ },
+ {
+  "term": "Cold War",
+  "cat": "c",
+  "def": "Ang yugto ng matinding tensyong pampulitika at militar (1947–1991) sa pagitan ng United States at Soviet Union at ng kanilang mga kaalyado.",
+  "pal": "Tinawag itong \"Cold\" (malamig) dahil hindi sila direktang nagbarilan sa isang malaking digmaan—sa halip, naglaban sila sa arms race (nuclear weapons), space race (pagpunta sa buwan), espiyahan, at impluwensya sa ibang bansa.",
+  "img": {
+   "pic": "cold-war.jpg",
+   "file": "File:NATO vs. Warsaw Pact (1949-1990).svg",
+   "author": "Discombobulates",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:NATO_vs._Warsaw_Pact_(1949-1990).svg"
+  }
+ },
+ {
+  "term": "Colloquy",
+  "cat": "c",
+  "def": "Isang pormal na pag-uusap, diyalogo, o palitan ng opinyon—madalas sa politika, akademya, o korte.",
+  "pal": "Hindi ito simpleng tsismisan; pormal at may layuning pag-usapan ang isang seryosong isyu o desisyon.",
+  "img": {
+   "pic": "colloquy.jpg",
+   "file": "File:Cast of the Flash at 2015 PaleyFest.jpg",
+   "author": "iDominick",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cast_of_the_Flash_at_2015_PaleyFest.jpg"
+  }
+ },
+ {
+  "term": "Capital Market",
+  "cat": "p",
+  "def": "Sistema ng pamilihan sa pananalapi kung saan nagtatagpo ang mga gustong mag-invest ng pera at ang mga kompanya o gobyerno na gustong makalikom ng pangmatagalang pondo (gaya ng stock market at bond market).",
+  "pal": "Dito pumapasok ang mga nagbebenta ng stocks at bonds para makapagtayo ng bagong pabrika, mall, o proyekto nang hindi lang umaasa sa bank loan.",
+  "img": {
+   "pic": "capital-market.jpg",
+   "file": "File:NYSE-floor.jpg",
+   "author": "en:User:Taak",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NYSE-floor.jpg"
+  }
+ },
+ {
+  "term": "Creditor",
+  "cat": "p",
+  "def": "Isang tao, bangko, o kompanya na nagpautang ng pera o nagbigay ng serbisyo sa iba at may karapatang singilin ito sa takdang oras.",
+  "pal": "Kabaligtaran ito ng debtor (ang umutang). Kapag kumuha ka ng loan sa bangko para sa motor, ikaw ang debtor at ang bangko naman ang creditor. Batch 12",
+  "img": {
+   "pic": "creditor.jpg",
+   "file": "File:Bank Muamalat.JPG",
+   "author": "Melwinsy",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bank_Muamalat.JPG"
+  }
+ },
+ {
+  "term": "Capacitance",
+  "cat": "s",
+  "def": "Ang kakayahan ng isang component (lalo na ng capacitor) na mag-imbak ng electrical charge sa bawat unit ng boltahe, na sinusukat sa Farads (F) (madalas µF, nF, o pF).",
+  "pal": "Parang laki ng timba: mas mataas ang capacitance (halimbawa, 1000 µF kumpara sa 10 µF), mas maraming electrical charge ang kayang ipunin nito para gawing steady ang kuryente sa circuit.",
+  "img": {
+   "pic": "capacitance.jpg",
+   "file": "File:Electrolytic capacitors-P1090328.JPG",
+   "author": "Elcap",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG"
+  }
+ },
+ {
+  "term": "Chain Reaction",
+  "cat": "s",
+  "def": "Sunod-sunod na mga pangyayari o kemikal/nuclear reaction kung saan ang resulta ng isang hakbang ang direktang nagpapasimula ng susunod na hakbang.",
+  "pal": "Parang paghilera ng mga domino: itutumba mo lang ang pinakauna, at kusang matutumba ang susunod hanggang sa huli. Nangyayari ito sa nuclear power plants, sa pagsabog ng atomic bomb, o kahit sa simpleng tsismis at traffic.",
+  "img": {
+   "pic": "chain-reaction.jpg",
+   "file": "File:Dominoes falling.jpg",
+   "author": "Kurt:S",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dominoes_falling.jpg"
+  }
+ },
+ {
+  "term": "Command Injection",
+  "cat": "s",
+  "def": "Uri ng cybersecurity attack kung saan nagpapasok ang hacker ng mapanganib na system command sa loob ng input field ng isang app o website upang makontrol ang server.",
+  "pal": "Halimbawa, kung humihingi ng IP address ang isang web page at hindi nito nililinis (sanitize) ang input, pwedeng magdagdag ang hacker ng command para basahin o burahin ang mga sikretong file sa loob ng computer.",
+  "img": {
+   "pic": "command-injection.jpg",
+   "file": "File:Client-server-model.svg",
+   "author": "Gnome-fs-client.svg: David Vignoni Gnome-fs-server.svg: David Vignoni derivative work: Calimo",
+   "license": "LGPL",
+   "source": "https://commons.wikimedia.org/wiki/File:Client-server-model.svg"
+  }
+ },
+ {
+  "term": "Contour Line",
+  "cat": "s",
+  "def": "Sa mapa (topographic map), ang kurbadong linya na nagdudugtong sa lahat ng puntong may parehong taas (elevation) mula sa sea level.",
+  "pal": "Ginagamit ito ng mga hiker, engineer, at arkitekto para makita sa patag na papel kung saan matarik ang bundok (magkakalapit ang linya) at kung saan patag ang lupa (magkakalayo ang linya).",
+  "img": {
+   "pic": "contour-line.jpg",
+   "file": "File:Topographic map example.png",
+   "author": "USGS",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Topographic_map_example.png"
+  }
+ },
+ {
+  "term": "Core (Planetary Core)",
+  "cat": "s",
+  "def": "Ang pinakagitna at pinakamainit na layer ng isang planeta (tulad ng Earth), na binubuo ng napakasiksik na metal—pangunahin ang iron at nickel.",
+  "pal": "May dalawang bahagi ang core ng Earth: ang liquid outer core (na umiikot at gumagawa ng magnetic field na nagpoprotekta sa atin mula sa radiation ng araw) at ang solid inner core na parang mainit na bolang bakal.",
+  "img": {
+   "pic": "core.jpg",
+   "file": "File:Earth cutaway.png",
+   "author": "CharlesC",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Earth_cutaway.png"
+  }
+ },
+ {
+  "term": "Cron Job",
+  "cat": "s",
+  "def": "Sa Linux at server administration, isang naka-iskedyul na utos o script na awtomatikong tumatakbo sa eksaktong oras, araw, o linggo nang walang taong pumipindot.",
+  "pal": "Parang \"alarm clock\" ng server—halimbawa, pwede mo itong i-set para mag-backup ng database tuwing alas-3 ng madaling araw o maglinis ng lumang files tuwing Linggo.",
+  "img": {
+   "pic": "cron-job.jpg",
+   "file": "File:2010-07-20 Black windup alarm clock face.jpg",
+   "author": "Sun Ladder",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg"
+  }
+ },
+ {
+  "term": "Cairn",
+  "cat": "c",
+  "def": "Isang gawa-ng-taong bunton o salansan ng mga bato na ginagamit bilang landmark sa trail, palatandaan ng tuktok ng bundok, o sinaunang monumento.",
+  "pal": "Makikita ito ng mga mountain climber para hindi sila maligaw sa daan—kung minsan ay ginagawa rin itong memorial para parangalan ang isang mahalagang pangyayari.",
+  "img": {
+   "pic": "cairn.jpg",
+   "file": "File:Sunset near Nine Standards Rigg.jpg",
+   "author": "Ebm2002",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_near_Nine_Standards_Rigg.jpg"
+  }
+ },
+ {
+  "term": "Clemency",
+  "cat": "c",
+  "def": "Awa, pagpapatawad, o pagbawas ng parusa na ibinibigay ng isang pinuno (tulad ng Presidente o Gobernador) sa isang nahatulang kriminal.",
+  "pal": "Kabilang dito ang pardon (pagpapalaya/pagpawalang-bisa sa parusa) at commutation (pagpapababa ng sentensya, halimbawa mula life imprisonment papuntang 20 taon).",
+  "img": {
+   "pic": "clemency.jpg",
+   "file": "File:Old prison cells near Mootwingee, NSW. 1976.jpg",
+   "author": "John Hill",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_prison_cells_near_Mootwingee,_NSW._1976.jpg"
+  }
+ },
+ {
+  "term": "Conscript",
+  "cat": "c",
+  "def": "Isang sibilyan na sapilitan o legal na ipinatawag ng gobyerno upang pumasok at magsilbi sa hukbong sandatahan (mandatory military service).",
+  "pal": "Sikat ito sa mga bansang tulad ng South Korea, kung saan kailangang magsilbi sa militar ng mga kalalakihan sa loob ng halos dalawang taon kahit sikat na artista o atleta pa sila.",
+  "img": {
+   "pic": "conscript.jpg",
+   "file": "File:First conscription examination conducted on 16 December 1949.jpg",
+   "author": "대한민국 국방부 - Ministry of National Defense of the Republic of Korea",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:First_conscription_examination_conducted_on_16_December_1949.jpg"
+  }
+ },
+ {
+  "term": "Cryptid",
+  "cat": "c",
+  "def": "Isang nilalang o hayop na pinaniniwalaan sa mga alamat, kuwentong-bayan, o sighting pero walang matibay na siyentipikong ebidensya na talagang umiiral ito.",
+  "pal": "Kilalang halimbawa nito ang Bigfoot, Loch Ness Monster, at Chupacabra—at sa ating sariling folklore, ang kapre o tikbalang.",
+  "img": {
+   "pic": "cryptid.jpg",
+   "file": "File:Patterson–Gimlin film - Frame 352.png",
+   "author": "Roger Patterson and Robert Gimlin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Patterson%E2%80%93Gimlin_film_-_Frame_352.png"
+  }
+ },
+ {
+  "term": "Cashier's Check",
+  "cat": "p",
+  "def": "Isang espesyal na tseke na garantisado ng mismong bangko (hindi lang ng personal na account ng nagbabayad) dahil kinuha na agad ng bangko ang pondo mula sa account mo nang gawin ito.",
+  "pal": "Mas ligtas ito para sa malalaking transaksyon tulad ng pagbili ng bahay o kotse dahil hindi ito \"tatalbog\" (bounced check).",
+  "img": {
+   "pic": "cashier-s-check.jpg",
+   "file": "File:London.bankofengland.arp.jpg",
+   "author": "Adrian Pingstone",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg"
+  }
+ },
+ {
+  "term": "Conveyance",
+  "cat": "p",
+  "def": "Sa batas sa ari-arian (real estate law), ang pormal at legal na paglilipat ng pagmamay-ari ng lupa o gusali mula sa isang tao papunta sa isa pa.",
+  "pal": "Hindi sapat ang abutan lang ng pera at susi—kailangan ng nakasulat na dokumento tulad ng Deed of Sale at pagrehistro ng bagong titulo para maging opisyal ang conveyance. Batch 13",
+  "img": {
+   "pic": "conveyance.jpg",
+   "file": "File:Solex 99 30 padlock with keys (DSCF2659).jpg",
+   "author": "Trougnouf",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg"
+  }
+ },
+ {
+  "term": "Centrifugal Pump",
+  "cat": "s",
+  "def": "Uri ng pump ng tubig o likido na gumagamit ng mabilis na umiikot na elisi (impeller) upang itulak ang likido palabas sa pamamagitan ng puwersa ng pag-ikot.",
+  "pal": "Ito ang pinakakaraniwang water pump sa bahay, irigasyon, at mga factory. Hinihigop nito ang tubig sa gitna at ibinubuga palabas sa gilid nang malakas at tuloy-tuloy.",
+  "img": {
+   "pic": "centrifugal-pump.jpg",
+   "file": "File:Warman centrifugal pump.jpg",
+   "author": "Bernard S. Janse",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Warman_centrifugal_pump.jpg"
+  }
+ },
+ {
+  "term": "Chromatography",
+  "cat": "s",
+  "def": "Teknika sa chemistry lab na ginagamit upang paghiwalayin ang iba't ibang sangkap na magkahalo sa isang likido o gas.",
+  "pal": "Pwede mo itong subukan sa bahay gamit ang tissue paper at itim na pentel pen: kapag binasa mo ang ilalim ng papel, aakyat ang tubig at makikita mong ang \"itim\" na tinta ay hiwa-hiwalay palang binubuo ng asul, pula, at dilaw na kulay.",
+  "img": {
+   "pic": "chromatography.jpg",
+   "file": "File:Chromatography tank.png",
+   "author": "Theresa Knott This diagram was created with Microsoft Word.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chromatography_tank.png"
+  }
+ },
+ {
+  "term": "Clock Drift",
+  "cat": "s",
+  "def": "Ang mabagal at unti-unting paglihis ng oras ng isang digital clock o microcontroller kumpara sa totoong eksaktong oras.",
+  "pal": "Kahit ang mga murang quartz crystal sa relo o Arduino ay naaapektuhan ng init at lamig—kaya maaaring maging maaga o mahuli ito ng ilang segundo bawat araw. Ito ang dahilan kung bakit kumokonekta ang phone natin sa NTP server sa internet para laging tama ang oras.",
+  "img": {
+   "pic": "clock-drift.jpg",
+   "file": "File:Circuitboard from chronograph-watch.jpg",
+   "author": "Chribbe76",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Circuitboard_from_chronograph-watch.jpg"
+  }
+ },
+ {
+  "term": "Concatenation",
+  "cat": "s",
+  "def": "Sa programming, ang proseso ng pagdudugtong ng dalawa o higit pang strings (text) nang sunod-sunod upang maging iisang salita o pangungusap.",
+  "pal": "Halimbawa, kung idudugtong mo ang \"Magandang \" + \"Araw\", ang resulta ng concatenation ay \"Magandang Araw\".",
+  "img": {
+   "pic": "concatenation.jpg",
+   "file": "File:MEK II-371.jpg",
+   "author": "GodeNehler",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg"
+  }
+ },
+ {
+  "term": "Containment",
+  "cat": "s",
+  "def": "Ang pagpigil sa pagkalat ng isang nakakapinsalang bagay—tulad ng nakakahawang sakit, apoy, radiation, o digital virus—sa loob ng isang limitadong lugar.",
+  "pal": "Noong pandemya, ang quarantine at lockdown ay mga hakbang ng containment. Sa kasaysayan naman (Cold War), ito ang naging estratehiya ng US para pigilan ang paglawak ng impluwensyang komunista.",
+  "img": {
+   "pic": "containment.jpg",
+   "file": "File:Wards 32-33 EBH, 1978.jpg",
+   "author": "Dr Graham Beards",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wards_32-33_EBH,_1978.jpg"
+  }
+ },
+ {
+  "term": "Crystal Oscillator",
+  "cat": "s",
+  "def": "Elektronikong component na gumagamit ng mechanical vibration ng maliit na pirasong quartz crystal upang lumikha ng napaka-eksakto at steady na electrical signal (frequency).",
+  "pal": "Ito ang \"tibok ng puso\" ng mga wristwatch, computer motherboard, radyo, at Arduino board—tinitiyak nito na eksakto ang bawat segundo at bawat pulso ng data.",
+  "img": {
+   "pic": "crystal-oscillator.jpg",
+   "file": "File:16MHZ Crystal.jpg",
+   "author": "oomlout",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:16MHZ_Crystal.jpg"
+  }
+ },
+ {
+  "term": "Cabal",
+  "cat": "c",
+  "def": "Maliit, lihim, at kadalasang makapangyarihang grupo ng mga tao na nagtutulungan sa tago upang isulong ang sarili nilang interes o plano sa politika.",
+  "pal": "Madalas itong iniuugnay sa mga sabwatan o lihim na pagpupulong sa likod ng isang gobyerno o organisasyon.",
+  "img": {
+   "pic": "cabal.jpg",
+   "file": "File:Secret Society Buildings New Haven.jpg",
+   "author": "Miss Alice Donlevy",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Secret_Society_Buildings_New_Haven.jpg"
+  }
+ },
+ {
+  "term": "Caucus",
+  "cat": "c",
+  "def": "Pulong ng mga miyembro ng iisang partido politikal o grupo upang pumili ng kandidato, bumuo ng estratehiya, o magkaisa sa kanilang boto.",
+  "pal": "Sa Kongreso o Senado, kapag sinabing nagkaroon ng caucus, ibig sabihin ay nag-usap muna nang sarilinan ang mga mambabatas bago ang pormal na botohan sa session hall.",
+  "img": {
+   "pic": "caucus.jpg",
+   "file": "File:Greater coat of arms of the United States.svg",
+   "author": "Ssolbergj",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Greater_coat_of_arms_of_the_United_States.svg"
+  }
+ },
+ {
+  "term": "Coup de Grâce",
+  "cat": "c",
+  "def": "Pariralang Pranses na nangangahulugang \"blow of mercy\"—ang panghuli at mapagpasyang tira na tuluyang tumatapos sa paghihirap ng isang malubhang sugatan o nagpapabagsak sa kalaban.",
+  "pal": "Sa sports o negosyo, ginagamit ito para ilarawan ang huling malakas na galaw na tuluyang nagsisiguro sa panalo (tulad ng game-winning buzzer beater o knockout punch).",
+  "img": {
+   "pic": "coup-de-gr-ce.jpg",
+   "file": "File:Boxing Tournament in Aid of King George's Fund For Sailors at the Royal Naval Air Station, Henstridge, Somerset, July 1945 A29806.jpg",
+   "author": "Royal Navy official photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Boxing_Tournament_in_Aid_of_King_George%27s_Fund_For_Sailors_at_the_Royal_Naval_Air_Station,_Henstridge,_Somerset,_July_1945_A29806.jpg"
+  }
+ },
+ {
+  "term": "Cuneiform",
+  "cat": "c",
+  "def": "Isa sa mga pinakaunang kilalang sistema ng pagsulat sa kasaysayan ng tao, na nilikha ng mga sinaunang Sumerian sa Mesopotamia (Iraq) mahigit 5,000 taon na ang nakalipas.",
+  "pal": "Gumagamit sila ng matulis na tangkay (stylus) para idiin ang mga hugis-sinsil (wedge-shaped) na marka sa malambot na luwad (clay tablets) bago ito patuyuin sa araw.",
+  "img": {
+   "pic": "cuneiform.jpg",
+   "file": "File:Xerxes Cuneiform Van.JPG",
+   "author": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG"
+  }
+ },
+ {
+  "term": "Co-signer",
+  "cat": "p",
+  "def": "Isang tao na pumipirma kasama ng pangunahing umuutang sa isang loan o kontrata at nangangakong magbabayad kung sakaling hindi makabayad ang pangunahing umutang.",
+  "pal": "Malaking responsibilidad ito—kung pumirma ka bilang co-signer sa utang ng kaibigan at bigla siyang nawala, ikaw ang legal na hahabulin at sisingilin ng bangko.",
+  "img": {
+   "pic": "co-signer.jpg",
+   "file": "File:Petrevene 18.jpg",
+   "author": "Ibovec",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Petrevene_18.jpg"
+  }
+ },
+ {
+  "term": "Consumerism",
+  "cat": "p",
+  "def": "Ang panlipunan at pang-ekonomiyang ugali kung saan hinihikayat ang mga tao na patuloy na bumili nang bumili ng mga bagong produkto at serbisyo nang higit sa tunay nilang pangangailangan.",
+  "pal": "Ito ang nagpapabilis ng takbo ng ekonomiya dahil maraming benta at trabaho, pero may negatibong epekto rin ito tulad ng pagdami ng basura, utang, at pagkaubos ng likas na yaman. Batch 14",
+  "img": {
+   "pic": "consumerism.jpg",
+   "file": "File:2018 Mall of America 01.jpg",
+   "author": "Farragutful",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2018_Mall_of_America_01.jpg"
+  }
+ },
+ {
+  "term": "Carbon Nanotube",
+  "cat": "s",
+  "def": "Napakanipis at hugis-tubong estruktura na gawa sa mga purong carbon atoms (kasinliit ng ilang nanometer ang lapad) na sobrang tibay at magandang conductor ng kuryente at init.",
+  "pal": "Kahit libo-libong beses na mas manipis kaysa sa buhok ng tao, mas matibay pa ito kaysa sa bakal at napakagaan. Pinag-aaralan itong gamitin sa mga susunod na henerasyon ng baterya, microchips, at spacecraft.",
+  "img": {
+   "pic": "carbon-nanotube.jpg",
+   "file": "File:Kohlenstoffnanoroehre Animation.gif",
+   "author": "Original hochgeladen von Schwarzm am 30. Aug 2004; Selbst gemacht mit C4D/Cartoonrenderer, GNU FDL",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kohlenstoffnanoroehre_Animation.gif"
+  }
+ },
+ {
+  "term": "Centripetal Acceleration",
+  "cat": "s",
+  "def": "Ang acceleration (pagbabago ng bilis o direksyon) na nararanasan ng isang bagay habang umiikot ito sa bilog na landas, na laging nakaturo papasok sa gitna.",
+  "pal": "Kahit constant ang speed mo sa roundabout (rotunda) sa kotse, nagkakaroon ka pa rin ng centripetal acceleration dahil patuloy na nagbabago ang direksyon mo bawat segundo.",
+  "img": {
+   "pic": "centripetal-acceleration.jpg",
+   "file": "File:Force acting as centripetal force.svg",
+   "author": "Ponor",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Force_acting_as_centripetal_force.svg"
+  }
+ },
+ {
+  "term": "Clone (Computing)",
+  "cat": "s",
+  "def": "Eksaktong kopya ng isang software, website, operating system, o buong hard drive (pati settings at files).",
+  "pal": "Kapag nag-upgrade ka mula sa lumang hard drive papuntang bagong SSD, ginagawa mo ang disk cloning para eksaktong pareho ang Windows at files mo nang hindi na kailangan mag-install ulit. Sa Arduino naman, tinatawag na clone board ang legal na kopya ng open-source na disenyo.",
+  "img": {
+   "pic": "clone.jpg",
+   "file": "File:NVMe SSd.jpg",
+   "author": "User5515",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:NVMe_SSd.jpg"
+  }
+ },
+ {
+  "term": "Cold Boot",
+  "cat": "s",
+  "def": "Ang proseso ng pagbubukas ng computer o device mula sa estado na ganap na nakapatay (zero power) kumpara sa simpleng pag-restart (warm boot).",
+  "pal": "Nakakatulong ang cold boot (patayin nang 10–30 segundo bago buksan ulit) para ma-clear nang tuluyan ang RAM at iba pang memory capacitor kapag naglo-loko ang router, PC, o cellphone.",
+  "img": {
+   "pic": "cold-boot.jpg",
+   "file": "File:Socket 5.jpg",
+   "author": "Firstfreddy",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Socket_5.jpg"
+  }
+ },
+ {
+  "term": "Concave Lens",
+  "cat": "s",
+  "def": "Lens na manipis sa gitna at makapal sa gilid na nagpapahiwalay o nagpapakalat (diverge) sa sinag ng liwanag na dumadaan dito.",
+  "pal": "Ito ang gamit sa salamin ng mga taong nearsighted (malabo ang tingin sa malayo)—tinutulungan nito ang mata na itama ang pagpokus ng imahe sa retina para luminaw ang malalayong bagay.",
+  "img": {
+   "pic": "concave-lens.jpg",
+   "file": "File:2023 Okulary korekcyjne.jpg",
+   "author": "Jacek Halicki",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg"
+  }
+ },
+ {
+  "term": "Convex Lens",
+  "cat": "s",
+  "def": "Lens na makapal sa gitna at manipis sa gilid na nagtitipon (converge) sa sinag ng liwanag patungo sa iisang focal point.",
+  "pal": "Halimbawa nito ang magnifying glass at camera lens. Ginagamit ito sa salamin ng mga farsighted (malabo sa malapit) at pwede pa ngang makasunog ng papel kapag nakatutok sa sikat ng araw.",
+  "img": {
+   "pic": "convex-lens.jpg",
+   "file": "File:Mag glass request.jpg",
+   "author": "WolfenSilva",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg"
+  }
+ },
+ {
+  "term": "Chutzpah",
+  "cat": "c",
+  "def": "Salitang Yiddish na nangangahulugang matinding lakas ng loob, kapal ng mukha, o audacity—maaaring negatibo (kapal ng mukha) o positibo (nakakahangang tapang).",
+  "pal": "Halimbawa, ang isang bagong graduate na may kumpiyansang direktang humingi ng interview sa CEO ng pinakamalaking kompanya—iyon ay chutzpah.",
+  "img": {
+   "pic": "chutzpah.jpg",
+   "file": "File:Job interview.jpg",
+   "author": "Alan Cleaver from Whitehaven, United Kingdom",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Job_interview.jpg"
+  }
+ },
+ {
+  "term": "Circumstantial Evidence",
+  "cat": "c",
+  "def": "Ebidensya sa korte na hindi direktang nagpapatunay ng isang krimen, kundi nagmumungkahi lang ng kongklusyon kapag pinagsama-sama ang iba pang detalye.",
+  "pal": "Kung may CCTV na nakita ang taong bumaril, iyon ay direct evidence. Kung wala, pero nakita ang bakas ng sapatos niya sa labas, may pulbura sa kamay niya, at motibo—mga circumstantial evidence iyon na pwedeng maging sapat kung buo ang kuwento.",
+  "img": {
+   "pic": "circumstantial-evidence.jpg",
+   "file": "File:Buzz Aldrin's bootprint on the Moon, AS11-40-5877.jpg",
+   "author": "Buzz Aldrin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877.jpg"
+  }
+ },
+ {
+  "term": "Cult of Personality",
+  "cat": "c",
+  "def": "Sitwasyon kung saan ginagamit ng isang pinuno ang propaganda, media, at sining upang buuin ang imahe ng sarili bilang isang \"perpekto,\" makapangyarihan, o halos diyos na dapat sambahin ng taumbayan.",
+  "pal": "Madalas itong makita sa mga diktadurya kung saan puno ng malalaking poster, rebulto, at papuri sa pinuno ang buong bansa habang ipinagbabawal ang anumang kritisismo.",
+  "img": {
+   "pic": "cult-of-personality.jpg",
+   "file": "File:Kim Il-sung in 1950 (cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Kim_Il-sung_in_1950_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Cash Reserve Ratio",
+  "cat": "p",
+  "def": "Ang minimum na porsyento ng kabuuang deposito ng mga customer na kailangang itabi ng isang bangko bilang cash o deposito sa central bank at hindi pwedeng ipautang.",
+  "pal": "Ito ang safety net ng sistema ng bangko—tinitiyak nito na may sapat na cash ang bangko kapag may gustong mag-withdraw ng pera sa araw-araw.",
+  "img": {
+   "pic": "cash-reserve-ratio.jpg",
+   "file": "File:WinonaSavingsBankVault.JPG",
+   "author": "Jonathunder",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:WinonaSavingsBankVault.JPG"
+  }
+ },
+ {
+  "term": "Collateral Damage",
+  "cat": "p",
+  "def": "Hindi sinasadyang pinsala o pagkawala ng buhay/ari-arian ng mga inosenteng sibilyan o bagay na nangyari sa paligid ng isang operasyong militar o malaking hakbang.",
+  "pal": "Ginagamit na rin ito sa opisina at buhay—halimbawa, kapag may dalawang manager na nag-away at pati ang mga inosenteng empleyado sa gitna ay naapektuhan, sila ang collateral damage. Batch 15",
+  "img": {
+   "pic": "collateral-damage.jpg",
+   "file": "File:Gymnasion und Therme aus Südwest.jpg",
+   "author": "Gerhard Haubold",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gymnasion_und_Therme_aus_S%C3%BCdwest.jpg"
+  }
+ },
+ {
+  "term": "Capacitive Touchscreen",
+  "cat": "s",
+  "def": "Uri ng touchscreen na nakakaramdam ng pindot gamit ang natural na electrical charge ng katawan o daliri ng tao.",
+  "pal": "Ito ang gamit ng halos lahat ng modernong smartphone at tablet—kaya sobrang responsive at nakakabasa ng multi-touch (pinch to zoom), pero hindi gumagana kapag may suot kang makapal na gloves o kapag plastic ballpen ang ipinandutdot mo.",
+  "img": {
+   "pic": "capacitive-touchscreen.jpg",
+   "file": "File:Hear Music touchscreen.jpg",
+   "author": "Thomas Duesing from Austin, TX, USA (tfduesing)",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hear_Music_touchscreen.jpg"
+  }
+ },
+ {
+  "term": "Centrifuge",
+  "cat": "s",
+  "def": "Makina na nagpapaikot ng mga lalagyan sa napakabilis na takbo upang paghiwalayin ang mabibigat at magagaang bahagi ng isang likido o gas.",
+  "pal": "Ginagamit ito sa ospital para sa blood tests, sa industriya ng pagkain para ihiwalay ang cream sa gatas, at sa nuclear energy para magpino ng uranium.",
+  "img": {
+   "pic": "centrifuge.jpg",
+   "file": "File:Tabletop centrifuge.jpg",
+   "author": "Magnus Manske",
+   "license": "CC BY 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tabletop_centrifuge.jpg"
+  }
+ },
+ {
+  "term": "Coefficient",
+  "cat": "s",
+  "def": "Isang numero o constant na minu-multiply sa isang variable sa loob ng equation o formula sa matematika at physics.",
+  "pal": "Halimbawa, sa algebraic expression na 5x + 3, ang numerong 5 ang coefficient ng x. Sa physics naman, ginagamit ang coefficient of friction para sukatin kung gaano kadulas o kagaspang ang isang sahig.",
+  "img": {
+   "pic": "coefficient.jpg",
+   "file": "File:Homer E Newell NASA.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Homer_E_Newell_NASA.jpg"
+  }
+ },
+ {
+  "term": "Combustion Engine",
+  "cat": "s",
+  "def": "Uri ng makina na gumagawa ng mekanikal na galaw sa pamamagitan ng pagsunog ng panggatong (fuel, tulad ng gasolina o diesel) sa loob ng isang cylinder.",
+  "pal": "Ang pagsabog ng gas sa loob ang nagtutulak sa piston, na siyang nagpapaikot sa crankshaft at sa mga gulong ng kotse, motor, o generator.",
+  "img": {
+   "pic": "combustion-engine.jpg",
+   "file": "File:Four stroke engine diagram.jpg",
+   "author": "User:Wapcaplet",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg"
+  }
+ },
+ {
+  "term": "Context Switching",
+  "cat": "s",
+  "def": "Sa operating systems, ang proseso ng pag-save ng estado ng isang kasalukuyang task at pag-load ng estado ng ibang task upang makapag-multitask ang iisang CPU core.",
+  "pal": "Parang nagbabasa ka ng isang libro, nilagyan mo ng bookmark bago sagutin ang text sa phone, at binalikan ulit ang binabasa mo. Kapag sobrang dami ng sabay-sabay na app, nagiging mabagal ang PC dahil puro context switching na lang ang ginagawa ng CPU.",
+  "img": {
+   "pic": "context-switching.jpg",
+   "file": "File:Afghan circus.jpg",
+   "author": "Mobile Mini Circus for Children",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Afghan_circus.jpg"
+  }
+ },
+ {
+  "term": "Cryogenics",
+  "cat": "s",
+  "def": "Sangay ng physics at engineering na nag-aaral sa paggawa at pag-uugali ng mga materyales sa napakababang temperatura (karaniwang mas mababa sa -150 °C).",
+  "pal": "Ginagamit ito sa liquid nitrogen (na ginagamit sa pagpreserba ng blood samples at cells), MRI machines (para palamigin ang superconductors), at rocket fuel (liquid oxygen at hydrogen).",
+  "img": {
+   "pic": "cryogenics.jpg",
+   "file": "File:Liquidnitrogen.jpg",
+   "author": "Cory Doctorow aka gruntzoki on Flickr",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Liquidnitrogen.jpg"
+  }
+ },
+ {
+  "term": "Canonization",
+  "cat": "c",
+  "def": "Sa Simbahang Katolika, ang pormal na proseso at deklarasyon na ang isang yumaong tao ay opisyal nang kinikilala bilang isang Santo (Saint).",
+  "pal": "Bago i-canonize ang isang tao (tulad nina San Lorenzo Ruiz at San Pedro Calungsod), dumadaan muna ito sa mahabang imbestigasyon ng buhay nila at pagpapatunay ng mga himala sa Vatican.",
+  "img": {
+   "pic": "canonization.jpg",
+   "file": "File:Canonization of the Martyrs of Katyn by the Polish Orthodox Church (25).jpg",
+   "author": "Radosław Botev",
+   "license": "CC BY 3.0 pl",
+   "source": "https://commons.wikimedia.org/wiki/File:Canonization_of_the_Martyrs_of_Katyn_by_the_Polish_Orthodox_Church_(25).jpg"
+  }
+ },
+ {
+  "term": "Celestial",
+  "cat": "c",
+  "def": "Tumutukoy sa kalangitan, kalawakan, o mga bagay na matatagpuan sa labas ng Earth (tulad ng araw, buwan, planeta, at bituin).",
+  "pal": "Halimbawa, tinatawag na celestial bodies ang lahat ng natural na bagay sa kalawakan; ginagamit din ito sa celestial navigation (paggamit ng posisyon ng mga bituin para mahanap ang direksyon sa dagat).",
+  "img": {
+   "pic": "celestial.jpg",
+   "file": "File:Свет от деревни - panoramio.jpg",
+   "author": "Alexey Elfimov",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B5%D1%82_%D0%BE%D1%82_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B8_-_panoramio.jpg"
+  }
+ },
+ {
+  "term": "Civil Disobedience",
+  "cat": "c",
+  "def": "Ang aktibo at mapayapang pagtanggi na sumunod sa isang partikular na batas o utos ng gobyerno bilang protesta sa inaakalang kawalan ng hustisya.",
+  "pal": "Hindi ito marahas na rebelyon—ginawa itong sikat nina Mahatma Gandhi (sa India) at Martin Luther King Jr. (sa US) gamit ang mga mapayapang martsa at sit-in para magbago ang mga hindi patas na batas.",
+  "img": {
+   "pic": "civil-disobedience.jpg",
+   "file": "File:Gandhi at Dandi, 5 April 1930.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg"
+  }
+ },
+ {
+  "term": "Cognitive Dissonance",
+  "cat": "c",
+  "def": "Ang sikolohikal na pagkabahala o hindi komportableng pakiramdam kapag ang isang tao ay may hawak na dalawang magkasalungat na paniniwala, o kapag ang kilos niya ay taliwas sa paniniwala niya.",
+  "pal": "Halimbawa, alam mong nakakasama sa kalusugan ang paninigarilyo pero naninigarilyo ka pa rin. Para mawala ang discomfort, minsan ay kinukumbinsi ng utak mo ang sarili na \"Okay lang, pampakalma naman ng stress\" o \"Hindi naman lahat nagkakasakit.\"",
+  "img": {
+   "pic": "cognitive-dissonance.jpg",
+   "file": "File:Cigarette DS.jpg",
+   "author": "Augustus Binu : flickr",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cigarette_DS.jpg"
+  }
+ },
+ {
+  "term": "Clearance",
+  "cat": "p",
+  "def": "Opisyal na pahintulot o sertipikasyon na nagpapatunay na wala nang utang, pending na kaso, o balakid ang isang tao (gaya ng NBI/Barangay/Employee clearance); sa retail, pagbebenta ng lumang stock sa murang presyo.",
+  "pal": "Kapag lumilipat ka ng trabaho o umaalis ng eskwelahan, kailangan mo ng clearance para mapatunayang naisauli mo lahat ng gamit at wala kang naiwang bayarin.",
+  "img": {
+   "pic": "clearance.jpg",
+   "file": "File:National Bureau of Investigation (NBI).svg",
+   "author": "National Bureau of Investigation (NBI)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:National_Bureau_of_Investigation_(NBI).svg"
+  }
+ },
+ {
+  "term": "Conglomerate",
+  "cat": "p",
+  "def": "Isang dambuhalang korporasyon na nagmamay-ari ng maraming maliliit na kompanya na nasa magkakaibang industriya (halimbawa: bangko, mall, airline, at telecommunication).",
+  "pal": "Sa Pilipinas, magandang halimbawa ng conglomerate ang Ayala Corporation, SM Investments, at San Miguel Corporation—magandang estratehiya ito para kahit humina ang isang negosyo (tulad ng tourism), malakas pa rin ang kita sa iba (tulad ng food at power). Batch 16",
+  "img": {
+   "pic": "conglomerate.jpg",
+   "file": "File:Ayala Avenue, Makati Avenue, PSE (Makati; 01-31-2021).jpg",
+   "author": "patrickroque01",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ayala_Avenue,_Makati_Avenue,_PSE_(Makati;_01-31-2021).jpg"
+  }
+ },
+ {
+  "term": "Carbon Dioxide (CO₂)",
+  "cat": "s",
+  "def": "Walang-kulay at walang-amoy na gas na binubuo ng isang carbon atom at dalawang oxygen atoms, na natural na ibinubuga ng tao at hayop kapag humihinga at sinisipsip ng mga halaman sa photosynthesis.",
+  "pal": "Mahalaga ito sa kalikasan dahil ito ang nagpapanatiling mainit ang Earth—pero kapag sobra na ang CO₂ mula sa usok ng sasakyan, pabrika, at pagsunog ng coal, nagiging greenhouse gas ito na nagdudulot ng global warming.",
+  "img": {
+   "pic": "carbon-dioxide.jpg",
+   "file": "File:Power plant Burshtyn TES, Ukraine-6057a.jpg",
+   "author": "Raimond Spekking",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Power_plant_Burshtyn_TES,_Ukraine-6057a.jpg"
+  }
+ },
+ {
+  "term": "Circuit Diagram (Schematic)",
+  "cat": "s",
+  "def": "Isang simpleng guhit na gumagamit ng mga standard symbols (tulad ng zigzag para sa resistor at tatsulok para sa diode) upang ipakita kung paano nakakonekta ang mga component sa isang electronic circuit.",
+  "pal": "Ito ang \"blueprint\" o \"mapa\" ng mga engineer at nag-aaral ng Arduino—kahit iba't ibang wika pa ang gamit sa ibang bansa, maiintindihan ng lahat kung paano buuin ang circuit basta marunong magbasa ng schematic.",
+  "img": {
+   "pic": "circuit-diagram.jpg",
+   "file": "File:Circuit diagram – pictorial and schematic.png",
+   "author": "United States. Dept. of the Air Force",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Circuit_diagram_%E2%80%93_pictorial_and_schematic.png"
+  }
+ },
+ {
+  "term": "Clipboard",
+  "cat": "s",
+  "def": "Espesyal at pansamantalang bahagi ng memory (RAM) sa computer o smartphone na nagtatago ng huling text, file, o larawan na kinopya mo (Copy o Cut) upang mailipat sa ibang lugar (Paste).",
+  "pal": "Tuwing nagko-copy ka ng bagong text, napapalitan ang dating laman ng clipboard—kaya mawawala rin ito kapag ni-restart mo ang device (maliban kung may naka-enable na clipboard history).",
+  "img": {
+   "pic": "clipboard.jpg",
+   "file": "File:Wood-clipboard.jpg",
+   "author": "Evan-amos",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wood-clipboard.jpg"
+  }
+ },
+ {
+  "term": "Common Ground",
+  "cat": "s",
+  "def": "Sa electronics, ang parehong reference point (0 volts / GND) kung saan nakakonekta ang negative terminal ng lahat ng power supply at component sa isang circuit.",
+  "pal": "Isang napakahalagang rule sa Arduino: kung gumagamit ka ng hiwalay na 12V battery para sa motor at 5V USB para sa Arduino, kailangan mong pagdugtungin ang GND ng dalawa (common ground) para magkaintindihan ang mga control signal nila.",
+  "img": {
+   "pic": "common-ground.jpg",
+   "file": "File:HomeEarthRodAustralia1.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HomeEarthRodAustralia1.jpg"
+  }
+ },
+ {
+  "term": "Coriolis Force",
+  "cat": "s",
+  "def": "Ang apparent (tila) puwersang kumikilos sa isang bagay na gumagalaw sa loob ng isang umiikot na sistema (tulad ng Earth), kaya lumilihis ito sa tuwid na linya.",
+  "pal": "Maliban sa pagpapaikot ng mga bagyo (typhoons), pinag-aaralan din ito sa malalayong byahe ng eroplano at long-range artillery (sniper shots na higit 1 km ang layo) para hindi sumablay sa target.",
+  "img": {
+   "pic": "coriolis-force.jpg",
+   "file": "File:Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg",
+   "author": "NASA/Goddard Space Flight Center",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Cut-off Frequency",
+  "cat": "s",
+  "def": "Sa electronics at audio, ang eksaktong frequency kung saan nagsisimulang humina o harangin ng isang filter (tulad ng low-pass o high-pass filter) ang signal.",
+  "pal": "Halimbawa, sa isang subwoofer, may low-pass filter ito na may cut-off frequency na mga 100 Hz—lahat ng mas mababa (bass/lagabog) ay pinapapasok, at ang mas mataas (boses/treble) ay hinaharangan.",
+  "img": {
+   "pic": "cut-off-frequency.jpg",
+   "file": "File:Bravox E2k.jpg",
+   "author": "Matias.Reccius at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bravox_E2k.jpg"
+  }
+ },
+ {
+  "term": "Capital Punishment",
+  "cat": "c",
+  "def": "Ang legal na pagpataw ng parusang kamatayan (death penalty) ng estado sa isang taong napatunayang nagkasala ng pinakamabibigat na krimen.",
+  "pal": "Isa ito sa pinakamatagal na debate sa batas at etika: may mga nagsasabing katarungan at panakot ito sa krimen, habang ang iba naman ay tumututol dahil sa panganib na mapatay ang isang inosenteng tao na nagkamaling mahatulan.",
+  "img": {
+   "pic": "capital-punishment.jpg",
+   "file": "File:Florida electric-chair.jpg",
+   "author": "Please provide photo credit to: Florida Department of Corrections/Doug Smith.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Florida_electric-chair.jpg"
+  }
+ },
+ {
+  "term": "Chaperone",
+  "cat": "c",
+  "def": "Isang mas nakatatanda o tagapagbantay na sumasama sa mga kabataan o isang grupo sa isang pagtitipon, field trip, o date upang matiyak ang kaligtasan at tamang asal.",
+  "pal": "Noong sinaunang panahon sa Pilipinas, sikat ang tradisyon ng pagkakaroon ng tsaperon (kapatid o tiyahin) kapag nanliligaw o lumalabas ang isang dalaga at binata.",
+  "img": {
+   "pic": "chaperone.jpg",
+   "file": "File:2Bio Field Trip Waiake.JPG",
+   "author": "Dhartley",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2Bio_Field_Trip_Waiake.JPG"
+  }
+ },
+ {
+  "term": "Colonial Mentality",
+  "cat": "c",
+  "def": "Ang pananaw o pakiramdam ng isang pangkat na dating sinakop na mas maganda, mas mataas, o mas sosyal ang kultura, produkto, at hitsura ng mga dayuhan kaysa sa sarili nilang bansa.",
+  "pal": "Makikita ito sa pagtangkilik lamang sa imported na brand dahil \"mas maganda raw,\" o pagiging mas mapanghusga sa sariling kulay ng balat at lokal na sining.",
+  "img": {
+   "pic": "colonial-mentality.jpg",
+   "file": "File:SM Mall of Asia, Pasay, Sep 2025 (1).jpg",
+   "author": "Ralff Nestor Nacor",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SM_Mall_of_Asia,_Pasay,_Sep_2025_(1).jpg"
+  }
+ },
+ {
+  "term": "Crescendo",
+  "cat": "c",
+  "def": "Sa musika, ang unti-unting paglakas ng tunog mula mahina patungo sa malakas; sa kuwento o buhay, ang unti-unting pagtindi ng tensyon o kasabikan.",
+  "pal": "Kabaligtaran ito ng decrescendo (unti-unting paghina). Parang chorus ng kanta na palakas nang palakas bago ang pinakamatinding bagsak (drop o climax).",
+  "img": {
+   "pic": "crescendo.jpg",
+   "file": "File:National Chamber Orchestra of Armenia.jpg",
+   "author": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:National_Chamber_Orchestra_of_Armenia.jpg"
+  }
+ },
+ {
+  "term": "Cashless Society",
+  "cat": "p",
+  "def": "Isang sistema ng ekonomiya kung saan ang karamihan o halos lahat ng transaksyon ay ginagawa nang digital (GCash, Maya, credit/debit cards, QR code) sa halip na papel na pera at barya.",
+  "pal": "Mabilis at maginhawa ito at nakakabawas sa paggamit ng papel, pero nangangailangan ito ng maaasahang internet, kuryente, at proteksyon laban sa cyber scams.",
+  "img": {
+   "pic": "cashless-society.jpg",
+   "file": "File:QR code for mobile English Wikipedia.svg",
+   "author": "Brdall",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:QR_code_for_mobile_English_Wikipedia.svg"
+  }
+ },
+ {
+  "term": "Clawback",
+  "cat": "p",
+  "def": "Legal na probisyon sa kontrata kung saan binabawi ng kompanya o gobyerno ang pera, bonus, o komisyon na naibigay na sa isang tao dahil sa pagkakamali, pandaraya, o hindi natupad na kondisyon.",
+  "pal": "Halimbawa, kung nakatanggap ng malaking bonus ang isang executive pero natuklasang dinaya pala niya ang sales report ng kompanya, may karapatan ang kompanya na ipatupad ang clawback at bawiin ang pera. Batch 17",
+  "img": {
+   "pic": "clawback.jpg",
+   "file": "File:Vereinigte Ostindische Compagnie bond - Middelburg - Amsterdam - 1622.jpg",
+   "author": "Jacob Cornelisz. van Neck (Necq)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg"
+  }
+ },
+ {
+  "term": "Capillarity",
+  "cat": "s",
+  "def": "Ang kakayahan ng isang likido na umakyat o bumaba sa napakakitid na tubo o pagitan ng mga hibla dahil sa balanse ng adhesion at cohesion (katulad ng capillary action).",
+  "pal": "Ito ang dahilan kung bakit kahit ibabad mo lang ang dulo ng tuwalya sa balde, unti-unting mababasa ang mas mataas na bahagi nito kahit hindi nakalubog sa tubig.",
+  "img": {
+   "pic": "capillarity.jpg",
+   "file": "File:Docht einer Kerze 2008-01-18.jpg",
+   "author": "Henry Mühlpfordt",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Docht_einer_Kerze_2008-01-18.jpg"
+  }
+ },
+ {
+  "term": "Cardiology",
+  "cat": "s",
+  "def": "Sangay ng medisina na nakatuon sa pag-aaral, pagsusuri, at paggamot sa mga sakit at karamdaman ng puso at mga ugat (cardiovascular system).",
+  "pal": "Kapag nakakaramdam ng pananakit ng dibdib, mataas na presyon ng dugo (hypertension), o hindi regular na tibok ng puso (arrhythmia), isang cardiologist ang eksperto na kinokonsulta.",
+  "img": {
+   "pic": "cardiology.jpg",
+   "file": "File:Heart diagram blood flow en.svg",
+   "author": "ZooFari",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Heart_diagram_blood_flow_en.svg"
+  }
+ },
+ {
+  "term": "Carrier Signal",
+  "cat": "s",
+  "def": "Sa telecommunications, isang steady na electrical o electromagnetic signal na ginagamit upang magdala ng boses, video, o data sa pamamagitan ng pagbabago ng amplitude, frequency, o phase nito (modulation).",
+  "pal": "Ito ang \"sasakyan\" ng impormasyon sa mga Wi-Fi router, radio station, at cell tower—kung walang carrier signal, hindi makakalipad nang malayo ang boses o internet data sa hangin.",
+  "img": {
+   "pic": "carrier-signal.jpg",
+   "file": "File:Modulated radio signal frequency spectrum.svg",
+   "author": "Chetvorno",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Modulated_radio_signal_frequency_spectrum.svg"
+  }
+ },
+ {
+  "term": "Closed Source (Proprietary Software)",
+  "cat": "s",
+  "def": "Software kung saan ang orihinal na source code ay nakatago at mahigpit na pagmamay-ari ng isang kompanya, kaya hindi ito pwedeng baguhin o kopyahin nang malaya ng publiko.",
+  "pal": "Kabaligtaran ito ng open source (tulad ng Linux at Arduino). Halimbawa ng closed source ang Microsoft Windows, Adobe Photoshop, at iOS—ginagamit mo lang ang app, pero hindi mo pwedeng silipin o baguhin ang code sa loob.",
+  "img": {
+   "pic": "closed-source.jpg",
+   "file": "File:Aerial Microsoft West Campus August 2009.jpg",
+   "author": "Jelson25",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_Microsoft_West_Campus_August_2009.jpg"
+  }
+ },
+ {
+  "term": "Contactor",
+  "cat": "s",
+  "def": "Isang heavy-duty na electrically controlled switch (katulad ng relay) na sadyang ginawa upang magbukas at magsara ng napakalakas na kuryente (tulad ng aircon, water pump, o industrial motor).",
+  "pal": "Kung ang maliit na relay module ay para sa maliliit na bumbilya o Arduino load, ang contactor naman ang gamit sa malalaking motor at gusali dahil kaya nitong tiisin ang kislap (arcing) at mataas na amperes nang hindi nasusunog.",
+  "img": {
+   "pic": "contactor.jpg",
+   "file": "File:Magnetic contactor.png",
+   "author": "im_tau",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Magnetic_contactor.png"
+  }
+ },
+ {
+  "term": "Coulomb",
+  "cat": "s",
+  "def": "Ang standard na yunit ng sukat para sa electrical charge sa physics (sinisimbolo ng letrang C).",
+  "pal": "Ang 1 Ampere na kuryente ay katumbas lang ng 1 Coulomb ng electrical charge na dumadaan sa isang wire bawat segundo.",
+  "img": {
+   "pic": "coulomb.jpg",
+   "file": "File:Coulomb diagram.svg",
+   "author": "VectorVoyager",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coulomb_diagram.svg"
+  }
+ },
+ {
+  "term": "Cabalistic",
+  "cat": "c",
+  "def": "May kinalaman sa Kabbalah (sinaunang mistikong tradisyon ng Judaism), o sa mas malawak na gamit ay isang bagay na misteryoso, mahiwaga, o mahirap unawain ng karaniwang tao.",
+  "pal": "Ginagamit ito kung minsan para ilarawan ang mga lihim na simbolo, ritwal, o napakateknikal na salita na parang sikreto lang ng iilang eksperto.",
+  "img": {
+   "pic": "cabalistic.jpg",
+   "file": "File:Portae Lucis 1516.jpg",
+   "author": "Joseph ben Abraham Gikatilla, Paulus Riccius, Leonhard Beck",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Portae_Lucis_1516.jpg"
+  }
+ },
+ {
+  "term": "Cathedral",
+  "cat": "c",
+  "def": "Ang pangunahing simbahan ng isang diocese (rehiyon ng simbahan) na kinaroroonan ng opisyal na upuan (cathedra) ng isang Obispo (Bishop).",
+  "pal": "Hindi lahat ng malaking simbahan ay cathedral. Kahit gaano kaliit o kalaki ang gusali, nagiging cathedral lang ito kung iyon ang pangunahing simbahan at tanggapan ng obispo sa lugar (tulad ng Manila Cathedral o Malolos Cathedral).",
+  "img": {
+   "pic": "cathedral.jpg",
+   "file": "File:Catedral da Sé em São Paulo.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Catedral_da_S%C3%A9_em_S%C3%A3o_Paulo.jpg"
+  }
+ },
+ {
+  "term": "Chauvinist",
+  "cat": "c",
+  "def": "Isang taong may sobrang bulag na pagmamalaki sa sariling grupo, bansa, o kasarian at minamaliit ang iba.",
+  "pal": "Madalas itong marinig bilang male chauvinist—isang lalaking naniniwalang mas nakahihigit ang kalalakihan kaysa sa kababaihan.",
+  "img": {
+   "pic": "chauvinist.jpg",
+   "file": "File:Suffragette arrest, London, 1914.jpg",
+   "author": "Agence Rol",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Suffragette_arrest,_London,_1914.jpg"
+  }
+ },
+ {
+  "term": "Culinary Heritage",
+  "cat": "c",
+  "def": "Ang tradisyonal na mga pagkain, recipe, sangkap, at paraan ng pagluluto na ipinapasa mula sa isang henerasyon patungo sa susunod sa isang lugar o kultura.",
+  "pal": "Sa Pilipinas, halimbawa ng ating culinary heritage ang paggawa ng adobo, sinigang, lechon, bagoong, at ang mga kakanin na nagpapakita ng ating kasaysayan at lokal na pananim.",
+  "img": {
+   "pic": "culinary-heritage.jpg",
+   "file": "File:Cochinillos-Mercado de la Cebada.jpg",
+   "author": "Tamorlan",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cochinillos-Mercado_de_la_Cebada.jpg"
+  }
+ },
+ {
+  "term": "Crony Capitalism",
+  "cat": "p",
+  "def": "Isang baluktot na uri ng kapitalismo kung saan ang tagumpay sa negosyo ay hindi nakasalalay sa patas na kompetisyon, kundi sa malapit na ugnayan at pabor sa mga makapangyarihang politiko o opisyal ng gobyerno.",
+  "pal": "Halimbawa, kapag laging nananalo sa malalaking kontrata ng gobyerno ang iisang kompanya dahil kaibigan o kamag-anak ng pinuno ang may-ari—ito ang tinatawag na crony capitalism.",
+  "img": {
+   "pic": "crony-capitalism.jpg",
+   "file": "File:The smoking room in a gentlemen's club. Reproduction of a wo Wellcome V0011276.jpg",
+   "author": "Unknown",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_smoking_room_in_a_gentlemen%27s_club._Reproduction_of_a_wo_Wellcome_V0011276.jpg"
+  }
+ },
+ {
+  "term": "Custody",
+  "cat": "p",
+  "def": "Legal na karapatan at responsibilidad na alagaan, protektahan, at bantayan ang isang tao (lalo na ang bata sa kaso ng hiwalayan ng magulang) o ang isang bagay/ebidensya.",
+  "pal": "Ginagamit din ito sa police custody (kapag nasa pangangalaga o kulungan na ng pulisya ang isang suspek) at chain of custody (ang maingat na listahan kung sino ang humawak sa ebidensya ng krimen para hindi ito mapalitan o madaya). Batch 18",
+  "img": {
+   "pic": "custody.jpg",
+   "file": "File:Person handcuffed behind back.jpg",
+   "author": "NATO Training Mission-Afghanistan",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_handcuffed_behind_back.jpg"
+  }
+ },
+ {
+  "term": "Capillary Tube",
+  "cat": "s",
+  "def": "Isang napakanipis at manipis na tubo (gawa sa salamin, plastic, o tanso) na ginagamit sa laboratoryo at refrigeration upang kontrolin ang daloy ng likido o refrigerant.",
+  "pal": "Sa loob ng refrigerator at aircon, ito ang manipis na tansong tubo na nagpapababa ng pressure ng freon/refrigerant bago ito pumasok sa evaporator para lumamig nang husto.",
+  "img": {
+   "pic": "capillary-tube.jpg",
+   "file": "File:Open refrigerator with food at night.jpg",
+   "author": "W.carter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg"
+  }
+ },
+ {
+  "term": "Central Tendency",
+  "cat": "s",
+  "def": "Sa statistics, isang iisang numero na kumakatawan sa \"gitna\" o karaniwang halaga ng isang dataset—kabilang ang Mean (average), Median (pinakagitna), at Mode (pinakamadalas lumabas).",
+  "pal": "Kapag sinuri mo ang sahod o marka ng isang klase, ipinapakita ng central tendency ang pangkalahatang takbo nito imbes na tingnan nang isa-isa ang libo-libong numero.",
+  "img": {
+   "pic": "central-tendency.jpg",
+   "file": "File:Normal Distribution PDF.svg",
+   "author": "Inductiveload",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg"
+  }
+ },
+ {
+  "term": "Chassis",
+  "cat": "s",
+  "def": "Ang pangunahing frame, kalansay, o metal na estruktura ng isang sasakyan, makina, PC, o electronic device kung saan nakakabit ang lahat ng ibang bahagi.",
+  "pal": "Sa kotse, sa chassis nakakabit ang makina, gulong, at upuan. Sa mga robot o Arduino car, ito ang plastic o aluminum na katawan na humahawak sa mga motor, baterya, at board.",
+  "img": {
+   "pic": "chassis.jpg",
+   "file": "File:CT-100 with CTC-2 chassis.JPG",
+   "author": "HumanisticRationale at English Wikipedia",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CT-100_with_CTC-2_chassis.JPG"
+  }
+ },
+ {
+  "term": "Circuit Topology",
+  "cat": "s",
+  "def": "Ang tiyak na paraan ng pagkakakonekta at pagkakaayos ng mga component sa loob ng isang electronic circuit o network (tulad ng series, parallel, star, o mesh).",
+  "pal": "Kahit eksaktong pareho ang mga resistor at baterya na gamit mo, mag-iiba ang takbo at boltahe kapag binago mo ang topology (pagkakakonekta) nito.",
+  "img": {
+   "pic": "circuit-topology.jpg",
+   "file": "File:Breadboard.png",
+   "author": "Guhuru",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Breadboard.png"
+  }
+ },
+ {
+  "term": "Cloud Storage",
+  "cat": "s",
+  "def": "Serbisyo sa internet kung saan maaari kang mag-save, mag-backup, at mag-access ng mga file (litrato, video, dokumento) sa mga malalayong server ng isang provider.",
+  "pal": "Halimbawa nito ang Google Drive, iCloud, at Dropbox. Kahit mawala o masira ang cellphone mo, ligtas pa rin ang mga file mo dahil naka-save ito online.",
+  "img": {
+   "pic": "cloud-storage.jpg",
+   "file": "File:Utah Data Center Panorama (cropped).jpg",
+   "author": "Swilsonmc",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Cooling Fan (Heatsink Fan)",
+  "cat": "s",
+  "def": "Elektriko at umiikot na bentilador na ikinakabit sa loob ng mga computer, power supply, o amplifier upang ilabas ang sobrang init at magpasok ng malamig na hangin.",
+  "pal": "Kapag gumagana nang mabilis ang CPU, GPU, o power transistor, umiinit sila nang husto. Tinutulungan ng cooling fan na maiwasan ang overheating at thermal throttling (pagbagal dahil sa sobrang init).",
+  "img": {
+   "pic": "cooling-fan.jpg",
+   "file": "File:80mm fan.jpg",
+   "author": "cappie2000",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:80mm_fan.jpg"
+  }
+ },
+ {
+  "term": "Calamity",
+  "cat": "c",
+  "def": "Isang malaki, biglaan, at nakapipinsalang sakuna na nagdudulot ng matinding pagkawasak, pagkawala ng buhay, o paghihirap sa isang komunidad.",
+  "pal": "Kabilang dito ang malalakas na bagyo, lindol, pagputok ng bulkan, at matinding baha—kaya nagdedeklara ng State of Calamity ang gobyerno para mabilis makapaglabas ng pondo at tulong sa mga nasalanta.",
+  "img": {
+   "pic": "calamity.jpg",
+   "file": "File:Haiyan 2013-11-07 1345Z (alternate, borderless).png",
+   "author": "NASA, LAADS Web, HDF File processed by Supportstorm",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Haiyan_2013-11-07_1345Z_(alternate,_borderless).png"
+  }
+ },
+ {
+  "term": "Caravan",
+  "cat": "c",
+  "def": "Isang grupo ng mga manlalakbay, mangangalakal, o peregrino na magkakasamang naglalakbay (madalas sa disyerto gamit ang kamelyo) para sa kaligtasan; sa modernong gamit, isang malaking sasakyan o trailer na pwedeng tirhan habang bumibiyahe.",
+  "pal": "Noong panahon ng Silk Road, ang malalaking caravan ang nagdala ng seda, pampalasa, at kultura mula Asya papuntang Europa.",
+  "img": {
+   "pic": "caravan.jpg",
+   "file": "File:Weeks Edwin Lord Arrival of a Caravan Outside The City of Morocco.jpg",
+   "author": "Edwin Lord Weeks",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Weeks_Edwin_Lord_Arrival_of_a_Caravan_Outside_The_City_of_Morocco.jpg"
+  }
+ },
+ {
+  "term": "Cemetery",
+  "cat": "c",
+  "def": "Isang lugar o lupain na sadyang itinalaga para sa paglilibing ng mga yumao at paglalagay ng mga nitso o puntod.",
+  "pal": "Tinatawag natin itong sementeryo. Karaniwan itong pampubliko o pribado at hiwalay sa churchyard (bakuran ng simbahan) noong sinaunang panahon.",
+  "img": {
+   "pic": "cemetery.jpg",
+   "file": "File:Kerepesi temető Budapest.jpg",
+   "author": "Pusztella",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kerepesi_temet%C5%91_Budapest.jpg"
+  }
+ },
+ {
+  "term": "Cradle",
+  "cat": "c",
+  "def": "Maliit na higaang umuugoy para sa sanggol (duyan); sa talinghaga, ang lugar o panahon kung saan nagsimula at umusbong ang isang bagay.",
+  "pal": "Halimbawa, tinatawag na \"cradle of humanity\" ang Africa dahil doon natagpuan ang mga pinakaunang fossil ng tao.",
+  "img": {
+   "pic": "cradle.jpg",
+   "file": "File:Cradle 2 (PSF).png",
+   "author": "Pearson Scott Foresman",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cradle_2_(PSF).png"
+  }
+ },
+ {
+  "term": "Cash Deposit",
+  "cat": "p",
+  "def": "Ang pisikal na paglalagay ng papel na pera o barya sa loob ng isang bank account o e-wallet sa pamamagitan ng teller, ATM, o over-the-counter partner.",
+  "pal": "Kabaligtaran ito ng cash withdrawal. Kapag nag-deposit ka sa GCash o bangko, ginagawa mong digital balance ang hawak mong pisikal na pera.",
+  "img": {
+   "pic": "cash-deposit.jpg",
+   "file": "File:Früher Bankautomat von Nixdorf.jpg",
+   "author": "photo taken by: de:User:Stahlkocher",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg"
+  }
+ },
+ {
+  "term": "Commission",
+  "cat": "p",
+  "def": "Halaga ng pera (kadalasang porsyento ng kabuuang benta) na binabayad sa isang tao, ahente, o platform kapalit ng matagumpay na pagbebenta ng produkto o serbisyo.",
+  "pal": "Pamilyar ito sa real estate agents, car salesmen, at affiliate marketers—halimbawa, kung 5% ang commission sa ₱1,000 na naibenta mong produkto, kikita ka ng ₱50. Batch 19",
+  "img": {
+   "pic": "commission.jpg",
+   "file": "File:Houses for sale sign.jpg",
+   "author": "Images Money",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Houses_for_sale_sign.jpg"
+  }
+ },
+ {
+  "term": "Calibration Factor",
+  "cat": "s",
+  "def": "Isang nakatakdang numero (multiplier) na ginagamit upang itama ang maliit na paglihis ng isang instrument o sensor upang magtugma ang output nito sa totoong sukat.",
+  "pal": "Halimbawa, kung laging mababa ng 2% ang reading ng isang load cell (digital weighing scale) sa Arduino, imu-multiply mo ito sa tamang calibration factor sa code para maging eksakto ang timbang na ipinapakita.",
+  "img": {
+   "pic": "calibration-factor.jpg",
+   "file": "File:Strain gauge.svg",
+   "author": "Unknown",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Strain_gauge.svg"
+  }
+ },
+ {
+  "term": "Carbon Steel",
+  "cat": "s",
+  "def": "Uri ng bakal (steel) na pangunahing pinaghalong iron (bakal) at maliit na dami ng carbon (karaniwang 0.05% hanggang 2.1%).",
+  "pal": "Mas maraming carbon ang inilalagay, mas tumitigas ang bakal pero mas nagiging malutong (brittle). Ginagamit ito sa mga kutsilyo, martilyo, pako, at mga beam ng gusali.",
+  "img": {
+   "pic": "carbon-steel.jpg",
+   "file": "File:Арматурный прокат.jpg",
+   "author": "ArcelorMittal Kryvyi Rih",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82.jpg"
+  }
+ },
+ {
+  "term": "Chipset",
+  "cat": "s",
+  "def": "Grupo ng mga integrated circuits (chips) sa motherboard na namamahala sa daloy ng data sa pagitan ng CPU, RAM, storage, at iba pang device (tulad ng USB at Wi-Fi).",
+  "pal": "Kung ang CPU ang \"utak\" ng computer, ang chipset naman ang \"traffic enforcer\" na nagpapasiguro na nagkakausap nang maayos ang lahat ng bahagi sa loob ng motherboard.",
+  "img": {
+   "pic": "chipset.jpg",
+   "file": "File:Pentium E2220 with Intel i945GC Chipset.jpg",
+   "author": "JulianVilla26",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pentium_E2220_with_Intel_i945GC_Chipset.jpg"
+  }
+ },
+ {
+  "term": "Cloudburst",
+  "cat": "s",
+  "def": "Biglaan at napakalakas na pagbuhos ng ulan (kadalasang may kasamang kulog o yelo) sa loob ng isang maliit na lugar at maikling panahon.",
+  "pal": "Parang may bumagsak na malaking balde ng tubig mula sa langit. Dahil sa sobrang dami ng ulan sa loob lang ng ilang minuto, madalas itong magdulot ng biglaang pagbaha (flash flood).",
+  "img": {
+   "pic": "cloudburst.jpg",
+   "file": "File:2006-05-25-180544 Iceland Hella.jpg",
+   "author": "Hansueli Krapf",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2006-05-25-180544_Iceland_Hella.jpg"
+  }
+ },
+ {
+  "term": "Combustion Chamber",
+  "cat": "s",
+  "def": "Ang saradong bahagi sa loob ng makina (engine), jet, o rocket kung saan hinahalo at sinusunog ang panggatong (fuel) at hangin (oxygen) upang makalikha ng mataas na presyon.",
+  "pal": "Dito nangyayari ang maliliit pero napakabilis na pagsabog sa loob ng motor o kotse na nagtutulak sa piston para umikot ang mga gulong.",
+  "img": {
+   "pic": "combustion-chamber.jpg",
+   "file": "File:RS-68 rocket engine test.jpg",
+   "author": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:RS-68_rocket_engine_test.jpg"
+  }
+ },
+ {
+  "term": "Current Limiter",
+  "cat": "s",
+  "def": "Isang circuit o component (tulad ng simpleng resistor para sa LED) na pumipigil sa kuryente (amperes) na lumampas sa isang ligtas na limitasyon.",
+  "pal": "Kung ikakabit mo nang direkta ang isang maliit na LED sa 5V o 9V battery nang walang current-limiting resistor, hihila ito ng sobrang kuryente at agad masusunog.",
+  "img": {
+   "pic": "current-limiter.jpg",
+   "file": "File:RGB-светодиод четырехконтактный f002.jpg",
+   "author": "Ural-66",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RGB-%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5%D1%85%D0%BA%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%BD%D1%8B%D0%B9_f002.jpg"
+  }
+ },
+ {
+  "term": "Citadel",
+  "cat": "c",
+  "def": "Isang napakatibay na kuta (fortress) na karaniwang itinayo sa mataas na lugar sa loob o gilid ng isang lungsod upang magsilbing huling depensa laban sa mga mananakop.",
+  "pal": "Noong unang panahon, kapag nabutas na ang labas na pader ng bayan, pumapasok ang mga sundalo at pinuno sa citadel para ipagpatuloy ang laban.",
+  "img": {
+   "pic": "citadel.jpg",
+   "file": "File:Casale Monferrato map (018 003).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Casale_Monferrato_map_(018_003).jpg"
+  }
+ },
+ {
+  "term": "Clairvoyance",
+  "cat": "c",
+  "def": "Ang inaangking paranormal na kakayahan na makakita o makaalam ng mga bagay, pangyayari, o hinaharap na lampas sa normal na pandama ng tao.",
+  "pal": "Sa siyensya, walang matibay na ebidensya na totoo ang clairvoyance, pero napakasikat na tema ito sa mga nobela, pelikula, at kuwentong-bayan.",
+  "img": {
+   "pic": "clairvoyance.jpg",
+   "file": "File:A crystal ball at work.jpg",
+   "author": "PLBechly",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_crystal_ball_at_work.jpg"
+  }
+ },
+ {
+  "term": "Conquistador",
+  "cat": "c",
+  "def": "Tawag sa mga Espanyol at Portuges na manlalayag at mandirigma na sumakop sa malaking bahagi ng Amerika (at maging sa Pilipinas) noong ika-15 hanggang ika-17 siglo.",
+  "pal": "Sa kasaysayan ng Pilipinas, pinakakilalang halimbawa nito si Miguel López de Legazpi, na nagtatag ng unang permanenteng kolonya ng Espanya sa Cebu at Manila.",
+  "img": {
+   "pic": "conquistador.jpg",
+   "file": "File:La conquista del Colorado.jpg",
+   "author": "Augusto Ferrer-Dalmau Nieto",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:La_conquista_del_Colorado.jpg"
+  }
+ },
+ {
+  "term": "Crony",
+  "cat": "c",
+  "def": "Isang malapit na kaibigan o kasamahan—madalas ginagamit nang negatibo para sa taong binibigyan ng mataas na posisyon o pabor kahit walang sapat na kakayahan.",
+  "pal": "Kung ang isang politiko ay naglagay ng kanyang mga kaibigan sa gobyerno imbes na mga kwalipikadong eksperto, tinatawag ang mga iyon na kanyang cronies.",
+  "img": {
+   "pic": "crony.jpg",
+   "file": "File:Benjamin Harrison Astley Cooper.jpg",
+   "author": "Attributed to Robert Cruikshank (tentative)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Harrison_Astley_Cooper.jpg"
+  }
+ },
+ {
+  "term": "Capitalization",
+  "cat": "p",
+  "def": "Ang kabuuang halaga ng pondo ng isang negosyo (utang + shares); sa stock market, ang market capitalization (market cap) ay ang presyo ng isang share × kabuuang bilang ng shares.",
+  "pal": "Ito ang pinakamabilis na sukatan kung gaano \"kalaki\" ang isang kompanya (halimbawa, kung ang isang kumpanya ay may 1 bilyong shares na tig-₱100 bawat isa, ang market cap nito ay ₱100 bilyon).",
+  "img": {
+   "pic": "capitalization.jpg",
+   "file": "File:New York Stock Exchange - panoramio (2).jpg",
+   "author": "TomasEE",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_(2).jpg"
+  }
+ },
+ {
+  "term": "Consent",
+  "cat": "p",
+  "def": "Malaya, malinaw, at boluntaryong pagpayag o pahintulot ng isang tao sa isang bagay o aksyon, nang walang pamimilit o panloloko.",
+  "pal": "Napakahalaga nito sa batas, medisina (informed consent bago operahan), at privacy online (cookie/data consent bago kunin ng app ang personal mong data). Batch 20",
+  "img": {
+   "pic": "consent.jpg",
+   "file": "File:PARAMOUNT Eli Lilly Informed Consent Document.djvu",
+   "author": "Eli Lilly and Company",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu"
+  }
+ },
+ {
+  "term": "Capacitive Reactance",
+  "cat": "s",
+  "def": "Ang \"resistance\" (pagpigil) na ibinibigay ng isang capacitor laban sa pagbabago ng boltahe sa isang AC (Alternating Current) circuit, na sinusukat din sa Ohms (Ω).",
+  "pal": "Kakaiba ito sa normal na resistor: habang tumataas ang frequency ng signal, bumababa naman ang capacitive reactance. Kaya hinaharang ng capacitor ang DC (steady current) pero madaling pinapadaan ang AC at mga high-frequency audio/radio signal.",
+  "img": {
+   "pic": "capacitive-reactance.jpg",
+   "file": "File:Electronic-Component-Ceramic-Capacitor.jpg",
+   "author": "Evan-Amos",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Electronic-Component-Ceramic-Capacitor.jpg"
+  }
+ },
+ {
+  "term": "Celiac Disease",
+  "cat": "s",
+  "def": "Isang autoimmune disorder kung saan nasisira ng sariling immune system ang lining ng maliit na bituka kapag kumain ng gluten (protina sa trigo, barley, at rye).",
+  "pal": "Kapag nakakain ng tinapay o pasta na may gluten ang taong may ganito, sumasakit ang tiyan nila at nahihirapang sumipsip ng sustansya ang katawan. Ang tanging lunas ay ang paglipat sa gluten-free na pagkain.",
+  "img": {
+   "pic": "celiac-disease.jpg",
+   "file": "File:Coeliac disease endoscopy.jpg",
+   "author": "Abhinav Vasudevan, John S Lubel",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coeliac_disease_endoscopy.jpg"
+  }
+ },
+ {
+  "term": "Central Limit Theorem",
+  "cat": "s",
+  "def": "Pangunahing prinsipyo sa statistics na nagsasabing kapag kumuha ka ng maraming random sample mula sa kahit anong grupo at kinuha ang average ng bawat isa, ang mga average na ito ay kusang bubuo ng hugis bell curve (normal distribution).",
+  "pal": "Kahit magulo o pantay-pantay ang orihinal na data (halimbawa, paghagis ng dice), kapag inulit mo ito nang libo-libong beses at kinuha ang average, laging nagkakaroon ng maayos na bundok sa gitna. Napakahalaga nito sa mga survey, AI, at quality control.",
+  "img": {
+   "pic": "central-limit-theorem.jpg",
+   "file": "File:Galton box.jpg",
+   "author": "Exhibit made by Estes Objethos Atelier, photo by Rodrigo.Argenton",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galton_box.jpg"
+  }
+ },
+ {
+  "term": "Circuit Simulation",
+  "cat": "s",
+  "def": "Paggamit ng computer software (tulad ng Tinkercad, Wokwi, Proteus, o LTSpice) upang subukan at i-test ang isang electronic circuit nang virtual bago ito buuin sa totoong breadboard.",
+  "pal": "Malaking tipid ito sa pera at oras—pwede mong subukan ang Arduino code at wiring mo sa screen, at kung magkamali ka at \"sumabog\" ang LED o resistor, walang totoong piyesang nasisira!",
+  "img": {
+   "pic": "circuit-simulation.jpg",
+   "file": "File:Tektronix Oscilloscope 475A.jpg",
+   "author": "Pittigrilli",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tektronix_Oscilloscope_475A.jpg"
+  }
+ },
+ {
+  "term": "Coaxial Cable",
+  "cat": "s",
+  "def": "Uri ng wire na may tansong core sa gitna, napapalibutan ng makapal na insulator, metal shield (kulambo), at plastic jacket sa labas—ginagamit para magdala ng high-frequency signals.",
+  "pal": "Ito ang makapal at matigas na itim na wire na nakakabit sa likod ng cable TV, satellite dish, at lumang broadband modem. Pinoprotektahan ng metal shield ang signal sa gitna laban sa interference mula sa ibang gadget.",
+  "img": {
+   "pic": "coaxial-cable.jpg",
+   "file": "File:RG-59.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RG-59.jpg"
+  }
+ },
+ {
+  "term": "Compression Ratio",
+  "cat": "s",
+  "def": "Sa engine ng sasakyan, ang ratio sa pagitan ng kabuuang espasyo ng cylinder kapag nasa pinakababa ang piston at ng maliit na espasyong natitira kapag nasa pinakataas na ito.",
+  "pal": "Habang mas mataas ang compression ratio, mas nasisiksik ang hangin at gasolina bago pasabugin—kaya mas malakas ang makina at mas matipid sa fuel (pero madalas ay nangangailangan din ng mas mataas na octane na gasolina para hindi mag-knock).",
+  "img": {
+   "pic": "compression-ratio.jpg",
+   "file": "File:Piston.gif",
+   "author": "R. Castelnuovo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Piston.gif"
+  }
+ },
+ {
+  "term": "Cadence",
+  "cat": "c",
+  "def": "Ang natural na ritmo, daloy, at pagtaas-baba ng boses sa pagsasalita, tula, rap, o musika.",
+  "pal": "Sa hip-hop at battle rap, ang cadence ay isa sa pinakamahalagang sandata ng isang rapper—ito ang nagdidikta kung paano \"sumasakay\" o bumabagsak ang mga salita at tugma niya sa beat.",
+  "img": {
+   "pic": "cadence.jpg",
+   "file": "File:50 cent en concierto.jpg",
+   "author": "www.photosbyalyssa.com",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:50_cent_en_concierto.jpg"
+  }
+ },
+ {
+  "term": "Chattel",
+  "cat": "c",
+  "def": "Sa kasaysayan at batas, anumang personal na ari-arian na naililipat (tulad ng kasangkapan, hayop, o sasakyan—hiwalay sa lupa at bahay).",
+  "pal": "Sa madilim na bahagi ng kasaysayan, tinawag na chattel slavery ang uri ng pang-aalipin kung saan ang mga alipin ay legal na itinuring na parang \"kagamitan\" o hayop na pwedeng ibenta, bilhin, at ipamana.",
+  "img": {
+   "pic": "chattel.jpg",
+   "file": "File:Scourged back by McPherson & Oliver, 1863, retouched.jpg",
+   "author": "Mathew Benjamin Brady",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Scourged_back_by_McPherson_%26_Oliver,_1863,_retouched.jpg"
+  }
+ },
+ {
+  "term": "Complicity",
+  "cat": "c",
+  "def": "Ang pagiging kasabwat o pagkakaroon ng bahagi sa paggawa ng isang ilegal, masama, o hindi moral na bagay.",
+  "pal": "Kahit hindi ikaw mismo ang gumawa ng krimen o panloloko, kung alam mong nangyayari ito at tinulungan mo silang magtago o makinabang, may complicity ka na.",
+  "img": {
+   "pic": "complicity.jpg",
+   "file": "File:Bundesarchiv Bild 102-12762, Banküberfall.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12762,_Bank%C3%BCberfall.jpg"
+  }
+ },
+ {
+  "term": "Cosmology",
+  "cat": "c",
+  "def": "Sangay ng astronomiya at astrophysics na nag-aaral sa pinagmulan, estruktura, ebolusyon, at magiging katapusan ng buong uniberso.",
+  "pal": "Kung ang astronomy ay tumitingin sa mga bituin at planeta isa-isa, ang cosmology naman ang tumitingin sa \"pinakamalaking larawan\"—tulad ng Big Bang, dark matter, dark energy, at kung patuloy bang lalawak ang uniberso magpakailanman.",
+  "img": {
+   "pic": "cosmology.jpg",
+   "file": "File:Hubble ultra deep field high rez edit1.jpg",
+   "author": "NASA and the European Space Agency. Edited by Noodle snacks",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg"
+  }
+ },
+ {
+  "term": "Cashback",
+  "cat": "p",
+  "def": "Isang promo o reward sa credit card, e-wallet (gaya ng GCash/Maya), o shopping app kung saan ibabalik sa'yo ang maliit na porsyento ng perang ginastos mo.",
+  "pal": "Halimbawa, kung may 5% cashback at bumili ka ng groceries na ₱1,000, babalik sa wallet mo ang ₱50—maganda ito basta hindi ka nabubudol bumili ng mga bagay na hindi mo naman talaga kailangan.",
+  "img": {
+   "pic": "cashback.jpg",
+   "file": "File:Credit-cards.jpg",
+   "author": "Lotus Head from Johannesburg, Gauteng, South Africa",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
+  }
+ },
+ {
+  "term": "Contingency Plan",
+  "cat": "p",
+  "def": "Isang handang \"Plan B\" na nakasulat o napagkasunduan upang agad na masunod kapag pumalya ang orihinal na plano (Plan A) o may nangyaring emergency.",
+  "pal": "Halimbawa, sa isang outdoor event, ang contingency plan ay ang pagrenta ng malaking tent o paglipat sa covered court kung biglang bumuhos ang ulan. Batch 21",
+  "img": {
+   "pic": "contingency-plan.jpg",
+   "file": "File:M0354 000727-005 1.jpg",
+   "author": "MONNIN Jacques",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg"
+  }
+ },
+ {
+  "term": "Capacitive Sensor",
+  "cat": "s",
+  "def": "Uri ng elektronikong sensor na nakakaramdam ng kalapitan (proximity) o pagdikit ng isang bagay (tulad ng daliri, tubig, o metal) sa pamamagitan ng pagsukat sa pagbabago ng capacitance.",
+  "pal": "Bukod sa touchscreen ng phone, ginagamit din ito bilang capacitive soil moisture sensor sa Arduino (mas tumatagal ito dahil hindi kinakalawang kumpara sa resistive sensor na nakalantad ang metal).",
+  "img": {
+   "pic": "capacitive-sensor.jpg",
+   "file": "File:Sharp GP2Y0A21YK IR proximity sensor cropped.jpg",
+   "author": "Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg: oomlout derivative work: Bomazi",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg"
+  }
+ },
+ {
+  "term": "Carbon Cycle",
+  "cat": "s",
+  "def": "Ang natural at patuloy na pag-ikot ng elementong carbon sa pagitan ng atmosphere, karagatan, lupa, halaman, at mga hayop.",
+  "pal": "Sinisipsip ng mga puno ang carbon dioxide (CO₂), kinakain natin ang halaman, ibinubuga natin ito pabalik sa hangin sa paghinga, at bumabalik din ito kapag nabulok ang mga patay na organismo—isang tuloy-tuloy na recycling ng kalikasan.",
+  "img": {
+   "pic": "carbon-cycle.jpg",
+   "file": "File:Carbon cycle.jpg",
+   "author": "Diagram adapted from U.S. DOE, Biological and Environmental Research Information System.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carbon_cycle.jpg"
+  }
+ },
+ {
+  "term": "Chromosphere",
+  "cat": "s",
+  "def": "Ang pangalawang layer ng atmosphere ng araw, na nasa pagitan ng makinang na ibabaw nito (photosphere) at ng napakainit na corona.",
+  "pal": "Karaniwan itong hindi nakikita dahil sa sobrang liwanag ng araw, pero lumilitaw ito bilang manipis at kulay pulang-rosas na singsing tuwing may total solar eclipse.",
+  "img": {
+   "pic": "chromosphere.jpg",
+   "file": "File:BBSO full-disk H-alpha 2002-07-26 153931 color.png",
+   "author": "BBSO/NJIT",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:BBSO_full-disk_H-alpha_2002-07-26_153931_color.png"
+  }
+ },
+ {
+  "term": "Coercivity",
+  "cat": "s",
+  "def": "Sukat ng kakayahan ng isang magnetic material na labanan ang pagkawala ng magnetismo nito (demagnetization) kapag tinamaan ng ibang magnetic field.",
+  "pal": "Ang mga permanent magnet (tulad ng neodymium magnet sa speakers at motors) ay may napakataas na coercivity—ibig sabihin, hindi sila basta nawawalan ng dikit kahit gamitin nang maraming taon.",
+  "img": {
+   "pic": "coercivity.jpg",
+   "file": "File:Big neodymium magnet.jpg",
+   "author": "Saimon (Researcher)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Big_neodymium_magnet.jpg"
+  }
+ },
+ {
+  "term": "Convolutional Neural Network (CNN)",
+  "cat": "s",
+  "def": "Espesyal na uri ng deep learning AI architecture na idinisenyo upang magproseso at umunawa ng mga larawan, video, at grid data.",
+  "pal": "Ito ang \"utak\" sa likod ng face unlock, medical X-ray reading, at self-driving cars (pagkilala sa pedestrian at stop sign). Hinahanap muna nito ang mga simpleng linya, tapos hugis, hanggang sa mabuo niya ang buong mukha o bagay.",
+  "img": {
+   "pic": "convolutional-neural-network.jpg",
+   "file": "File:Zoox Self Driving Car Brickell, Miami April 2026.jpg",
+   "author": "Phillip Pessar",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg"
+  }
+ },
+ {
+  "term": "Critical Temperature",
+  "cat": "s",
+  "def": "Sa physics, ang temperatura sa itaas kung saan hindi na maaaring gawing likido ang isang gas gaano mo man ito i-compress ng pressure; sa superconductors, ito ang temperaturang nagpapawala ng electrical resistance.",
+  "pal": "Parang \"hangganan ng pisika\": kung lumampas na ang isang gas sa critical temperature nito, kahit durugin mo pa sa napakataas na pressure ay hindi ito magiging normal na tubig/likido.",
+  "img": {
+   "pic": "critical-temperature.jpg",
+   "file": "File:Stickstoff gekühlter Supraleiter schwebt über Dauermagneten 2009-06-21.jpg",
+   "author": "Henry Mühlpfordt",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg"
+  }
+ },
+ {
+  "term": "Caldera",
+  "cat": "c",
+  "def": "Isang napakalaki at Hugis-kawa na uka sa lupa na nabuo matapos bumagsak sa sarili ang tuktok ng isang bulkan kasunod ng napakalakas na pagsabog.",
+  "pal": "Mas malaki ito kaysa sa ordinaryong crater. Isang sikat na halimbawa sa Pilipinas ang Taal Caldera—ang malawak na lawa ng Taal mismo ay nabuo mula sa dambuhalang pagsabog libo-libong taon na ang nakalipas!",
+  "img": {
+   "pic": "caldera.jpg",
+   "file": "File:Taal Lake and Volcano, Tagaytay, Philippines.jpg",
+   "author": "Ray in Manila",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Taal_Lake_and_Volcano,_Tagaytay,_Philippines.jpg"
+  }
+ },
+ {
+  "term": "Canto",
+  "cat": "c",
+  "def": "Pangunahing bahagi o \"kabanata\" ng isang napakahabang epic poem (tulad ng mga tula ni Dante o Divine Comedy).",
+  "pal": "Kung ang nobela ay nahahati sa chapters, ang mahabang klasikong tula naman ay nahahati sa mga cantos.",
+  "img": {
+   "pic": "canto.jpg",
+   "file": "File:MS Trivulziano 1080 incipit.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:MS_Trivulziano_1080_incipit.jpg"
+  }
+ },
+ {
+  "term": "Chiaroscuro",
+  "cat": "c",
+  "def": "Sikat na teknik sa pagpinta at photography na gumagamit ng matinding contrast sa pagitan ng napakaliwanag at napakadilim upang lumikha ng ilusyon ng lalim (3D) at drama.",
+  "pal": "Galing ito sa salitang Italyano na chiaro (maliwanag) at scuro (madilim). Makikita ito sa mga painting nina Caravaggio at Rembrandt, pati sa mga film noir at dramatic portraits.",
+  "img": {
+   "pic": "chiaroscuro.jpg",
+   "file": "File:Giovanni Baglione - The Divine Eros Defeats the Earthly Eros.jpg",
+   "author": "Giovanni Baglione",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Baglione_-_The_Divine_Eros_Defeats_the_Earthly_Eros.jpg"
+  }
+ },
+ {
+  "term": "Cultural Appropriation",
+  "cat": "c",
+  "def": "Ang paggamit o paghiram ng mga elemento (tulad ng tradisyonal na damit, tattoo, o sayaw) mula sa isang minority culture ng isang dominanteng kultura—madalas nang walang paggalang, pag-unawa, o credit sa tunay na kahulugan nito.",
+  "pal": "Nagiging kontrobersyal ito kapag ginagawang costume o trend para kumita ang mga bagay na sagrado o pinaglaban ng isang katutubong grupo.",
+  "img": {
+   "pic": "cultural-appropriation.jpg",
+   "file": "File:Hoofddeksels.jpg",
+   "author": "Looi at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hoofddeksels.jpg"
+  }
+ },
+ {
+  "term": "Capital Flight",
+  "cat": "p",
+  "def": "Biglaan at malawakang paglabas ng pera at investments mula sa isang bansa patungo sa mas ligtas na lugar dahil sa krisis sa politika, digmaan, o pagbagsak ng ekonomiya.",
+  "pal": "Kapag natakot ang mga mayayaman at foreign investor na hindi na ligtas ang pera nila sa isang bansa, mabilis nila itong inililipat sa US Dollar, ginto, o bangko sa abroad—kaya biglang bumabagsak ang halaga ng lokal na pera.",
+  "img": {
+   "pic": "capital-flight.jpg",
+   "file": "File:USDnotesNew.png",
+   "author": "US Federal Reserve",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USDnotesNew.png"
+  }
+ },
+ {
+  "term": "Ceteris Paribus",
+  "cat": "p",
+  "def": "Pariralang Latin na nangangahulugang \"all other things being equal\"—isang mahalagang assumption sa economics at science kapag sinusuri ang epekto ng iisa lang na variable habang hindi binabago ang lahat ng iba.",
+  "pal": "Halimbawa: \"Kapag tumaas ang presyo ng mangga, bababa ang bumibili—ceteris paribus\" (ibig sabihin, ipinagpapalagay nating hindi nagbago ang sweldo ng mga tao, ang presyo ng ibang prutas, o ang panahon). Batch 22",
+  "img": {
+   "pic": "ceteris-paribus.jpg",
+   "file": "File:Mangos - single and halved.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+  }
+ },
+ {
+  "term": "Capillary Barrier",
+  "cat": "s",
+  "def": "Sa engineering at geology, isang layer ng magaspang na bato o graba sa ilalim ng mas pinong lupa na pumipigil sa tubig na madaling bumaba maliban kung mapuno muna ito.",
+  "pal": "Ginagamit ito sa mga modernong landfill at green roofs para kontrolin ang daloy ng tubig-ulan at maiwasan ang pagtagas ng maruming likido papunta sa tubig-inumin sa ilalim ng lupa.",
+  "img": {
+   "pic": "capillary-barrier.jpg",
+   "file": "File:Varieties of Gravel in different shapes and size. 01.jpg",
+   "author": "Sabina Bajracharya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Varieties_of_Gravel_in_different_shapes_and_size._01.jpg"
+  }
+ },
+ {
+  "term": "Carbon Monoxide (CO)",
+  "cat": "s",
+  "def": "Napakapanganib at nakamamatay na gas na walang kulay, walang amoy, at walang lasa, na nabubuo mula sa hindi kumpletong pagsunog ng gasoline, uling, o LPG.",
+  "pal": "Tinatawag itong \"silent killer.\" Kapag nalanghap mo ito sa isang saradong kwarto o garahe (halimbawa, mula sa andar ng kotse o generator), pumapalit ito sa oxygen sa dugo at pwedeng magdulot ng pagkahilo at kamatayan nang hindi mo namamalayan.",
+  "img": {
+   "pic": "carbon-monoxide.jpg",
+   "file": "File:Carbon monoxide detector 1 2018-03-01.jpg",
+   "author": "FASTILY",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carbon_monoxide_detector_1_2018-03-01.jpg"
+  }
+ },
+ {
+  "term": "Circuit Switching",
+  "cat": "s",
+  "def": "Lumang paraan ng komunikasyon sa network kung saan nagtatayo muna ng isang dedikado at tuloy-tuloy na linya sa pagitan ng dalawang panig bago sila makapag-usap (tulad ng lumang landline telephone).",
+  "pal": "Iba ito sa modernong packet switching ng internet (kung saan hinahati ang data sa maliliit na piraso at nakikihati sa iisang kalsada). Sa circuit switching, naka-reserve ang buong linya para sa tawag mo kahit wala namang nagsasalita.",
+  "img": {
+   "pic": "circuit-switching.jpg",
+   "file": "File:Jersey Telecom switchboard and operator.jpg",
+   "author": "Joseph A. Carr",
+   "license": "Attribution",
+   "source": "https://commons.wikimedia.org/wiki/File:Jersey_Telecom_switchboard_and_operator.jpg"
+  }
+ },
+ {
+  "term": "CMOS (Complementary Metal-Oxide-Semiconductor)",
+  "cat": "s",
+  "def": "Sikat na teknolohiya sa paggawa ng mga microchip (CPU, RAM, at camera sensors) na gumagamit ng napakaliit na kuryente at halos hindi umiinit kapag naka-standby.",
+  "pal": "Sa loob ng PC motherboard, may maliit na pilak na barya na baterya (CMOS battery)—ito ang nagpapanatiling buhay sa BIOS settings at orasan ng computer kahit tanggalin mo ito sa saksakan.",
+  "img": {
+   "pic": "cmos.jpg",
+   "file": "File:C4004 two lines.jpg",
+   "author": "Peter1912 at German Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:C4004_two_lines.jpg"
+  }
+ },
+ {
+  "term": "Collision Domain",
+  "cat": "s",
+  "def": "Sa computer networking, isang bahagi ng network kung saan maaaring magbanggaan ang mga data packet kapag sabay na nagpadala ng mensahe ang dalawang device.",
+  "pal": "Madalas itong mangyari sa lumang network hub kaya bumabagal ang net. Sa modernong network switch, bawat port ay may sariling collision domain para tuloy-tuloy at mabilis ang daloy ng data.",
+  "img": {
+   "pic": "collision-domain.jpg",
+   "file": "File:4 port netgear ethernet hub.jpg",
+   "author": "The original uploader was Plugwash at Wikimedia Commons.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:4_port_netgear_ethernet_hub.jpg"
+  }
+ },
+ {
+  "term": "Cross-Platform",
+  "cat": "s",
+  "def": "Katangian ng isang software, app, o laro na kayang tumakbo sa iba't ibang operating system (tulad ng Android, iOS, Windows, macOS, at Linux) nang hindi kailangang isulat nang hiwalay mula sa simula.",
+  "pal": "Halimbawa nito ang mga app na ginawa gamit ang Flutter, React Native, o web apps—iisang codebase lang ang inaayos ng developer pero nagagamit na ng lahat kahit anong brand ng cellphone o laptop.",
+  "img": {
+   "pic": "cross-platform.jpg",
+   "file": "File:Wikipedia homepage on a large Android phone, 2015-04-16.jpg",
+   "author": "Sage Ross",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+  }
+ },
+ {
+  "term": "Cant",
+  "cat": "c",
+  "def": "Isang espesyal at madalas sikretong wika o slang na ginagamit lamang ng isang partikular na grupo (gaya ng mga magnanakaw, mandaragat, o secret society) para hindi sila maintindihan ng ibang tao.",
+  "pal": "Halimbawa nito sa kasaysayan ang thieves' cant sa lumang London; sa moderno, parang mga code word o malalim na jargons ng isang closed community.",
+  "img": {
+   "pic": "cant.jpg",
+   "file": "File:Villon19.jpg",
+   "author": "François Villon",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Villon19.jpg"
+  }
+ },
+ {
+  "term": "Chronicle",
+  "cat": "c",
+  "def": "Isang detalyado, makatotohanan, at sunod-sunod ayon sa petsa (chronological) na nakasulat na talaan ng mga makasaysayang pangyayari.",
+  "pal": "Hindi ito palaging puno ng pagsusuri—isa itong tapat na listahan ng kung ano ang nangyari bawat taon para maalala ng mga susunod na henerasyon.",
+  "img": {
+   "pic": "chronicle.jpg",
+   "file": "File:Képes krónika - 1.oldal - Nagy Lajos király a trónon, Szent Katalin, Krisztus és a magyar uralkodói címerek.jpg",
+   "author": "Márk Kálti",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_1.oldal_-_Nagy_Lajos_kir%C3%A1ly_a_tr%C3%B3non,_Szent_Katalin,_Krisztus_%C3%A9s_a_magyar_uralkod%C3%B3i_c%C3%ADmerek.jpg"
+  }
+ },
+ {
+  "term": "Civic Center",
+  "cat": "c",
+  "def": "Isang pampublikong gusali o plaza sa gitna ng bayan o lungsod na nagsisilbing sentro para sa mga pagpupulong ng gobyerno, kaganapan ng komunidad, at kultural na aktibidad.",
+  "pal": "Kadalasan dito matatagpuan ang munisipyo, public library, covered court, o event hall na ginagamit ng taumbayan.",
+  "img": {
+   "pic": "civic-center.jpg",
+   "file": "File:Musei Capitolini 20150812.jpg",
+   "author": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Musei_Capitolini_20150812.jpg"
+  }
+ },
+ {
+  "term": "Conclave",
+  "cat": "c",
+  "def": "Isang pribado, sarado, at lihim na pagpupulong—pinakasikat bilang opisyal na pagtitipon ng mga Cardinal sa Vatican upang pumili ng bagong Papa (Pope).",
+  "pal": "Galing ito sa salitang Latin na cum clave (\"with a key\"), dahil literal na ikinakandado ang mga cardinal sa loob ng Sistine Chapel hanggang sa makapili sila ng bagong lider (puting usok = may bagong Papa na!).",
+  "img": {
+   "pic": "conclave.jpg",
+   "file": "File:Cappella Sistina - 2005.jpg",
+   "author": "User Maus-Trauden on de.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cappella_Sistina_-_2005.jpg"
+  }
+ },
+ {
+  "term": "Cash Crop",
+  "cat": "p",
+  "def": "Isang pananim na pangunahing itinatanim upang ibenta at pagkakitaan sa merkado, sa halip na kainin o gamitin lamang ng pamilya ng magsasaka.",
+  "pal": "Halimbawa ng mga cash crop sa Pilipinas ang kape, cacao, saging, tubo (sugarcane), at niyog—kumpara sa subsistence crops na itinatanim lang para sa sariling hapag-kainan.",
+  "img": {
+   "pic": "cash-crop.jpg",
+   "file": "File:Roasted coffee beans.jpg",
+   "author": "MarkSweep",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg"
+  }
+ },
+ {
+  "term": "Counterfeiting",
+  "cat": "p",
+  "def": "Ilegal na paggawa o pagkopya ng isang bagay (lalo na ng pera, dokumento, gamot, o branded na produkto) na pinalalabas na tunay upang manloko.",
+  "pal": "Kaya may mga watermark, security thread, at hologram sa papel na pera natin—ito ay para pahirapan ang mga sindikato na mag-print ng pekeng pera (counterfeit bills). Batch 23",
+  "img": {
+   "pic": "counterfeiting.jpg",
+   "file": "File:Counterfeit 100 dollar bill, dated 1974 but probably made later, over-stamped with \"Contrefaçon\" on both sides. On display at the British Museum, London.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Counterfeit_100_dollar_bill,_dated_1974_but_probably_made_later,_over-stamped_with_%22Contrefa%C3%A7on%22_on_both_sides._On_display_at_the_British_Museum,_London.jpg"
+  }
+ },
+ {
+  "term": "Caesium (Cesium)",
+  "cat": "s",
+  "def": "Napakalambot at kulay-gintong alkali metal (atomic number 55) na mabilis matunaw (malapit sa room temperature) at sumasabog kapag nadikit sa tubig.",
+  "pal": "Ito ang sikreto sa likod ng pinaka-eksaktong relo sa mundo—ang atomic clock. Ang opisyal na kahulugan ng \"isang segundo\" sa physics ay nakabatay sa eksaktong vibration ng caesium-133 atom.",
+  "img": {
+   "pic": "caesium.jpg",
+   "file": "File:Cesium.jpg",
+   "author": "Dnn87 Contact email: Dnn87yahoo.dk",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cesium.jpg"
+  }
+ },
+ {
+  "term": "Cardiomegaly",
+  "cat": "s",
+  "def": "Kondisyon sa medisina kung saan mas malaki kaysa normal ang sukat ng puso ng isang tao (madalas nakikita sa chest X-ray).",
+  "pal": "Hindi ito iisang sakit lang, kundi isang senyales na labis na nahihirapan o napapagod ang puso—halimbawa dahil sa matagal na high blood pressure o sakit sa balbula ng puso.",
+  "img": {
+   "pic": "cardiomegaly.jpg",
+   "file": "File:Calcified Heart.jpg",
+   "author": "Nindasofia24601",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calcified_Heart.jpg"
+  }
+ },
+ {
+  "term": "Chelation",
+  "cat": "s",
+  "def": "Kemikal na proseso kung saan kumakapit ang isang molekula (chelating agent) sa mga metal ions upang mahawakan o maalis ang mga ito sa katawan o solusyon.",
+  "pal": "Sa ospital, ginagamit ang chelation therapy bilang lunas kapag may heavy metal poisoning (tulad ng sobrang lead o mercury sa dugo) para ligtas itong mailabas sa ihi.",
+  "img": {
+   "pic": "chelation.jpg",
+   "file": "File:Deferasirox–iron(III) complex.png",
+   "author": "Fvasconcellos 16:41, 1 November 2007 (UTC)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Deferasirox%E2%80%93iron(III)_complex.png"
+  }
+ },
+ {
+  "term": "Clock Tree",
+  "cat": "s",
+  "def": "Sa digital electronics at microprocessors, ang network ng mga wire at component na namamahagi ng clock signal mula sa iisang oscillator papunta sa iba't ibang bahagi ng chip nang halos sabay-sabay.",
+  "pal": "Parang \"conductor\" ng orkestra sa loob ng CPU: tinitiyak nito na pare-pareho ang tiyempo ng lahat ng transistor para hindi magkasalungat o mag-error ang data.",
+  "img": {
+   "pic": "clock-tree.jpg",
+   "file": "File:EPROM Microchip SuperMacro.jpg",
+   "author": "Zephyris",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg"
+  }
+ },
+ {
+  "term": "Compton Scattering",
+  "cat": "s",
+  "def": "Pangyayari sa quantum physics kung saan tumatama ang isang high-energy photon (tulad ng X-ray) sa isang electron, naglilipat ng bahagi ng enerhiya, at tumatalbog palayo na may mas mahabang wavelength.",
+  "pal": "Isa ito sa mga matibay na patunay na ang liwanag ay hindi lang kumikilos bilang alon (wave), kundi pati rin bilang partikulo (particle) na parang bola ng bilyar.",
+  "img": {
+   "pic": "compton-scattering.jpg",
+   "file": "File:Light-matter interaction - schematic.svg",
+   "author": "Ponor",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Light-matter_interaction_-_schematic.svg"
+  }
+ },
+ {
+  "term": "Cacophonous",
+  "cat": "c",
+  "def": "Pang-uri na naglalarawan sa isang bagay na maingay, magulo, at may hindi magkatugmang tunog.",
+  "pal": "Halimbawa, kung may nagpa-practice ng violin sa kabila habang may bumabarena ng pader at kumakanta nang sintunado sa karaoke—cacophonous ang paligid mo.",
+  "img": {
+   "pic": "cacophonous.jpg",
+   "file": "File:World Class Traffic Jam 2 (7454479488).jpg",
+   "author": "joiseyshowaa from Freehold, NJ, USA",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World_Class_Traffic_Jam_2_(7454479488).jpg"
+  }
+ },
+ {
+  "term": "Censorious",
+  "cat": "c",
+  "def": "Ugali ng isang tao na sobrang mapanghusga, mabilis pumuna, at laging naghahanap ng mali sa kilos ng iba.",
+  "pal": "Iba ito sa constructive criticism (tulong para gumaling); ang taong censorious ay parang laging may hawak na pulang ballpen na minamarkahan ang bawat pagkakamali ng kapwa.",
+  "img": {
+   "pic": "censorious.jpg",
+   "file": "File:Julio Ruelas - Criticism - Google Art Project.jpg",
+   "author": "Julio Ruelas (1870 - 1907) – Painter (Mexican) Born in Zacatecas. Died in Paris. Details on Google A",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Julio_Ruelas_-_Criticism_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Commemorate",
+  "cat": "c",
+  "def": "Ang pormal na pag-alala at pagbibigay-parangal sa isang mahalagang tao o makasaysayang pangyayari sa pamamagitan ng seremonya, monumento, o holiday.",
+  "pal": "Halimbawa, tuwing June 12 ay nagko-commemorate tayo ng Araw ng Kalayaan, at tuwing August 21 o December 30 ay inaalala natin ang ating mga pambansang bayani.",
+  "img": {
+   "pic": "commemorate.jpg",
+   "file": "File:Rizal Monument at Rizal Park.jpg",
+   "author": "Maynard Rabanal (Greedyplus)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rizal_Monument_at_Rizal_Park.jpg"
+  }
+ },
+ {
+  "term": "Contemporaneous",
+  "cat": "c",
+  "def": "Tumutukoy sa dalawa o higit pang pangyayari, tao, o bagay na umiral o naganap sa parehong panahon.",
+  "pal": "Halimbawa, sina Jose Rizal at Andres Bonifacio ay mga contemporaneous na bayani dahil nabuhay sila sa parehong henerasyon noong huling bahagi ng ika-19 na siglo.",
+  "img": {
+   "pic": "contemporaneous.jpg",
+   "file": "File:Andrés Bonifacio photo (cropped).jpg",
+   "author": "Chofre y Cia (now Cacho Hermanos Inc.)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Bonifacio_photo_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Capital Intensive",
+  "cat": "p",
+  "def": "Uri ng negosyo o industriya na nangangailangan ng napakalaking pera para sa makina, gusali, o teknolohiya bago pa man makapagsimula at kumita.",
+  "pal": "Halimbawa nito ang paggawa ng kotse, airline, power plant, at microchip factory—kumpara sa labor-intensive na negosyo (tulad ng farm o tailoring shop) na mas maraming tao kaysa mamahaling makina ang kailangan.",
+  "img": {
+   "pic": "capital-intensive.jpg",
+   "file": "File:Wolfsburg VW-Werk.jpg",
+   "author": "AndreasPraefcke",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wolfsburg_VW-Werk.jpg"
+  }
+ },
+ {
+  "term": "Cease and Desist",
+  "cat": "p",
+  "def": "Isang pormal at nakasulat na legal na babala o utos na nagsasabi sa isang tao o kompanya na agad ihinto ang isang ilegal na gawain (tulad ng copyright infringement o paninirang-puri) at huwag na itong ulitin.",
+  "pal": "Ito ang unang hakbang bago magdemanda sa korte—isang seryosong \"huling babala\" mula sa abogado na kapag hindi sinunod ay siguradong mauuwi sa kaso. Batch 24",
+  "img": {
+   "pic": "cease-and-desist.jpg",
+   "file": "File:James Campbell - News from My Lad - Google Art Project.jpg",
+   "author": "James Campbell (1828 - 1893) (British) Born in Liverpool, England. Died in Birkenhead, England. Deta",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Campbell_-_News_from_My_Lad_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Capacitive Coupling",
+  "cat": "s",
+  "def": "Paraan ng paglilipat ng AC signal mula sa isang circuit stage papunta sa isa pa gamit ang isang capacitor, habang hinaharangan ang anumang DC voltage.",
+  "pal": "Ginagamit ito sa mga audio amplifier para maipasa lang ang tunog (AC) papunta sa speaker nang hindi napapasama ang DC power na pwedeng makasira dito.",
+  "img": {
+   "pic": "capacitive-coupling.jpg",
+   "file": "File:Mcintosh MC-2300 Front.jpg",
+   "author": "Awgrasso",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mcintosh_MC-2300_Front.jpg"
+  }
+ },
+ {
+  "term": "Chlorination",
+  "cat": "s",
+  "def": "Ang proseso ng pagdaragdag ng chlorine (o katulad na compound) sa tubig upang patayin ang mga mapanganib na bacteria, virus, at parasito.",
+  "pal": "Ito ang dahilan kung bakit ligtas inumin ang tap water mula sa gripo sa lungsod at bakit malinis ang tubig sa swimming pool (kaya amoy chlorine ito).",
+  "img": {
+   "pic": "chlorination.jpg",
+   "file": "File:Young Wong Ham checking chlorine level of local water source in La Paz, Honduras (5421482).jpg",
+   "author": "Staff Sgt. Eric Summers",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Young_Wong_Ham_checking_chlorine_level_of_local_water_source_in_La_Paz,_Honduras_(5421482).jpg"
+  }
+ },
+ {
+  "term": "Clock Divider",
+  "cat": "s",
+  "def": "Isang digital circuit na kumukuha ng mabilis na clock signal (frequency) at hinahati ito upang makagawa ng mas mabagal na frequency.",
+  "pal": "Parang gears ng bisikleta na nagpapabagal ng ikot. Halimbawa, kung masyadong mabilis ang 16 MHz clock ng microcontroller, hinahati ito ng clock divider (o prescaler) para makuha ang eksaktong bilis na kailangan para sa timer o Serial communication.",
+  "img": {
+   "pic": "clock-divider.jpg",
+   "file": "File:Animated two spur gears 1 2.gif",
+   "author": "Jahobr",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Animated_two_spur_gears_1_2.gif"
+  }
+ },
+ {
+  "term": "Coaxial Speaker",
+  "cat": "s",
+  "def": "Isang speaker unit kung saan ang maliit na tweeter (para sa mataas na tunog) ay nakalagay sa eksaktong gitna ng mas malaking woofer (para sa mababang tunog/bass).",
+  "pal": "Pamilyar ito sa car audio—nakakatipid ito sa espasyo dahil isang butas lang ang kailangan sa pinto ng kotse pero buo na ang tunog (mula bass hanggang treble).",
+  "img": {
+   "pic": "coaxial-speaker.jpg",
+   "file": "File:Electrodynamic-loudspeaker.png",
+   "author": "Svjo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Electrodynamic-loudspeaker.png"
+  }
+ },
+ {
+  "term": "Conduction Velocity",
+  "cat": "s",
+  "def": "Sa neuroscience, ang bilis ng paglalakbay ng isang electrical signal (nerve impulse) sa kahabaan ng isang ugat (axon).",
+  "pal": "Kapag nakatapak ka ng matulis na bato, ito ang nagtatakda kung gaano kabilis makakarating ang babalang \"ARAY!\" mula sa paa mo paakyat sa utak mo—umaabot ito sa mahigit 100 metro bawat segundo sa mga ugat na may myelin sheath.",
+  "img": {
+   "pic": "conduction-velocity.jpg",
+   "file": "File:Blausen 0657 MultipolarNeuron.png",
+   "author": "BruceBlaus",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png"
+  }
+ },
+ {
+  "term": "Cross-Talk (Crosstalk)",
+  "cat": "s",
+  "def": "Sa electronics at telecommunications, ang hindi gustong paglipat o paghalo ng signal mula sa isang wire o channel papunta sa katabing wire.",
+  "pal": "Halimbawa, kapag naririnig mo nang mahina ang boses ng kausap sa kabilang linya ng lumang telepono, o kapag ang signal sa manipis na PCB trace ay nagugulo ng katabi nitong power wire.",
+  "img": {
+   "pic": "cross-talk.jpg",
+   "file": "File:25 pair color code chart.svg",
+   "author": "Original: Rafał Pocztarski Vector: Own work",
+   "license": "GPL",
+   "source": "https://commons.wikimedia.org/wiki/File:25_pair_color_code_chart.svg"
+  }
+ },
+ {
+  "term": "Callous",
+  "cat": "c",
+  "def": "Walang pakiramdam, manhid, o walang malasakit sa sakit at paghihirap ng ibang tao.",
+  "pal": "Sa balat, ang callus ay kalyo (makapal at manhid na balat dahil sa kiskisan). Sa ugali naman, ang callous na tao ay parang \"may kalyo sa puso\"—hindi naaapektuhan kahit nakakasakit na siya.",
+  "img": {
+   "pic": "callous.jpg",
+   "file": "File:Evolucion de un callo.jpg",
+   "author": "Emilio J. Rodríguez Posada",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Evolucion_de_un_callo.jpg"
+  }
+ },
+ {
+  "term": "Centrist",
+  "cat": "c",
+  "def": "Sa politika, isang tao o partido na may balanse o gitnang pananaw—hindi masyadong far-left at hindi rin masyadong far-right.",
+  "pal": "Ang mga centrist ay karaniwang pumipili ng praktikal na solusyon mula sa parehong panig depende sa isyu, imbes na bulag na sumunod sa iisang mahigpit na ideolohiya.",
+  "img": {
+   "pic": "centrist.jpg",
+   "file": "File:House of Commons 2010.jpg",
+   "author": "UK government",
+   "license": "OGL 3",
+   "source": "https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg"
+  }
+ },
+ {
+  "term": "Coalition",
+  "cat": "c",
+  "def": "Isang pansamantalang alyansa o pagsasanib ng iba't ibang partido, grupo, o bansa upang makabuo ng mas malakas na pwersa para sa iisang layunin.",
+  "pal": "Sa gobyernong parliamentary, madalas nabubuo ang coalition government kapag walang iisang partido na nanalo ng mayorya, kaya nagkakasama sila para mamuno nang magkasama.",
+  "img": {
+   "pic": "coalition.jpg",
+   "file": "File:European Parliament logo.svg",
+   "author": "European Union",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_logo.svg"
+  }
+ },
+ {
+  "term": "Customary Law",
+  "cat": "c",
+  "def": "Mga nakagawiang tradisyon, asal, at patakaran ng isang komunidad o katutubong grupo na matagal nang sinusunod at kinikilalang may bigat na parang opisyal na batas kahit hindi ito laging nakasulat.",
+  "pal": "Sa ilang katutubong pamayanan sa Pilipinas (tulad ng mga Igorot at Lumad), kinikilala ng batas ang kanilang customary laws sa pag-aayos ng alitan sa lupa at pamilya.",
+  "img": {
+   "pic": "customary-law.jpg",
+   "file": "File:Ifugao Beat.jpg",
+   "author": "Jumphoto2000",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ifugao_Beat.jpg"
+  }
+ },
+ {
+  "term": "Chargeback",
+  "cat": "p",
+  "def": "Ang pagbawi o pagbalik ng pera sa credit card o debit card ng customer kapag nagreklamo siya sa bangko na peke, mali, o hindi na-deliver ang isang transaksyon.",
+  "pal": "Magandang proteksyon ito para sa mga buyer na na-scam online—kung hindi ka tulungan ng seller, pwede kang mag-file ng chargeback dispute sa bangko mo.",
+  "img": {
+   "pic": "chargeback.jpg",
+   "file": "File:Cash Registers.JPG",
+   "author": "Marlith",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cash_Registers.JPG"
+  }
+ },
+ {
+  "term": "Compliance Officer",
+  "cat": "p",
+  "def": "Ang opisyal sa isang kompanya na responsable sa pagtitiyak na ang lahat ng gawain, kontrata, at transaksyon ng negosyo ay sumusunod sa batas at patakaran ng gobyerno.",
+  "pal": "Sila ang nagbabantay para makaiwas ang kompanya sa malalaking multa, kaso, at pagkawala ng lisensya.",
+  "img": {
+   "pic": "compliance-officer.jpg",
+   "file": "File:Audit Cycle.jpg",
+   "author": "Agasthya1992",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Audit_Cycle.jpg"
+  }
+ },
+ {
+  "term": "Capital (Economics)",
+  "cat": "p",
+  "def": "Sa negosyo at ekonomiks, ang pera, kagamitan, gusali, o iba pang asset na ginagamit upang magsimula o magpalago ng negosyo at makalikha ng mas maraming kita.",
+  "pal": "Tinatawag natin itong puhunan. Hindi lang ito cash sa bangko—pati ang sewing machine ng sastre, computer ng programmer, o delivery motorcycle ng negosyante ay bahagi ng kanilang capital.",
+  "img": {
+   "pic": "capital.jpg",
+   "file": "File:Sewingmachine1.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sewingmachine1.jpg"
+  }
+ },
+ {
+  "term": "Cortex (Plant)",
+  "cat": "s",
+  "def": "Sa botany, ang layer ng mga cell sa tangkay at ugat ng halaman na nasa pagitan ng balat (epidermis) at ng panloob na daluyan ng tubig at sustansya.",
+  "pal": "Dito nag-iimbak ng starch (pagkain ng halaman) ang mga ugat at tangkay—kaya kapag kumakain ka ng kamote o patatas, malaking bahagi niyan ay cortex tissue!",
+  "img": {
+   "pic": "cortex-plant.jpg",
+   "file": "File:Ipomoea batatas 006.JPG",
+   "author": "Llez",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
   }
  }
 ]

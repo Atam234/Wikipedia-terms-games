@@ -180,3 +180,309 @@ Biolistics|File:Genegun.jpg
 Balance Sheet|Spreadsheet
 Biolistics|Genetically modified maize
 Biolistics|Maize
+Cache|CPU cache
+Capital (Economics)|Sewing machine
+Censorship|Censorship in South Korea
+Capitalism|New York Stock Exchange
+Consensus|Meeting
+Collateral|House
+Copyright|Copyright symbol
+Calibration|Weighing scale
+Compression (Data Compression)|ZIP (file format)
+Caste System|Caste system in India
+Culinary|Chef
+Compound Interest|Piggy bank
+Client-Server Model|Server room
+Convolution|Edge detection
+Cash Flow|Cash register
+Civil Law|Courtroom
+Concurrency|Kitchen
+Cliché|Love at first sight
+Colloquialism|Conversation
+Commodity|Gold bar
+Contempt of Court|Gavel
+Conspiracy Theory|Area 51
+Contract|Signature
+Currency|Philippine peso
+Comparator|Operational amplifier
+Containerization|Docker (software)
+Canon|Star Wars
+Charisma|Martin Luther King Jr.
+Citizenship|Philippine passport
+Checksum|Hard disk drive
+Capital Gain|Philippine Stock Exchange
+Caveat Emptor|Flea market
+Codependency|Hug
+Command-Line Interface (CLI)|Terminal emulator
+Conduction Band|Silicon
+Conformity|Military parade
+Consumer Price Index (CPI)|Supermarket
+Crystalline|Quartz
+Cybernetics|Thermostat
+Chauvinism|Nicolas Chauvin
+Civic Duty|Voting
+Compliance|Bank
+Contingency Fund|Emergency fund
+Clock Cycle|Metronome
+Core Dump|Blue screen of death
+Clandestine|Secret meeting
+Covenant|Ark of the Covenant
+Capital Expenditure (CapEx)|Delivery truck
+Class Action|Courthouse
+Calibration Curve|Laboratory
+Closed-Loop System|Thermostat
+Constant|Pi
+Cybersecurity|Padlock
+Colloquy|Panel discussion
+Capital Market|New York Stock Exchange
+Creditor|Bank teller
+Chain Reaction|Domino effect
+Command Injection|Computer keyboard
+Cron Job|Alarm clock
+Clemency|Pardon
+Conveyance|Deed
+Cashier's Check|Cheque
+Clock Drift|Quartz clock
+Concatenation|Typewriter
+Containment|Quarantine
+Coup de Grâce|Boxing
+Co-signer|Signature
+Consumerism|Shopping mall
+Clone (Computing)|Solid-state drive
+Cold Boot|Power button
+Circumstantial Evidence|Footprint
+Cult of Personality|Kim Il Sung
+Cash Reserve Ratio|Bank vault
+Collateral Damage|Rubble
+Context Switching|Multitasking
+Clearance|National Bureau of Investigation (Philippines)
+Cognitive Dissonance|Cigarette
+Common Ground|Ground (electricity)
+Cut-off Frequency|Subwoofer
+Colonial Mentality|Mall of Asia
+Cashless Society|QR code
+Clawback|Banknote
+Closed Source (Proprietary Software)|Microsoft Windows
+Cabalistic|Kabbalah
+Chauvinist|Nicolas Chauvin
+Crony Capitalism|Handshake
+Custody|Handcuffs
+Central Tendency|Normal distribution
+Circuit Topology|Breadboard
+Cooling Fan (Heatsink Fan)|Computer fan
+Calamity|Typhoon Haiyan
+Cradle|Cradle (bed)
+Cash Deposit|Automated teller machine
+Commission|Real estate agent
+Calibration Factor|Weighing scale
+Current Limiter|Light-emitting diode
+Crony|Handshake
+Capitalization|Stock market
+Consent|Informed consent
+Circuit Simulation|Breadboard
+Compression Ratio|Piston
+Cadence|Rapping
+Complicity|Accomplice
+Cashback|Credit card
+Contingency Plan|Tent
+Coercivity|Neodymium magnet
+Critical Temperature|Liquid nitrogen
+Cultural Appropriation|Headdress
+Capital Flight|United States dollar
+Ceteris Paribus|Mango
+Capillary Barrier|Gravel
+Circuit Switching|Telephone switchboard
+Collision Domain|Ethernet hub
+Cross-Platform|Smartphone
+Cant|Thieves' cant
+Civic Center|City hall
+Cash Crop|Coffee
+Counterfeiting|Counterfeit money
+Clock Tree|Integrated circuit
+Censorious|Red pen
+Commemorate|Rizal Monument
+Contemporaneous|Andrés Bonifacio
+Capital Intensive|Factory
+Cease and Desist|Letter (message)
+Capacitive Coupling|Capacitor
+Clock Divider|Gear
+Conduction Velocity|Neuron
+Cross-Talk (Crosstalk)|Twisted pair
+Callous|Callus
+Centrist|Parliament
+Customary Law|Igorot people
+Chargeback|Credit card
+Compliance Officer|Office
+Concave Lens|Glasses
+Convex Lens|Magnifying glass
+Chutzpah|Job interview
+Capacitive Touchscreen|Touchscreen
+Coefficient|Algebra
+Celestial|Night sky
+Carbon Dioxide (CO₂)|Smokestack
+Circuit Diagram (Schematic)|Circuit diagram
+Clipboard|Clipboard
+Capital Punishment|Electric chair
+Chaperone|Field trip
+Crescendo|Orchestra
+Centripetal Acceleration|Roundabout
+Capacitive Reactance|Capacitor
+Central Limit Theorem|Galton board
+Cosmology|Hubble Ultra-Deep Field
+Capacitive Sensor|Touchscreen
+Convolutional Neural Network (CNN)|Self-driving car
+Carbon Monoxide (CO)|Carbon monoxide detector
+Cortex (Plant)|Sweet potato
+Cacophonous|Traffic congestion
+Clairvoyance|Crystal ball
+Cache|Cache (computing)
+Cell|Cell (biology)
+Circuit|Electronic circuit
+Censorship|Book burning
+Compiler|Source code
+Conductor|Copper conductor
+Compression (Data Compression)|Data compression
+Caste System|Caste
+Cradle of Civilization|Mesopotamia
+Convolution|Kernel (image processing)
+Cosmopolitan|Singapore
+Cohesion|Surface tension
+Catharsis|Crying
+Cliché|Cliché
+Conduction|Thermal conduction
+Contract|Contract
+Capacitor Bank|Capacitor
+Continuity Test|Multimeter
+Caliphate|Abbasid Caliphate
+Centurion|Centurion
+Canopy|Canopy (biology)
+Carrier Wave|Amplitude modulation
+Codec|MP3
+Conductivity|Copper
+Chauvinism|Jingoism
+Chauvinist|Male chauvinism
+Colloquium|Seminar
+Contingency Fund|Piggy bank
+Clandestine|Espionage
+Constant|Pi
+Clemency|Prison cell
+Cryptid|Bigfoot
+Conveyance|Deed
+Chromatography|Paper chromatography
+Caucus|Iowa caucuses
+Co-signer|Loan
+Collateral Damage|Ruins
+Coefficient|Polynomial
+Combustion Engine|Internal combustion engine
+Context Switching|Central processing unit
+Conglomerate|Conglomerate (company)
+Carbon Dioxide (CO₂)|Carbon dioxide
+Coriolis Force|Tropical cyclone
+Closed Source (Proprietary Software)|Proprietary software
+Culinary Heritage|Adobo
+Cloud Storage|Data center
+Caravan|Caravan (travellers)
+Capitalization|Stock exchange
+Chattel|Chattel slavery
+Complicity|Bank robbery
+Contingency Plan|Tent
+Caldera|Caldera
+Chelation|Chelation therapy
+Censorious|Red pen
+Chlorination|Water chlorination
+Coaxial Speaker|Loudspeaker
+Coalition|Coalition government
+Centripetal Acceleration|Centripetal force
+Command Injection|Code injection
+Coriolis Effect|Coriolis force
+Cartel|OPEC
+Cacophony|Traffic congestion
+Copyright|Copyright
+Centimeter|Ruler
+CMOS (Complementary Metal-Oxide-Semiconductor)|CMOS
+Compiler|Arduino
+Compression (Data Compression)|Floppy disk
+Convolution|Digital camera
+Cliché|Valentine's Day
+Conduction|Frying pan
+Contract|Handshake
+Centurion|Roman army
+Clandestine|Dead drop
+Constant|Circle
+Command Injection|Hacker
+Conveyance|Land title
+Coefficient|Blackboard
+Closed Source (Proprietary Software)|Microsoft
+Chauvinist|Chauvinism
+Combustion Chamber|Rocket engine
+Contingency Plan|Umbrella
+Caldera|Taal Volcano
+Censorious|Criticism
+Coalition|Bundestag
+Capital Gain|Stock certificate
+CMOS (Complementary Metal-Oxide-Semiconductor)|Image sensor
+Command Injection|Server (computing)
+Conveyance|Real property
+Chauvinist|Sexism
+Cache|DIMM
+Carbon Footprint|Coal-fired power station
+Chronology|Timeline
+Collateral|Pawnbroker
+Centripetal Force|Hammer throw
+Chromosome|Karyotype
+Clock Speed|Arduino Uno
+Cation|Sodium chloride
+Condensation|Dew
+Cosmopolitan|Marina Bay Sands
+Cohesion|Water strider
+Coriolis Effect|Hurricane Isabel
+Containerization|Intermodal container
+Convection|Electric kettle
+Capacitor Bank|Electrical substation
+Capacitive Reactance|Ceramic capacitor
+Capacitive Coupling|Audio power amplifier
+Cloning|Dolly (sheep)
+Caliphate|Great Mosque of Samarra
+Curator|Museum
+Compound Interest|Snowball
+Capillary Action|Paper towel
+Capillarity|Candle wick
+Capillary Tube|Refrigerator
+Calibration Curve|Spectrophotometer
+Closed-Loop System|Incubator (egg)
+Chasm|Grand Canyon
+Capital Market|Bond (finance)
+Capacitance|Electrolytic capacitor
+Contour Line|Topographic map
+Core (Planetary Core)|Structure of Earth
+Conscript|Conscription in South Korea
+Cashier's Check|Bank
+Cabal|Secret society
+Caucus|United States Congress
+Context Switching|Juggling
+Critical Temperature|Superconductivity
+Conglomerate|Makati
+Carbon Dioxide (CO₂)|Air pollution
+Cacophony|Jackhammer
+Culinary Heritage|Lechon
+Crony|Cronyism
+Crony Capitalism|Smoke-filled room
+Contract|Fountain pen
+Circuit Simulation|Oscilloscope
+Calibration Factor|Load cell
+Chargeback|Point of sale
+Capacitive Sensor|Proximity sensor
+Cash Crop|Coffee bean
+Coalition|European Parliament
+Compliance Officer|Accountant
+Conveyance|Key (lock)
+CMOS (Complementary Metal-Oxide-Semiconductor)|Microprocessor
+Cloning|Dolly the sheep
+Calibration Factor|Digital scale
+Crony|Nepotism
+Compliance Officer|Audit
+Cloning|Sheep
+Compiler|Integrated development environment
+Capital Market|Open outcry
+Calibration Factor|Kitchen scale
+Calibration Factor|Strain gauge

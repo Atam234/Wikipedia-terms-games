@@ -6,6 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 [ $# -gt 0 ] && python3 tools/flashcards.py add "$@"
 python3 tools/flashcards.py images
+python3 tools/flashcards.py credits
 python3 tools/flashcards.py gen
 python3 - <<'PY'
 import re

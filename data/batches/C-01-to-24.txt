@@ -1,0 +1,985 @@
+Letrang C, batch 1–24 (mula sa user). Ang mga linyang "X? Skip... Use: Y" ay pinalitan na ng totoong term (Y).
+
+Batch 1
+Science, Electronics & Computing
+ * Cache
+   * Definition: Napakabilis pero maliit na uri ng memory (sa hardware o software) na nagtatago ng pansamantalang kopya ng mga madalas gamiting data upang mas mabilis itong makuha sa susunod.
+   * Paliwanag: Parang paglalagay ng paborito mong ballpen at notebook sa mismong desk mo imbes na kunin pa sa malayong cabinet bawat minuto. Sa browser o phone app, pinapabilis ng cache ang pag-load ng mga website na lagi mong binibisita.
+ * Capacitor
+   * Definition: Elektronikong component na nag-iimbak at naglalabas ng electrical energy sa anyo ng electric field sa pagitan ng dalawang conducting plates.
+   * Paliwanag: Parang napakaliit na "rechargeable battery" na sobrang bilis mag-charge at mag-discharge. Ginagamit ito sa mga circuit para pakinisin ang boltahe (filtering), iwasan ang voltage drop, o patagalin ang isang signal (timing).
+ * Catalyst
+   * Definition: Isang sangkap na nagpapabilis ng chemical reaction nang hindi ito nauubos o permanenteng nababago sa proseso.
+   * Paliwanag: Sa katawan natin, ang mga enzymes ay catalyst na tumutulong tunawin ang pagkain nang mabilis. Sa totoong buhay, ginagamit din ang salitang ito para sa isang tao o pangyayari na nagpapasimula o nagpapabilis ng malaking pagbabago.
+ * Cell
+   * Definition: Ang pinakamaliit at pangunahing buhay na yunit na bumubuo sa lahat ng organismong may buhay (tao, hayop, halaman, at bacteria).
+   * Paliwanag: Kung ang bahay ay gawa sa libo-libong hollow blocks, ang katawan mo ay gawa sa trilyon-trilyong cell. May sarili silang trabaho—may muscle cells sa braso, brain cells (neurons) sa ulo, at blood cells na nagdadala ng oxygen.
+ * Circuit
+   * Definition: Isang saradong daanan (closed loop) kung saan maaaring dumaloy ang kuryente mula sa power source, dumaan sa mga component (tulad ng LED o motor), at bumalik sa pinagmulan.
+   * Paliwanag: Parang track ng karera: kailangan walang putol para tuloy-tuloy na umikot ang kuryente. Kapag pinindot mo ang switch para patayin ang ilaw, "binubuksan" mo ang circuit (open circuit) para maputol ang daloy.
+ * Cloud Computing
+   * Definition: Ang pagbibigay ng mga serbisyo sa computer—tulad ng storage, servers, databases, at software—sa pamamagitan ng internet sa halip na sa sarili mong hard drive.
+   * Paliwanag: Kapag nag-save ka ng litrato sa Google Drive o naglaro ng online game, nasa "cloud" iyon—ibig sabihin, naka-store iyon sa malalaking server ng kompanya sa ibang bansa at naa-access mo kahit saan basta may internet.
+Society, History & Culture
+ * Capitalism
+   * Definition: Sistemang pang-ekonomiya kung saan ang mga negosyo, pabrika, at yaman ay karaniwang pagmamay-ari ng mga pribadong tao o kompanya at gumagalaw batay sa tubo (profit) at kompetisyon sa merkado.
+   * Paliwanag: Sa sistemang ito, kung ano ang gusto at kayang bilhin ng mga tao (supply and demand) ang nagtatakda kung ano ang gagawin at magkano ito ibebenta—kumpara sa socialism kung saan gobyerno ang may malaking kontrol sa mga industriya.
+ * Censorship
+   * Definition: Ang opisyal na pagpigil, pagbura, o pagbabawal sa mga aklat, balita, pelikula, o online post na itinuturing ng gobyerno o awtoridad na nakasasama, malaswa, o banta sa kapangyarihan.
+   * Paliwanag: Minsan ginagawa ito para protektahan ang mga bata (tulad ng age rating sa pelikula), pero madalas din itong ginagamit ng mga diktador para patahimikin ang mga kritiko at itago ang katotohanan.
+ * Civilization
+   * Definition: Isang maunlad at organisadong lipunan ng tao na may mga lungsod, sistema ng pamahalaan, pagsulat, batas, sining, at kalakalan.
+   * Paliwanag: Bago nabuo ang mga sibilisasyon (tulad ng Egypt, Mesopotamia, at Indus Valley), palipat-lipat lang ang mga tao sa pangangaso. Nang magtayo sila ng permanenteng bayan at sistema ng batas, doon nagsimula ang civilization.
+ * Culture
+   * Definition: Ang kabuuang paraan ng pamumuhay ng isang grupo ng tao, kabilang ang kanilang wika, tradisyon, paniniwala, pagkain, musika, at pakikitungo sa isa't isa.
+   * Paliwanag: Sa Pilipinas, halimbawa ng ating kultura ang pagmamano, bayanihan, pagkain ng kanin sa halos lahat ng ulam, at pagiging malapit sa pamilya.
+Economics & Law
+ * Capital (Economics)
+   * Definition: Sa negosyo at ekonomiks, ang pera, kagamitan, gusali, o iba pang asset na ginagamit upang magsimula o magpalago ng negosyo at makalikha ng mas maraming kita.
+   * Paliwanag: Tinatawag natin itong puhunan. Hindi lang ito cash sa bangko—pati ang sewing machine ng sastre, computer ng programmer, o delivery motorcycle ng negosyante ay bahagi ng kanilang capital.
+ * Constitution
+   * Definition: Ang pinakamataas na batas (supreme law) ng isang bansa na nagtatakda ng estruktura ng gobyerno, kapangyarihan ng mga pinuno, at mga pangunahing karapatan ng mga mamamayan.
+   * Paliwanag: Parang "rulebook" o "manual" ito ng buong bansa. Walang batas na pwedeng ipasa ang Kongreso o utos na pwedeng ilabas ang Presidente na labag sa nakasulat sa Constitution.
+
+Batch 2
+Science, Electronics & Computing
+ * Carbon Footprint
+   * Definition: Ang kabuuang dami ng greenhouse gases (lalo na ang carbon dioxide at methane) na nalilikha ng mga gawain ng isang tao, produkto, o kompanya.
+   * Paliwanag: Halimbawa, kapag madalas kang gumamit ng kuryente mula sa coal power plant o sumakay sa sasakyang gumagamit ng gasolina, mas lumalaki ang carbon footprint mo. Ang paglipat sa solar o pagbibisikleta ay nakakabawas dito.
+ * Cathode
+   * Definition: Ang electrode kung saan lumalabas ang kuryente sa isang polarized device—sa karaniwang LED o diode, ito ang negative (-) terminal.
+   * Paliwanag: Katambal ito ng anode (positive). Sa LED, madaling makilala ang cathode dahil ito ang mas maikling paa at may patag (flat) na gilid sa plastic na katawan ng ilaw.
+ * Centrifugal Force
+   * Definition: Ang nararamdamang puwersa na tila nagtutulak palabas mula sa gitna kapag ang isang bagay ay umiikot sa bilog na landas.
+   * Paliwanag: Ito ang dahilan kung bakit natutulak ka sa gilid ng pinto kapag mabilis na lumiko ang kotse, o kung bakit natutuyo ang damit sa spin dryer ng washing machine—tinutulak nito ang tubig palabas sa mga butas ng drum.
+ * Compiler
+   * Definition: Isang espesyal na computer program na nagsasalin ng source code (na isinulat ng tao sa wika tulad ng C, C++, o Java) patungo sa machine code (mga 0 at 1) na kayang basahin at patakbuhin ng processor.
+   * Paliwanag: Kapag pinindot mo ang "Upload/Compile" sa Arduino IDE o ArduinoDroid, ang compiler ang nagche-check ng mga error (tulad ng nakalimutang semicolon ;) at ginagawang binary ang code mo bago ito ipadala sa board.
+ * Conductor
+   * Definition: Materyal na nagpapahintulot sa mabilis at madaling pagdaloy ng kuryente o init (kabaligtaran ng insulator).
+   * Paliwanag: Halos lahat ng metal—lalo na ang copper (tanso), aluminum, at silver—ay magagandang conductor kaya gawa sa tanso ang mga wire sa bahay at sa charger ng cellphone.
+ * CPU (Central Processing Unit)
+   * Definition: Ang pangunahing chip sa loob ng computer, smartphone, o server na nagsasagawa ng mga kalkulasyon at nagpapatakbo ng mga instruksyon ng software.
+   * Paliwanag: Tinatawag itong "utak" ng computer. Bawat pag-tap mo sa screen, pag-type, o pagbukas ng app ay pinoproseso ng CPU nang bilyon-bilyong beses bawat segundo (GHz).
+Society, History & Culture
+ * Caricature
+   * Definition: Larawan o paglalarawan ng isang tao kung saan sinasadyang palakihin o i-exaggerate ang kanyang pisikal na katangian o ugali upang magpatawa o pumuna.
+   * Paliwanag: Madalas itong makita sa mga editorial cartoon sa dyaryo—halimbawa, iginuguhit ang isang politiko na may napakalaking ulo, tenga, o ilong pero madali mo pa ring makilala kung sino siya.
+ * Chronology
+   * Definition: Ang pagkakasunod-sunod ng mga pangyayari batay sa oras o petsa kung kailan sila naganap (mula sa pinakauna hanggang sa pinakahuli).
+   * Paliwanag: Napakahalaga nito sa kasaysayan (timeline) at sa pagsisiyasat ng krimen—kailangan mong malaman kung alin ang nauna at alin ang nahuli para maintindihan ang sanhi at bunga.
+ * Colonialism
+   * Definition: Patakaran o kasanayan kung saan ang isang makapangyarihang bansa ay sumasakop, kumokontrol, at nananamantala sa ibang lupain at tao upang makuha ang likas na yaman at palawakin ang teritoryo nito.
+   * Paliwanag: Dumanas nito ang Pilipinas sa ilalim ng Espanya (mahigit 300 taon), Estados Unidos, at Japan—na malalim na nakaapekto sa ating wika, relihiyon, pangalan, at kultura.
+ * Consensus
+   * Definition: Pangkalahatang pagkakasundo o pagkakaisa ng karamihan o ng buong grupo tungkol sa isang desisyon o pananaw.
+   * Paliwanag: Hindi nito palaging kailangan na 100% pare-pareho ang gusto ng lahat—sapat na na tanggap ng grupo ang napagkasunduan at handa silang suportahan ito upang makapagpatuloy.
+Economics & Law
+ * Collateral
+   * Definition: Isang mahalagang ari-arian (tulad ng titulo ng lupa, bahay, o sasakyan) na isinasangla o ipinapangako ng umuutang bilang garantiya sa bangko.
+   * Paliwanag: Kapag hindi nabayaran ng umutang ang loan, may legal na karapatan ang bangko na kunin at ibenta ang collateral para mabawi ang perang pinahiram nila.
+ * Copyright
+   * Definition: Legal na karapatan na nagpoprotekta sa orihinal na may-akda ng isang likha (tulad ng libro, kanta, litrato, pelikula, o software code) laban sa ilegal na pagkopya o paggamit ng iba.
+   * Paliwanag: Ito ang dahilan kung bakit hindi mo basta pwedeng ilagay ang sikat na kanta sa background ng YouTube video mo para pagkakitaan nang walang pahintulot o lisensya mula sa artist o record label.
+
+Batch 3
+Science, Electronics & Computing
+ * Calibration
+   * Definition: Proseso ng pagsuri, pag-adjust, at pagtama ng isang panukat o sensor sa pamamagitan ng pagkumpara nito sa isang kilala at eksaktong pamantayan (standard).
+   * Paliwanag: Kahit ang mga timbangan, thermometer, o soil moisture sensor sa Arduino ay kailangan ng calibration paminsan-minsan para masigurong ang "1 kilo" o "30 °C" na ipinapakita nito ay talagang tama at hindi lumilihis.
+ * Centripetal Force
+   * Definition: Ang totoong puwersa na humihila sa isang umiikot na bagay papasok patungo sa gitna ng bilog upang mapanatili ito sa kurbadong landas.
+   * Paliwanag: Parang tali na hawak mo habang iniikot mo ang isang bola—ang hila ng kamay mo sa tali ang centripetal force. Sa kalawakan, ang gravity ng araw ang centripetal force na pumipigil sa Earth na lumipad nang diretso palabas ng Solar System.
+ * Chromosome
+   * Definition: Mahaba at mahigpit na nakabalot na hibla ng DNA at protina sa loob ng nucleus ng bawat cell na nagdadala ng mga genes (mana mula sa magulang).
+   * Paliwanag: Kung ang DNA ay parang napakahabang "instruction manual" ng katawan mo, ang mga chromosome naman ay parang mga kabanata o libro na nag-aayos nito. Ang tao ay karaniwang may 46 chromosomes (23 pares).
+ * Clock Speed
+   * Definition: Ang bilis ng pagtakbo ng isang processor (CPU o microcontroller), na sinusukat sa bilang ng cycles na nagagawa nito bawat segundo (MHz o GHz).
+   * Paliwanag: Halimbawa, ang Arduino Uno ay tumatakbo sa 16 MHz (16 milyong cycle bawat segundo), habang ang modernong smartphone o laptop ay umaabot sa 3 GHz+ (3 bilyong cycle bawat segundo)—mas mataas, mas mabilis ang pagproseso ng mga simpleng utos.
+ * Combustion
+   * Definition: Isang mabilis na kemikal na reaksyon sa pagitan ng panggatong (fuel) at oxygen na naglalabas ng init at liwanag (apoy).
+   * Paliwanag: Ito ang nagpapagana sa kalan ng gas, sa internal combustion engine ng mga kotse at motorsiklo (pagsunog ng gasolina sa loob ng makina), at sa mga rocket.
+ * Compression (Data Compression)
+   * Definition: Proseso ng pagpapaliit ng file size ng isang litrato, video, o dokumento gamit ang algorithm upang makatipid sa storage at mas mabilis maipadala sa internet.
+   * Paliwanag: May dalawang uri nito: lossless (tulad ng .zip o .png, walang nawawalang detalye) at lossy (tulad ng .jpg at .mp3, tinatanggal ang mga detalyeng hindi halata sa mata o tenga ng tao para mas lumiit ang file).
+Society, History & Culture
+ * Caste System
+   * Definition: Mahigpit na sistema ng pagpapangkat ng mga tao sa lipunan kung saan ang posisyon, trabaho, at karapatan ng isang tao ay nakatakda na mula sa kapanganakan at mahirap baguhin.
+   * Paliwanag: Pinakakilala ito sa sinaunang kasaysayan ng India, kung saan ang mga tao ay ipinapanganak sa partikular na antas (mula sa mga pari at pinuno hanggang sa mga manggagawa).
+ * Coup d'état
+   * Definition: Biglaan at madalas ilegal na pag-agaw sa kapangyarihan ng gobyerno, na karaniwang ginagawa ng militar o isang maliit na grupo sa loob ng estado.
+   * Paliwanag: Iba ito sa revolution (malawak na pag-aalsa ng taumbayan). Sa coup (binibigkas na "koo"), iisang maliit na armadong paksyon ang mabilis na pumapalit sa nakaupong pinuno.
+ * Cradle of Civilization
+   * Definition: Mga sinaunang lugar sa mundo kung saan unang nagsimulang umusbong nang magkakahiwalay ang mga lungsod, pagsulat, agrikultura, at batas.
+   * Paliwanag: Kabilang sa mga sikat na cradle of civilization ang Mesopotamia (Iraq), Ancient Egypt, Indus Valley, Ancient China, at Mesoamerica.
+ * Culinary
+   * Definition: Tumutukoy sa sining, agham, at kasanayan sa pagluluto at paghahanda ng pagkain.
+   * Paliwanag: Kapag sinabing culinary arts, hindi lang ito pagpiprito o pagsasaing—sakop nito ang balanse ng lasa, tamang temperatura, kalinisan sa kusina, at magandang paghahain (plating).
+Economics & Law
+ * Cartel
+   * Definition: Lihim o pormal na samahan ng mga magkakakumpitensyang kompanya o bansa na nagkakasundo upang kontrolin ang presyo at limitahan ang supply ng isang produkto para lumaki ang kita nila.
+   * Paliwanag: Labag ito sa batas sa loob ng maraming bansa (antitrust) dahil pinagkakaitan nito ang mga mamimili ng patas na presyo. Sa pandaigdigang antas, isang kilalang legal na cartel ng mga bansa ang OPEC (na nag-aadjust ng supply ng langis).
+ * Compound Interest
+   * Definition: Interes na kinukuwenta hindi lang sa orihinal mong puhunan (principal), kundi pati na rin sa mga naipong interes mula sa mga nakaraang buwan o taon.
+   * Paliwanag: Ito ang tinatawag na "tubo sa ibabaw ng tubo." Parang snowball na bumubulusok sa bundok—maliit lang sa umpisa, pero habang tumatagal ay mabilis na lumalaki ang ipon mo (o ang utang mo, kung credit card naman ang pinag-uusapan!).
+
+Batch 4
+Science, Electronics & Computing
+ * Carbon-14 Dating
+   * Definition: Siyentipikong pamamaraan upang malaman ang edad ng mga sinaunang organikong bagay (tulad ng buto, kahoy, o tela) sa pamamagitan ng pagsukat sa natitirang radioactive carbon sa loob nito.
+   * Paliwanag: Habang buhay pa ang halaman o hayop, tuloy-tuloy itong sumisipsip ng Carbon-14. Kapag namatay na ito, humihinto ito at unti-unting nababawasan ang Carbon-14 sa isang tiyak na bilis—parang orasan na nagpapakita kung gaano katagal na itong patay (hanggang mga 50,000 taon).
+ * Catabolism
+   * Definition: Bahagi ng metabolism kung saan hinahati o dinudurog ng katawan ang malalaking molekula (tulad ng pagkain) patungo sa mas maliliit na bahagi upang makagawa ng enerhiya.
+   * Paliwanag: Kabaligtaran ito ng anabolism (pagbuo ng muscles). Kapag kumain ka ng kanin o tinapay, ginagawa itong glucose at enerhiya ng katawan sa pamamagitan ng catabolism para makatakbo, makapag-isip, at makagalaw ka.
+ * Cation
+   * Definition: Isang atom o molekula na may positibong (+) electrical charge dahil nawalan ito ng isa o higit pang electron.
+   * Paliwanag: Katambal ito ng anion (negatibong charge). Kapag natunaw ang asin (NaCl) sa tubig, naghihiwalay ito sa positibong sodium cation (Na+) at negatibong chloride anion (Cl-), na siyang dahilan kung bakit dumadaloy ang kuryente sa tubig-alat.
+ * Client-Server Model
+   * Definition: Arkitektura sa computer networking kung saan ang mga client (tulad ng cellphone o laptop) ay humihingi ng data o serbisyo mula sa isang sentralisadong server.
+   * Paliwanag: Parang restaurant ulit: ikaw ang client na nakaupo at umaorder gamit ang browser mo, at ang server naman ang kusina ng Google, Facebook, o bank app na nagpoproseso at nagpapadala pabalik ng hinihingi mong impormasyon.
+ * Condensation
+   * Definition: Proseso kung saan ang gas (tulad ng water vapor sa hangin) ay lumalamig at nagbabago patungo sa anyong likido.
+   * Paliwanag: Ito ang dahilan kung bakit "pinagpapawisan" o nagkakaroon ng maliliit na patak ng tubig ang labas ng malamig na baso o bote ng softdrinks—hindi ito tumatagas mula sa loob, kundi namumuong moisture mula sa mainit na hangin sa paligid.
+ * Convolution
+   * Definition: Sa matematika at AI (Convolutional Neural Networks), isang operasyon kung saan dumadaan ang isang maliit na filter sa ibabaw ng signal o larawan upang maghanap ng mga partikular na pattern tulad ng linya, hugis, o gilid.
+   * Paliwanag: Ito ang teknolohiyang nagbibigay ng "mata" sa modernong AI—para makilala ng camera kung ang nasa litrato ay mukha ng tao, pusa, o traffic sign.
+Society, History & Culture
+ * Cacophony
+   * Definition: Malakas, magulo, at hindi magkatugmang halo-halong tunog o ingay na masakit o nakakairita sa tenga.
+   * Paliwanag: Halimbawa nito ang sabay-sabay na busina ng jeep, sigawan sa palengke, at tunog ng jackhammer sa kalsada. Kabaligtaran ito ng euphony (malambing at magandang tunog).
+ * Camaraderie
+   * Definition: Malalim na tiwala, pagkakaibigan, at pagkakaisa ng mga taong matagal nang magkasama at may iisang pinagdaanan o layunin.
+   * Paliwanag: Madalas itong maramdaman sa isang basketball team, grupo ng mga sundalo, o mga katrabahong sabay-sabay na nagpuyat para tapusin ang isang mahirap na proyekto.
+ * Chivalry
+   * Definition: Ang kodigo ng asal ng mga sinaunang knights sa Europa noong Middle Ages na nagbibigay-diin sa katapangan, karangalan, paggalang sa kababaihan, at pagtulong sa mahihina.
+   * Paliwanag: Sa modernong panahon, ginagamit na ito bilang tawag sa magalang at gentleman na kilos—tulad ng pagbubukas ng pinto para sa iba o pag-alok ng upuan sa matatanda.
+ * Cosmopolitan
+   * Definition: Tumutukoy sa isang lungsod o tao na bukas, sanay, at binubuo ng iba't ibang kultura, lahi, at ideya mula sa buong mundo.
+   * Paliwanag: Halimbawa ng mga cosmopolitan city ang Singapore, London, at Tokyo—kahit saan ka lumingon, may makikita kang pagkain, wika, at taong galing sa iba't ibang bansa.
+Economics & Law
+ * Cash Flow
+   * Definition: Ang totoong daloy ng perang pumapasok at lumalabas sa isang negosyo o personal na pitaka sa loob ng isang takdang panahon.
+   * Paliwanag: Mas mahalaga ito minsan kaysa sa "tubo sa papel"—maaaring mukhang kumikita ang negosyo mo dahil maraming utang ang customer (accounts receivable), pero kung wala kang cash pambayad ng kuryente at sahod ngayon, may negative cash flow ka at pwedeng magsara.
+ * Civil Law
+   * Definition: Sangay ng batas na humahawak sa mga alitan at karapatan sa pagitan ng mga pribadong tao o organisasyon (tulad ng kontrata, mana, pamilya, at ari-arian).
+   * Paliwanag: Iba ito sa Criminal Law (mga krimen laban sa estado tulad ng pagnanakaw o pagpatay, kung saan kulong ang parusa). Sa Civil Law, karaniwang bayad-pinsala o pagtupad sa kontrata ang hinihingi sa korte.
+
+Batch 5
+Science, Electronics & Computing
+ * Carcinogen
+   * Definition: Anumang sangkap, radiation, o bagay na kayang maging sanhi o magpataas ng panganib ng pagkakaroon ng kanser sa katawan ng tao o hayop.
+   * Paliwanag: Kilalang halimbawa nito ang usok ng sigarilyo, labis na UV rays mula sa araw, asbestos, at ilang matatapang na kemikal. Hindi ibig sabihin na magkakakanser ka agad kapag nadikit ka rito, pero tumataas ang tsansa kapag matagal o madalas ang exposure.
+ * Chlorophyll
+   * Definition: Ang berdeng pigment na matatagpuan sa mga halaman, algae, at ilang bacteria na sumisipsip ng liwanag ng araw para sa photosynthesis.
+   * Paliwanag: Ito ang dahilan kung bakit kulay berde ang karamihan sa mga dahon—sinisipsip nito ang pula at asul na liwanag ng araw para gumawa ng pagkain (glucose) at ibinabalik (ni-reflect) naman nito ang berdeng liwanag papunta sa mata natin.
+ * Cohesion
+   * Definition: Ang puwersang pang-akit sa pagitan ng mga molekula ng magkaparehong materyal na nagdudugtong sa kanila.
+   * Paliwanag: Katambal ito ng adhesion (pagdikit ng magkaibang materyal). Dahil sa cohesion, nagkukumpol-kumpol ang mga patak ng tubig para maging bilog at nagkakaroon ng surface tension—kaya nakakalakad ang maliliit na insekto sa ibabaw ng sapa nang hindi lumulubog.
+ * Concurrency
+   * Definition: Sa computer science, ang kakayahan ng isang program na humawak at magpatakbo ng maraming gawain nang sabay-sabay o salit-salitan nang hindi hinihintay na matapos muna ang isa bago simulan ang susunod.
+   * Paliwanag: Parang isang chef na sabay na nagpapakulo ng sabaw, naghihiwa ng sibuyas, at nagbabantay ng prito—nakikita mong gumagalaw lahat ng trabaho nang mabilis at maayos kahit iisang kusina o CPU core lang.
+ * Coriolis Effect
+   * Definition: Ang tila paglihis ng direksyon ng hangin at alon ng dagat dahil sa pag-ikot ng Earth sa sarili nitong axis.
+   * Paliwanag: Ito ang dahilan kung bakit umiikot nang counter-clockwise ang mga bagyo (typhoon/hurricane) sa Northern Hemisphere (tulad sa Pilipinas) at clockwise naman sa Southern Hemisphere (tulad malapit sa Australia).
+ * Cryptography
+   * Definition: Agham at sining ng pagprotekta ng impormasyon at mensahe sa pamamagitan ng pag-convert nito sa sikretong code (encryption) upang ang mga awtorisadong tao lang ang makabasa.
+   * Paliwanag: Ito ang nagpapanatiling ligtas sa mga chat mo sa Messenger/WhatsApp, sa mga password mo, at sa online banking. Kahit maharang ng hacker ang data habang dumadaan sa internet, puro magulong titik at numero lang ang makikita niya.
+Society, History & Culture
+ * Cacique
+   * Definition: Orihinal na tawag sa mga pinunong katutubo sa Amerika bago dumating ang mga Espanyol; sa modernong gamit sa kasaysayan at politika (lalo na sa Pilipinas at Latin America), tumutukoy sa makapangyarihang lokal na lider o landlord na may malawak na impluwensya sa isang bayan.
+   * Paliwanag: Sa kasaysayan ng Pilipinas, madalas itong ginagamit upang ilarawan ang mga mayayamang pamilyang naghahari sa politika at lupa sa mga probinsya (caciquism).
+ * Catharsis
+   * Definition: Ang proseso ng pagpapalabas at paglaya mula sa matinding nakakulong na emosyon (tulad ng lungkot, galit, o stress), na nagdudulot ng pakiramdam ng ginhawa at pagkagaan.
+   * Paliwanag: Halimbawa nito ang pag-iyak habang nanonood ng malungkot na pelikula, pagsulat ng nararamdaman sa journal, o pakikinig sa malakas na musika kapag stress ka—parang "emotional reset."
+ * Cliché
+   * Definition: Isang parirala, ideya, o eksena sa kuwento na sobrang dalas nang gamitin kaya nawalan na ito ng orihinalidad, impact, o lalim.
+   * Paliwanag: Halimbawa ng mga cliché sa love story ang "love at first sight" o ang pagkabangga sa hallway sabay hulog ng mga libro; sa payo naman, "time heals all wounds."
+ * Colloquialism
+   * Definition: Mga impormal na salita o ekspresyon na ginagamit sa pang-araw-araw at kaswal na usapan, pero hindi karaniwang ginagamit sa pormal na sulatin o akademya.
+   * Paliwanag: Halimbawa nito sa English ang "gonna", "wanna", o "y'all"; sa Tagalog naman ay ang mga salitang kanto o pinaikling salita gaya ng "lodi", "charot", o "musta."
+Economics & Law
+ * Commodity
+   * Definition: Isang pangunahin at hilaw na produkto o likas na yaman na maaaring ipagpalit at magkapareho ang kalidad kahit sinong kumpanya pa ang gumawa nito.
+   * Paliwanag: Kabilang dito ang ginto, langis (crude oil), bigas, kape, asukal, at tanso. Hindi katulad ng iPhone (na may sariling brand), ang isang kilong asukal mula sa magsasaka A ay halos pareho lang ng isang kilong asukal mula sa magsasaka B.
+ * Contempt of Court
+   * Definition: Ang sinasadyang pagsuway, kawalan ng galang, o paghadlang sa awtoridad, dignidad, at maayos na takbo ng isang hukuman o utos ng hukom.
+   * Paliwanag: Halimbawa, kung paulit-ulit kang sumisigaw at nambabastos sa judge sa loob ng courtroom, o sadyang binabalewala mo ang legal na utos (subpoena) ng korte, pwede kang patawan ng multa o ikulong dahil sa contempt of court.
+
+Batch 6
+Science, Electronics & Computing
+ * Celsius
+   * Definition: Sukat ng temperatura (°C) kung saan nagyeyelo ang purong tubig sa 0 °C at kumukulo ito sa 100 °C sa normal na air pressure.
+   * Paliwanag: Ito ang karaniwang ginagamit sa Pilipinas at sa halos buong mundo (kumpara sa Fahrenheit sa US). Mas madali itong tandaan: 0 = yelo, 25–30 = komportableng init, 37 = normal na temperatura ng katawan ng tao, at 100 = kumukulong tubig.
+ * Comet
+   * Definition: Maliit na bagay sa kalawakan na gawa sa yelo, alikabok, at bato na nagkakaroon ng makinang na "buntot" kapag lumalapit sa araw.
+   * Paliwanag: Hindi tulad ng asteroid na purong bato lang, kapag lumapit ang kometa sa araw, natutunaw ang yelo nito at nagiging singaw at alikabok na itinutulak ng solar wind—kaya nabubuo ang mahabang buntot na laging nakaturo palayo sa araw.
+ * Comparator
+   * Definition: Sa electronics, isang circuit (tulad ng op-amp) na nagkukumpara ng dalawang boltahe at naglalabas ng signal (HIGH o LOW) upang sabihin kung alin ang mas malaki.
+   * Paliwanag: Ginagamit ito sa mga battery level indicator o automatic night light (kasama ng LDR sensor)—kung mas mababa ang liwanag kaysa sa nakatakdang limit, agad itong nagbibigay ng signal para buksan ang ilaw.
+ * Conduction
+   * Definition: Ang paglipat ng init o kuryente mula sa isang bagay patungo sa isa pa sa pamamagitan ng direktang pagdikit ng mga molekula.
+   * Paliwanag: Kung mag-iiwan ka ng kutsarang bakal sa loob ng mainit na sabaw, pagkalipas ng ilang minuto ay iinit din ang hawakan nito kahit hindi nakalubog—dahil dumaan ang init mula sa sabaw paakyat sa bakal sa pamamagitan ng conduction.
+ * Containerization
+   * Definition: Sa software development, ang pagbabalot ng isang app kasama ang lahat ng kailangan nitong library at settings sa loob ng iisang magaan na package (container, tulad ng Docker).
+   * Paliwanag: Ito ang solusyon sa sikat na problema ng mga programmer na "Gumagana naman sa laptop ko, bakit ayaw sa server?"—dahil naka-package na lahat sa container, eksaktong pareho ang takbo nito kahit saang computer ilipat.
+ * Convection
+   * Definition: Ang paglipat ng init sa pamamagitan ng paggalaw ng likido o gas—kung saan umaakyat ang mainit na hangin/tubig at bumababa naman ang malamig.
+   * Paliwanag: Ito ang dahilan kung bakit nakalagay sa itaas ng pader ang aircon (para bumaba ang malamig na hangin) at nasa ilalim naman ang element ng electric kettle (para umakyat ang pinainit na tubig at uminit nang pantay ang lahat).
+Society, History & Culture
+ * Canon
+   * Definition: Ang opisyal at kinikilalang listahan ng mga akda, pelikula, o pangyayari na itinuturing na "totoo" sa loob ng isang fictional universe o ng isang relihiyon.
+   * Paliwanag: Sa mga sikat na serye tulad ng Star Wars, Marvel, o anime, ang canon ay ang totoong storyline mula sa orihinal na creator—kabaligtaran ng filler o fan fiction na hindi opisyal na bahagi ng kuwento.
+ * Charisma
+   * Definition: Espesyal na pang-akit, alindog, o kakayahan ng isang tao na makuha agad ang tiwala, paghanga, at inspirasyon ng ibang tao.
+   * Paliwanag: Ang mga charismatic na lider, guro, o artista ay madaling nakakapagpaniwala at nakakahikayat ng maraming tao hindi lang dahil sa sinasabi nila, kundi dahil sa kumpiyansa at sigla ng kanilang presensya.
+ * Citizenship
+   * Definition: Ang legal na katayuan ng pagiging opisyal na miyembro ng isang bansa, na nagbibigay ng mga karapatan (tulad ng pagboto at proteksyon) at mga tungkulin (tulad ng pagbabayad ng buwis).
+   * Paliwanag: Makukuha ito sa pamamagitan ng kapanganakan (sa dugo ng magulang, jus sanguinis, tulad sa Pilipinas; o sa lugar kung saan ipinanganak, jus soli, tulad sa US) o sa pamamagitan ng legal na proseso (naturalization).
+ * Conspiracy Theory
+   * Definition: Paliwanag tungkol sa isang malaking pangyayari na nagsasabing may lihim at masamang plano ang isang makapangyarihang grupo, kahit walang sapat o matibay na ebidensya.
+   * Paliwanag: Natural lang sa utak ng tao na maghanap ng malalim na dahilan kapag may malaking trahedya—pero kailangan laging suriin ang ebidensya bago maniwala sa mga conspiracy theory online.
+Economics & Law
+ * Contract
+   * Definition: Legal na kasunduan sa pagitan ng dalawa o higit pang panig na nagtatakda ng kanilang mga pangako, obligasyon, at karapatan, at maaaring ipatupad ng korte.
+   * Paliwanag: Hindi kailangang palaging sobrang kapal at puno ng salitang Ingles—kahit simpleng malinaw na kasunduan na may alok (offer), pagtanggap (acceptance), at kapalit (consideration) ay may bigat na sa batas.
+ * Currency
+   * Definition: Ang opisyal na sistema ng pera (barya, papel na pera, o digital na salapi) na karaniwang tinatanggap bilang pambayad sa isang bansa o rehiyon.
+   * Paliwanag: Halimbawa ng mga currency ang Philippine Peso (PHP), US Dollar (USD), at Japanese Yen (JPY). Ang halaga nito ay nagbabago araw-araw batay sa lakas ng ekonomiya ng bansa (exchange rate).
+
+Batch 7
+Science, Electronics & Computing
+ * Capacitor Bank
+   * Definition: Grupo ng maraming capacitor na pinagsama-sama (in parallel o in series) upang mag-imbak ng malaking halaga ng electrical energy o magpatatag ng boltahe sa malalaking power system.
+   * Paliwanag: Ginagamit ito sa mga pabrika, substation ng kuryente, at malalakas na car audio system para masiguro na hindi bumababa ang boltahe (voltage sag) kapag biglang humila ng malaking kuryente ang motor o subwoofer.
+ * Chloroplast
+   * Definition: Maliit na bahagi (organelle) sa loob ng mga cell ng halaman at algae kung saan nagaganap ang photosynthesis.
+   * Paliwanag: Parang maliliit na "solar panel" ito sa loob ng bawat dahon—dito nakatago ang berdeng chlorophyll na ginagamit ang sikat ng araw, tubig, at carbon dioxide para gumawa ng pagkain (asukal) at maglabas ng oxygen.
+ * Checksum
+   * Definition: Maliit at natatanging value (numero o letra) na kinukuwenta mula sa isang file o data packet upang malaman kung may naging error o nasira habang dini-download o ipinapadala ito.
+   * Paliwanag: Parang "seal of integrity" sa digital na mundo. Kapag nag-download ka ng malaking file o nagpadala ng data sa Arduino/internet, kinukuwenta ulit ng device ang checksum—kung hindi nagtugma sa orihinal, alam nitong may kulang o corrupted na bit.
+ * Cloning
+   * Definition: Ang proseso ng paggawa ng isang organismong eksaktong magkapareho ang DNA (genetic copy) mula sa isang umiiral na organismo o cell.
+   * Paliwanag: Nangyayari ito nang natural sa identical twins o kapag nagtanim ka ng sanga ng halaman (cutting). Sa laboratoryo naman, naging sikat ito noong 1996 nang ma-clone si Dolly the Sheep.
+ * Continuity Test
+   * Definition: Mabilis na pagsubok gamit ang multimeter upang malaman kung may direkta at walang putol na daanan ng kuryente sa pagitan ng dalawang punto sa isang wire o circuit.
+   * Paliwanag: Isa ito sa pinakamahalagang gamit ng multimeter (yung mode na may tunog na beep!). Kapag nagdugtong ang dalawang probe sa isang wire at tumunog ito, ibig sabihin ay buo ang koneksyon at hindi putol sa loob.
+ * Cortex (Cerebral Cortex)
+   * Definition: Ang pinakalabas, kulubot-kulubot na layer ng utak ng tao na responsable sa mas mataas na pag-iisip tulad ng wika, memorya, pandama, at pagpapasya.
+   * Paliwanag: Kaya kulubot ang utak ng tao ay para magkasya ang napakalawak na surface area ng cortex sa loob ng bungo natin. Dito nangyayari ang malalim na pag-aaral, pagpaplano, at pag-unawa sa matematika o musika.
+Society, History & Culture
+ * Caliphate
+   * Definition: Isang makasaysayang Islamic state o pamahalaan na pinamumunuan ng isang Caliph—na itinuturing na political at religious successor matapos si Propeta Muhammad.
+   * Paliwanag: Noong Golden Age ng Islam (gaya ng Abbasid Caliphate sa Baghdad), naging sentro ito ng agham, matematika (algebra), at medisina sa buong mundo.
+ * Centurion
+   * Definition: Propesyonal na opisyal sa hukbo ng sinaunang Roma (Roman Empire) na namumuno sa isang yunit ng humigit-kumulang 80 hanggang 100 sundalo (century).
+   * Paliwanag: Sila ang mga bihasa at matatapang na lider sa mismong labanan—tinitiyak nila ang disiplina at maayos na pormasyon ng mga Roman soldier.
+ * Codependency
+   * Definition: Isang hindi malusog na ugnayan kung saan labis na nakadepende ang isang tao sa pag-apruba, damdamin, o pangangailangan ng iba kapalit ng pagpapabaya sa sarili niyang kapakanan.
+   * Paliwanag: Halimbawa, kapag laging inuuna ng isang tao ang pag-aayos ng gulo o problema ng partner o pamilya kahit nasasaktan o nauubos na siya, dahil natatakot siyang iwanan o hindi na mahalin.
+ * Curator
+   * Definition: Isang propesyonal na namamahala, nag-aalaga, at pumipili ng mga obra maestra, artifact, o koleksyon sa loob ng isang museum, art gallery, o library.
+   * Paliwanag: Sa modernong digital world, ginagamit na rin ang salitang curate para sa maingat na pagpili at pag-aayos ng magagandang kanta sa playlist, artikulo, o balita.
+Economics & Law
+ * Capital Gain
+   * Definition: Ang kita o tubo na nakukuha kapag ibinenta mo ang isang asset (tulad ng lupa, stocks, o crypto) sa mas mataas na presyo kaysa sa presyo nang bilhin mo ito.
+   * Paliwanag: Halimbawa, kung bumili ka ng stock sa halagang ₱10,000 at ibinenta mo ito nang maging ₱15,000 na, ang ₱5,000 na tubo ay ang iyong capital gain (at sa maraming bansa ay may capital gains tax ito).
+ * Caveat Emptor
+   * Definition: Pariralang Latin na nangangahulugang "Let the buyer beware"—ang prinsipyo na ang bumibili ang may responsibilidad na suriin ang kalidad ng produkto bago magbayad.
+   * Paliwanag: Lalo itong mahalaga kapag bumibili online o ng mga second-hand na gamit: tingnan muna ang totoong specs, reviews, at kundisyon ng item bago maglabas ng pera para hindi ma-scam.
+
+Batch 8
+Science, Electronics & Computing
+ * Centrifugation
+   * Definition: Proseso ng paghihiwalay ng mga sangkap sa isang likido (ayon sa kanilang bigat o density) sa pamamagitan ng pagpapaikot nito nang napakabilis sa isang makinang tinatawag na centrifuge.
+   * Paliwanag: Ginagamit ito sa mga ospital at clinic kapag nagpapa-blood test ka—iniikot ang maliit na tubo ng dugo nang libo-libong beses bawat minuto para maghiwalay ang mabigat na red blood cells sa ilalim at ang malinaw na plasma sa ibabaw.
+ * Circadian Rhythm
+   * Definition: Ang natural na "24-hour internal clock" ng katawan na namamahala sa ating cycle ng pagtulog, paggising, gutom, at paglabas ng hormones.
+   * Paliwanag: Naaapektuhan ito ng liwanag at dilim. Ito ang dahilan kung bakit inaantok ka kapag gabi at nagigising sa umaga—at kung bakit nagkaka-jet lag kapag lumipad ka sa bansang magkaiba ang time zone.
+ * Command-Line Interface (CLI)
+   * Definition: Paraan ng pakikipag-usap at pagpapatakbo ng computer sa pamamagitan ng pag-type ng text commands sa halip na pag-click ng mga icon at buttons (GUI).
+   * Paliwanag: Ito ang itim o asul na screen ng Terminal, Command Prompt, o Linux shell. Gusto ito ng mga programmer at system admin dahil sobrang bilis at kaya nitong mag-automate ng mga paulit-ulit na gawain sa isang linya lang ng utos.
+ * Conduction Band
+   * Definition: Sa physics ng mga materyales, ang antas ng enerhiya sa isang atom kung saan malayang nakakagalaw ang mga electron upang makabuo ng daloy ng kuryente.
+   * Paliwanag: Sa mga metal (tulad ng tanso), puno na ng malayang electron ang conduction band kaya madaling dumaloy ang kuryente. Sa semiconductors (tulad ng silicon sa computer chips), nakokontrol natin kung kailan papasok ang mga electron dito para magsilbing switch.
+ * Corrosion
+   * Definition: Ang unti-unting pagkasira o pagkabulok ng isang metal dahil sa kemikal na reaksyon nito sa kapaligiran (lalo na sa oxygen at tubig).
+   * Paliwanag: Ang pinakakilalang halimbawa nito ay ang kalawang (rust) sa bakal. Kaya pinipinturahan ang mga gate o nilalagyan ng zinc (galvanized) para maprotektahan ang metal laban sa hangin at ulan.
+ * Cytoskeleton
+   * Definition: Masalimuot na network ng maliliit na hibla ng protina sa loob ng isang cell na nagbibigay ng hugis, tibay, at kakayahang gumalaw.
+   * Paliwanag: Parang "kalansay" (skeleton) at "scaffold" ito sa loob ng bawat cell—bukod sa pinapanatili nitong buo ang hugis ng cell, nagsisilbi rin itong "riles ng tren" para sa paglipat ng mga sustansya sa loob.
+Society, History & Culture
+ * Canopy
+   * Definition: Ang mataas at makapal na "bubong" na nabubuo ng magkakadikit na sanga at dahon ng matataas na puno sa isang kagubatan.
+   * Paliwanag: Halos 90% ng sikat ng araw sa rainforest ay sinasalo ng canopy—kaya madilim at malamig sa sahig ng gubat sa ibaba, at dito sa itaas nakatira ang maraming ibon, unggoy, at insekto.
+ * Cavalry
+   * Definition: Noong sinaunang kasaysayan, ang bahagi ng hukbo na nakikipaglaban habang nakasakay sa kabayo; sa modernong militar, tumutukoy na rin sa mga yunit na gumagamit ng armored vehicles at tangke.
+   * Paliwanag: Sila ang mabilis at malakas na taga-atake sa labanan—kaya nagmula rin ang idyomang "the cavalry has arrived" kapag may dumating na malaking tulong sa oras ng kagipitan.
+ * Cognate
+   * Definition: Dalawang salita sa magkaibang wika na may magkaparehong pinagmulan at kadalasang magkahawig ang baybay at kahulugan.
+   * Paliwanag: Maraming cognate ang Tagalog at Spanish dahil sa ating kasaysayan—halimbawa: mesa (mesa), silya (silla), bintana (ventana), at eskwelahan (escuela).
+ * Conformity
+   * Definition: Ang pag-aadjust ng kilos, paniniwala, o pananamit ng isang tao upang sumabay o maging katulad ng pamantayan ng nakararami o ng isang grupo.
+   * Paliwanag: Halimbawa nito ang pagsunod sa traffic rules o dress code, pero pwede rin itong maging negatibo (peer pressure) kapag ginagawa mo lang ang isang bagay dahil "lahat naman sila ginagawa ito."
+Economics & Law
+ * Central Bank
+   * Definition: Ang pangunahing institusyong pinansyal ng isang bansa (tulad ng Bangko Sentral ng Pilipinas o Federal Reserve ng US) na namamahala sa pera, interest rates, at katatagan ng mga bangko.
+   * Paliwanag: Hindi ito bangkong pinagbubuksan mo ng personal savings account. Ito ang "bangko ng mga bangko" at ng gobyerno—sila ang nag-iimprenta ng pera at nagbabantay para hindi sobrang tumaas ang inflation.
+ * Consumer Price Index (CPI)
+   * Definition: Sukatan na ginagamit ng gobyerno upang subaybayan ang karaniwang pagbabago sa presyo ng isang "basket" ng mga pang-araw-araw na bilihin (pagkain, kuryente, pamasahe, upa) sa paglipas ng panahon.
+   * Paliwanag: Ito ang pangunahing batayan para malaman ang inflation rate—kapag tumaas ang CPI kumpara noong nakaraang taon, ibig sabihin ay nagmahal ang mga bilihin at bumaba ang buying power ng pera mo.
+
+Batch 9
+Science, Electronics & Computing
+ * Crystalline
+   * Definition: Katangian ng isang solidong materyal kung saan ang mga atom o molekula nito ay nakaayos sa isang napakaayos, pantay, at paulit-ulit na 3D pattern (crystal lattice).
+   * Paliwanag: Magandang halimbawa nito ang asin, asukal, quartz, at diamond. Kabaligtaran ito ng amorphous na solid (tulad ng salamin at plastic) na magulo ang pagkakaayos ng mga atom sa loob.
+ * Cardiovascular System
+   * Definition: Ang sistema sa katawan ng tao at hayop na binubuo ng puso, dugo, at mga ugat (arteries, veins, capillaries) na nagdadala ng oxygen at sustansya sa buong katawan.
+   * Paliwanag: Parang "delivery highway" ng katawan—ang puso ang pump na hindi tumitigil, ang mga ugat ang kalsada, at ang dugo ang mga truck na naghahatid ng oxygen at pagkain sa bawat cell at kumukuha ng basura (tulad ng CO₂).
+ * Carrier Wave
+   * Definition: Isang steady na electromagnetic wave (karaniwang radio wave) na binabago (modulate) upang "magbuhat" ng impormasyon gaya ng tunog, video, o digital data sa hangin.
+   * Paliwanag: Kung ang boses ng DJ sa radyo ang pasahero, ang carrier wave (halimbawa, 90.7 MHz sa FM) ang bus na nagdadala nito mula sa radio station tower hanggang sa antenna ng radyo mo.
+ * Codec
+   * Definition: Software o hardware na nag-e-encode (compressor) at nagde-decode (uncompressor) ng digital audio o video stream (mula sa salitang COder-DECoder).
+   * Paliwanag: Ito ang dahilan kung bakit gumagana nang maayos ang mga .mp4 video, .mp3 music, at video call—pinapaliit nito ang video habang ipinapadala sa internet at binubuo ulit nang mabilis sa screen ng kausap mo.
+ * Conductivity
+   * Definition: Sukat kung gaano kadali o kahusay dumaloy ang kuryente o init sa isang materyal.
+   * Paliwanag: Ang mga metal tulad ng silver at copper ay may mataas na electrical conductivity (magandang wire). Ang purong tubig (distilled water) ay mababa ang conductivity, pero kapag nilagyan ng asin o mineral, tumataas agad ito.
+ * Cybernetics
+   * Definition: Agham na nag-aaral sa komunikasyon, kontrol, at feedback loops sa parehong mga makina (tulad ng robot at thermostat) at buhay na organismo (tulad ng utak at nervous system).
+   * Paliwanag: Halimbawa ng feedback loop: tinitingnan ng aircon ang temperatura ng kwarto; kapag malamig na, pinapatay nito ang compressor; kapag uminit ulit, binubuksan nito. Ganito rin gumagana ang automatic chicken feeder o thermostat.
+Society, History & Culture
+ * Cartography
+   * Definition: Ang sining, agham, at teknolohiya ng paggawa at pagguhit ng mga mapa.
+   * Paliwanag: Noong sinaunang panahon, iginuguhit ito nang mano-mano base sa mga tala ng manlalayag. Ngayon, gumagamit na ang mga cartographer ng satellites, GPS, at software tulad ng Google Maps.
+ * Chauvinism
+   * Definition: Sobra at bulag na pagpapakita ng pagmamahal o paniniwalang nakahihigit ang sariling bansa, grupo, o kasarian (male chauvinism) kumpara sa iba.
+   * Paliwanag: Hindi ito malusog na patriotism (pagmamahal sa bansa na may respeto sa iba); sa chauvinism, minamaliit na ang ibang bansa o grupo para lang itaas ang sarili.
+ * Civic Duty
+   * Definition: Ang mga moral o legal na responsibilidad ng bawat mamamayan para sa ikabubuti ng kanyang komunidad at bansa.
+   * Paliwanag: Halimbawa nito ang pagboto nang matalino tuwing eleksyon, pagbabayad ng tamang buwis, pagsunod sa batas trapiko, at pagtulong sa komunidad sa oras ng kalamidad.
+ * Colloquium
+   * Definition: Isang impormal o akademikong pagpupulong, seminar, o lecture kung saan nagpapalitan ng ideya ang mga eksperto, propesor, at estudyante tungkol sa isang espesyal na paksa.
+   * Paliwanag: Karaniwan itong ginagawa sa mga unibersidad para ibahagi ang mga bagong pananaliksik at makakuha ng feedback mula sa iba pang scholar.
+Economics & Law
+ * Compliance
+   * Definition: Ang pagsunod ng isang kompanya o indibidwal sa lahat ng nakatakdang batas, regulasyon, standard, at patakaran ng industriya o gobyerno.
+   * Paliwanag: Halimbawa, ang isang bangko ay may compliance team para siguraduhing sumusunod sila sa mga batas laban sa money laundering at data privacy upang hindi mamultahan o maipasara.
+ * Contingency Fund
+   * Definition: Perang sadyang itinabi bilang emergency buffer upang magamit lamang sa mga hindi inaasahang gastusin, sakuna, o krisis.
+   * Paliwanag: Sa personal na pananalapi, tinatawag itong emergency fund (halimbawa, 3–6 na buwang gastusin). Mahalaga ito para kapag bigla kang nagkasakit o nasiraan ng motor, hindi ka agad mababaon sa utang.
+
+Batch 10
+Science, Electronics & Computing
+ * Capillary Action
+   * Definition: Ang kakayahan ng isang likido na dumaloy at umakyat sa napakakitid na espasyo o tubo (laban sa gravity) nang walang tulong ng pump.
+   * Paliwanag: Ito ang dahilan kung bakit sumisipsip ng tubig ang tissue paper o mitsa ng lampara, at kung paano nakakakuha ng tubig ang mga dahon sa tuktok ng matataas na puno mula sa mga ugat sa ilalim ng lupa.
+ * Centimeter
+   * Definition: Yunit ng sukat ng haba sa metric system na katumbas ng 1/100 (isang-dandaang bahagi) ng isang metro o 10 millimeters.
+   * Paliwanag: Kung walang ruler sa tabi mo, ang lapad ng isang karaniwang kuko ng daliri o ng isang AAA battery ay humigit-kumulang 1 centimeter.
+ * Circuit Breaker
+   * Definition: Isang automatic electrical switch na idinisenyo upang protektahan ang circuit mula sa pinsala na dulot ng overload o short circuit.
+   * Paliwanag: Parang "tagapagbantay" ito ng kuryente sa bahay mo (nakalagay sa panel box). Kapag masyadong maraming appliance ang sabay-sabay na nakasaksak at uminit ang wire, kusang nagta-"trip" (pumapatay) ang breaker para maiwasan ang sunog—at pwede itong i-reset pagkatapos ayusin ang problema (di tulad ng fuse na kailangang palitan).
+ * Clock Cycle
+   * Definition: Ang pinakamaliit na yugto ng oras sa pagtakbo ng isang CPU o microcontroller—ang pagitan ng dalawang magkasunod na pulso ng internal clock nito.
+   * Paliwanag: Parang beat ng metronome sa musika. Bawat "tik" ng clock cycle, nakakagawa ang processor ng isang napakasimpleng hakbang (tulad ng paglipat ng data o pag-add ng dalawang numero).
+ * Combustible
+   * Definition: Katangian ng isang materyal na madaling mag-apoy o masunog kapag nadikit sa init, kislap, o apoy.
+   * Paliwanag: Halimbawa nito ang kahoy, papel, tuyong dahon, gasolina, at alkohol. Mahalagang malaman ito sa fire safety at pagtatabi ng mga kemikal sa bahay o workshop.
+ * Core Dump
+   * Definition: Sa computing, isang file na nagtatala ng eksaktong estado ng working memory (RAM) ng isang program sa sandaling ito ay mag-crash o huminto nang biglaan.
+   * Paliwanag: Parang "crime scene photo" ito para sa mga programmer—binubuksan nila ang core dump para malaman kung ano ang huling ginagawa ng software bago ito pumalya.
+Society, History & Culture
+ * Cavalcade
+   * Definition: Isang pormal na parada o mahabang hanay ng mga taong nakasakay sa kabayo, sasakyan, o karwahe na gumagalaw nang sabay-sabay.
+   * Paliwanag: Ginagamit ito madalas sa mga parada ng fiesta, kasal, o makasaysayang pagdiriwang.
+ * Clandestine
+   * Definition: Ginagawa nang palihim, tago, at lihis sa kaalaman ng iba—kadalasang dahil ilegal ito o may malaking panganib.
+   * Paliwanag: Halimbawa nito ang isang clandestine meeting ng mga rebelde o secret agent noong panahon ng digmaan.
+ * Covenant
+   * Definition: Isang seryoso, sagrado, at pormal na kasunduan o pangako sa pagitan ng dalawa o higit pang panig.
+   * Paliwanag: Madalas itong gamitin sa relihiyon (kasunduan ng Diyos at tao), batas sa lupa (mga patakaran na nakatali sa titulo ng lupa, tulad ng bawal magtayo ng pabrika sa residential subdivision), at utang sa bangko.
+ * Crucible
+   * Definition: Isang sisidlang gawa sa materyal na hindi natutunaw sa sobrang init (ginagamit sa pagtunaw ng metal); sa talinghaga, isang napakahirap na pagsubok na humuhubog sa tibay at karakter ng isang tao.
+   * Paliwanag: Kapag sinabing "dumaan siya sa crucible," ibig sabihin ay nalampasan niya ang matitinding problema na nagpalakas at nagpatalas sa kanya.
+Economics & Law
+ * Capital Expenditure (CapEx)
+   * Definition: Malaking perang ginagastos ng isang negosyo upang bumili, magtayo, o mag-upgrade ng pangmatagalang physical assets tulad ng gusali, makina, lupa, o server.
+   * Paliwanag: Iba ito sa OpEx (Operating Expenses) na pang-araw-araw na gastos tulad ng kuryente, sahod, at papel. Ang CapEx ay parang pagbili mo ng bagong delivery van, habang ang OpEx naman ay ang gasolina nito buwan-buwan.
+ * Class Action
+   * Definition: Uri ng kaso sa korte kung saan isang grupo ng maraming tao na may parehong reklamo ang sabay-sabay na nagsasampa ng demanda laban sa iisang kompanya o organisasyon.
+   * Paliwanag: Kapag libo-libong customer ang nalugi ng ₱500 lang bawat isa dahil sa sirang produkto o scam, hindi praktikal na magdemanda nang mag-isa. Sa class action lawsuit, nagsasama-sama sila bilang iisang malakas na panig para mas madaling mapanagot ang kompanya.
+
+Batch 11
+Science, Electronics & Computing
+ * Calibration Curve
+   * Definition: Isang graph na ginagamit sa laboratoryo at engineering upang ipakita ang ugnayan sa pagitan ng kilalang standard values at ng reading ng isang instrument o sensor.
+   * Paliwanag: Kapag nagko-code ka ng sensor (gaya ng gas o moisture sensor), nakakatulong ito para ma-convert mo nang tama ang raw na 0–1023 reading ng Arduino papunta sa totoong porsyento o temperatura.
+ * Cholesterol
+   * Definition: Isang malambot at waks na sangkap na kahawig ng taba na natural na ginagawa ng atay at nakukuha rin sa ilang pagkain mula sa hayop; mahalaga ito sa paggawa ng hormones at cell membranes.
+   * Paliwanag: Hindi lahat ng cholesterol ay masama. Ang HDL ay "good cholesterol" na naglilinis ng ugat, habang ang sobrang LDL ("bad cholesterol") ay maaaring magbara sa arteries at magdulot ng atake sa puso o stroke.
+ * Clotting (Coagulation)
+   * Definition: Ang proseso kung saan nagbabago ang dugo mula sa likido patungo sa isang malapot na gel o namuong kumpol (clot) upang ihinto ang pagdurugo kapag nasugatan.
+   * Paliwanag: Kung wala ang prosesong ito, kahit maliit na hiwa lang sa daliri ay hindi titigil sa pagdurugo. Pero delikado rin kapag namuo ang dugo sa loob ng ugat nang walang sugat (thrombosis).
+ * Closed-Loop System
+   * Definition: Sistema ng kontrol na gumagamit ng feedback mula sa isang sensor upang awtomatikong ayusin ang sarili at mapanatili ang gustong resulta.
+   * Paliwanag: Magandang halimbawa nito ang aircon na may thermostat o incubator ng itlog—kapag mainit na, bababaan nito ang heater; kapag lumamig, bubuksan ulit. Kabaligtaran ito ng open-loop (gaya ng simpleng electric fan timer na umiikot lang nang walang pakialam kung malamig na o hindi).
+ * Constant
+   * Definition: Sa matematika at programming, isang halaga (value) na hindi nagbabago habang tumatakbo ang isang equation o computer program.
+   * Paliwanag: Sa math, halimbawa nito ang Pi (π ≈ 3.14159). Sa Arduino/C++ code, gumagamit ka ng const int ledPin = 13; para hindi sinasadyang mabago ng program ang numerong 13.
+ * Cybersecurity
+   * Definition: Ang kasanayan at teknolohiya ng pagprotekta sa mga computer, server, cellphone, network, at personal na data mula sa digital attacks, virus, at pagnanakaw.
+   * Paliwanag: Mula sa simpleng paggamit ng two-factor authentication (2FA) at malalakas na password hanggang sa malalaking firewall ng bangko—lahat iyan ay bahagi ng cybersecurity.
+Society, History & Culture
+ * Calligraphy
+   * Definition: Ang tradisyonal na sining ng maganda, maayos, at malikhaing pagsulat gamit ang espesyal na panulat, brush, o tinta.
+   * Paliwanag: Napakahalaga nito hindi lang sa Western art, kundi pati sa kultura ng East Asia (China, Japan, Korea) at Islamic art kung saan ginagamit itong pangunahing dekorasyon sa mga gusali at banal na aklat.
+ * Chasm
+   * Definition: Isang napakalalim na bitak, siwang, o bangin sa lupa o bato; sa talinghaga, isang napakalaking agwat sa opinyon, kultura, o katayuan sa buhay.
+   * Paliwanag: Halimbawa: "May malaking chasm sa pagitan ng mayayaman at mahihirap"—ibig sabihin ay napakalayo ng pagitan ng kanilang pamumuhay o pananaw.
+ * Cold War
+   * Definition: Ang yugto ng matinding tensyong pampulitika at militar (1947–1991) sa pagitan ng United States at Soviet Union at ng kanilang mga kaalyado.
+   * Paliwanag: Tinawag itong "Cold" (malamig) dahil hindi sila direktang nagbarilan sa isang malaking digmaan—sa halip, naglaban sila sa arms race (nuclear weapons), space race (pagpunta sa buwan), espiyahan, at impluwensya sa ibang bansa.
+ * Colloquy
+   * Definition: Isang pormal na pag-uusap, diyalogo, o palitan ng opinyon—madalas sa politika, akademya, o korte.
+   * Paliwanag: Hindi ito simpleng tsismisan; pormal at may layuning pag-usapan ang isang seryosong isyu o desisyon.
+Economics & Law
+ * Capital Market
+   * Definition: Sistema ng pamilihan sa pananalapi kung saan nagtatagpo ang mga gustong mag-invest ng pera at ang mga kompanya o gobyerno na gustong makalikom ng pangmatagalang pondo (gaya ng stock market at bond market).
+   * Paliwanag: Dito pumapasok ang mga nagbebenta ng stocks at bonds para makapagtayo ng bagong pabrika, mall, o proyekto nang hindi lang umaasa sa bank loan.
+ * Creditor
+   * Definition: Isang tao, bangko, o kompanya na nagpautang ng pera o nagbigay ng serbisyo sa iba at may karapatang singilin ito sa takdang oras.
+   * Paliwanag: Kabaligtaran ito ng debtor (ang umutang). Kapag kumuha ka ng loan sa bangko para sa motor, ikaw ang debtor at ang bangko naman ang creditor.
+
+Batch 12
+Science, Electronics & Computing
+ * Capacitance
+   * Definition: Ang kakayahan ng isang component (lalo na ng capacitor) na mag-imbak ng electrical charge sa bawat unit ng boltahe, na sinusukat sa Farads (F) (madalas µF, nF, o pF).
+   * Paliwanag: Parang laki ng timba: mas mataas ang capacitance (halimbawa, 1000 µF kumpara sa 10 µF), mas maraming electrical charge ang kayang ipunin nito para gawing steady ang kuryente sa circuit.
+ * Chain Reaction
+   * Definition: Sunod-sunod na mga pangyayari o kemikal/nuclear reaction kung saan ang resulta ng isang hakbang ang direktang nagpapasimula ng susunod na hakbang.
+   * Paliwanag: Parang paghilera ng mga domino: itutumba mo lang ang pinakauna, at kusang matutumba ang susunod hanggang sa huli. Nangyayari ito sa nuclear power plants, sa pagsabog ng atomic bomb, o kahit sa simpleng tsismis at traffic.
+ * Command Injection
+   * Definition: Uri ng cybersecurity attack kung saan nagpapasok ang hacker ng mapanganib na system command sa loob ng input field ng isang app o website upang makontrol ang server.
+   * Paliwanag: Halimbawa, kung humihingi ng IP address ang isang web page at hindi nito nililinis (sanitize) ang input, pwedeng magdagdag ang hacker ng command para basahin o burahin ang mga sikretong file sa loob ng computer.
+ * Contour Line
+   * Definition: Sa mapa (topographic map), ang kurbadong linya na nagdudugtong sa lahat ng puntong may parehong taas (elevation) mula sa sea level.
+   * Paliwanag: Ginagamit ito ng mga hiker, engineer, at arkitekto para makita sa patag na papel kung saan matarik ang bundok (magkakalapit ang linya) at kung saan patag ang lupa (magkakalayo ang linya).
+ * Core (Planetary Core)
+   * Definition: Ang pinakagitna at pinakamainit na layer ng isang planeta (tulad ng Earth), na binubuo ng napakasiksik na metal—pangunahin ang iron at nickel.
+   * Paliwanag: May dalawang bahagi ang core ng Earth: ang liquid outer core (na umiikot at gumagawa ng magnetic field na nagpoprotekta sa atin mula sa radiation ng araw) at ang solid inner core na parang mainit na bolang bakal.
+ * Cron Job
+   * Definition: Sa Linux at server administration, isang naka-iskedyul na utos o script na awtomatikong tumatakbo sa eksaktong oras, araw, o linggo nang walang taong pumipindot.
+   * Paliwanag: Parang "alarm clock" ng server—halimbawa, pwede mo itong i-set para mag-backup ng database tuwing alas-3 ng madaling araw o maglinis ng lumang files tuwing Linggo.
+Society, History & Culture
+ * Cairn
+   * Definition: Isang gawa-ng-taong bunton o salansan ng mga bato na ginagamit bilang landmark sa trail, palatandaan ng tuktok ng bundok, o sinaunang monumento.
+   * Paliwanag: Makikita ito ng mga mountain climber para hindi sila maligaw sa daan—kung minsan ay ginagawa rin itong memorial para parangalan ang isang mahalagang pangyayari.
+ * Clemency
+   * Definition: Awa, pagpapatawad, o pagbawas ng parusa na ibinibigay ng isang pinuno (tulad ng Presidente o Gobernador) sa isang nahatulang kriminal.
+   * Paliwanag: Kabilang dito ang pardon (pagpapalaya/pagpawalang-bisa sa parusa) at commutation (pagpapababa ng sentensya, halimbawa mula life imprisonment papuntang 20 taon).
+ * Conscript
+   * Definition: Isang sibilyan na sapilitan o legal na ipinatawag ng gobyerno upang pumasok at magsilbi sa hukbong sandatahan (mandatory military service).
+   * Paliwanag: Sikat ito sa mga bansang tulad ng South Korea, kung saan kailangang magsilbi sa militar ng mga kalalakihan sa loob ng halos dalawang taon kahit sikat na artista o atleta pa sila.
+ * Cryptid
+   * Definition: Isang nilalang o hayop na pinaniniwalaan sa mga alamat, kuwentong-bayan, o sighting pero walang matibay na siyentipikong ebidensya na talagang umiiral ito.
+   * Paliwanag: Kilalang halimbawa nito ang Bigfoot, Loch Ness Monster, at Chupacabra—at sa ating sariling folklore, ang kapre o tikbalang.
+Economics & Law
+ * Cashier's Check
+   * Definition: Isang espesyal na tseke na garantisado ng mismong bangko (hindi lang ng personal na account ng nagbabayad) dahil kinuha na agad ng bangko ang pondo mula sa account mo nang gawin ito.
+   * Paliwanag: Mas ligtas ito para sa malalaking transaksyon tulad ng pagbili ng bahay o kotse dahil hindi ito "tatalbog" (bounced check).
+ * Conveyance
+   * Definition: Sa batas sa ari-arian (real estate law), ang pormal at legal na paglilipat ng pagmamay-ari ng lupa o gusali mula sa isang tao papunta sa isa pa.
+   * Paliwanag: Hindi sapat ang abutan lang ng pera at susi—kailangan ng nakasulat na dokumento tulad ng Deed of Sale at pagrehistro ng bagong titulo para maging opisyal ang conveyance.
+
+Batch 13
+Science, Electronics & Computing
+ * Centrifugal Pump
+   * Definition: Uri ng pump ng tubig o likido na gumagamit ng mabilis na umiikot na elisi (impeller) upang itulak ang likido palabas sa pamamagitan ng puwersa ng pag-ikot.
+   * Paliwanag: Ito ang pinakakaraniwang water pump sa bahay, irigasyon, at mga factory. Hinihigop nito ang tubig sa gitna at ibinubuga palabas sa gilid nang malakas at tuloy-tuloy.
+ * Chromatography
+   * Definition: Teknika sa chemistry lab na ginagamit upang paghiwalayin ang iba't ibang sangkap na magkahalo sa isang likido o gas.
+   * Paliwanag: Pwede mo itong subukan sa bahay gamit ang tissue paper at itim na pentel pen: kapag binasa mo ang ilalim ng papel, aakyat ang tubig at makikita mong ang "itim" na tinta ay hiwa-hiwalay palang binubuo ng asul, pula, at dilaw na kulay.
+ * Clock Drift
+   * Definition: Ang mabagal at unti-unting paglihis ng oras ng isang digital clock o microcontroller kumpara sa totoong eksaktong oras.
+   * Paliwanag: Kahit ang mga murang quartz crystal sa relo o Arduino ay naaapektuhan ng init at lamig—kaya maaaring maging maaga o mahuli ito ng ilang segundo bawat araw. Ito ang dahilan kung bakit kumokonekta ang phone natin sa NTP server sa internet para laging tama ang oras.
+ * Concatenation
+   * Definition: Sa programming, ang proseso ng pagdudugtong ng dalawa o higit pang strings (text) nang sunod-sunod upang maging iisang salita o pangungusap.
+   * Paliwanag: Halimbawa, kung idudugtong mo ang "Magandang " + "Araw", ang resulta ng concatenation ay "Magandang Araw".
+ * Containment
+   * Definition: Ang pagpigil sa pagkalat ng isang nakakapinsalang bagay—tulad ng nakakahawang sakit, apoy, radiation, o digital virus—sa loob ng isang limitadong lugar.
+   * Paliwanag: Noong pandemya, ang quarantine at lockdown ay mga hakbang ng containment. Sa kasaysayan naman (Cold War), ito ang naging estratehiya ng US para pigilan ang paglawak ng impluwensyang komunista.
+ * Crystal Oscillator
+   * Definition: Elektronikong component na gumagamit ng mechanical vibration ng maliit na pirasong quartz crystal upang lumikha ng napaka-eksakto at steady na electrical signal (frequency).
+   * Paliwanag: Ito ang "tibok ng puso" ng mga wristwatch, computer motherboard, radyo, at Arduino board—tinitiyak nito na eksakto ang bawat segundo at bawat pulso ng data.
+Society, History & Culture
+ * Cabal
+   * Definition: Maliit, lihim, at kadalasang makapangyarihang grupo ng mga tao na nagtutulungan sa tago upang isulong ang sarili nilang interes o plano sa politika.
+   * Paliwanag: Madalas itong iniuugnay sa mga sabwatan o lihim na pagpupulong sa likod ng isang gobyerno o organisasyon.
+ * Caucus
+   * Definition: Pulong ng mga miyembro ng iisang partido politikal o grupo upang pumili ng kandidato, bumuo ng estratehiya, o magkaisa sa kanilang boto.
+   * Paliwanag: Sa Kongreso o Senado, kapag sinabing nagkaroon ng caucus, ibig sabihin ay nag-usap muna nang sarilinan ang mga mambabatas bago ang pormal na botohan sa session hall.
+ * Coup de Grâce
+   * Definition: Pariralang Pranses na nangangahulugang "blow of mercy"—ang panghuli at mapagpasyang tira na tuluyang tumatapos sa paghihirap ng isang malubhang sugatan o nagpapabagsak sa kalaban.
+   * Paliwanag: Sa sports o negosyo, ginagamit ito para ilarawan ang huling malakas na galaw na tuluyang nagsisiguro sa panalo (tulad ng game-winning buzzer beater o knockout punch).
+ * Cuneiform
+   * Definition: Isa sa mga pinakaunang kilalang sistema ng pagsulat sa kasaysayan ng tao, na nilikha ng mga sinaunang Sumerian sa Mesopotamia (Iraq) mahigit 5,000 taon na ang nakalipas.
+   * Paliwanag: Gumagamit sila ng matulis na tangkay (stylus) para idiin ang mga hugis-sinsil (wedge-shaped) na marka sa malambot na luwad (clay tablets) bago ito patuyuin sa araw.
+Economics & Law
+ * Co-signer
+   * Definition: Isang tao na pumipirma kasama ng pangunahing umuutang sa isang loan o kontrata at nangangakong magbabayad kung sakaling hindi makabayad ang pangunahing umutang.
+   * Paliwanag: Malaking responsibilidad ito—kung pumirma ka bilang co-signer sa utang ng kaibigan at bigla siyang nawala, ikaw ang legal na hahabulin at sisingilin ng bangko.
+ * Consumerism
+   * Definition: Ang panlipunan at pang-ekonomiyang ugali kung saan hinihikayat ang mga tao na patuloy na bumili nang bumili ng mga bagong produkto at serbisyo nang higit sa tunay nilang pangangailangan.
+   * Paliwanag: Ito ang nagpapabilis ng takbo ng ekonomiya dahil maraming benta at trabaho, pero may negatibong epekto rin ito tulad ng pagdami ng basura, utang, at pagkaubos ng likas na yaman.
+
+Batch 14
+Science, Electronics & Computing
+ * Carbon Nanotube
+   * Definition: Napakanipis at hugis-tubong estruktura na gawa sa mga purong carbon atoms (kasinliit ng ilang nanometer ang lapad) na sobrang tibay at magandang conductor ng kuryente at init.
+   * Paliwanag: Kahit libo-libong beses na mas manipis kaysa sa buhok ng tao, mas matibay pa ito kaysa sa bakal at napakagaan. Pinag-aaralan itong gamitin sa mga susunod na henerasyon ng baterya, microchips, at spacecraft.
+ * Centripetal Acceleration
+   * Definition: Ang acceleration (pagbabago ng bilis o direksyon) na nararanasan ng isang bagay habang umiikot ito sa bilog na landas, na laging nakaturo papasok sa gitna.
+   * Paliwanag: Kahit constant ang speed mo sa roundabout (rotunda) sa kotse, nagkakaroon ka pa rin ng centripetal acceleration dahil patuloy na nagbabago ang direksyon mo bawat segundo.
+ * Clone (Computing)
+   * Definition: Eksaktong kopya ng isang software, website, operating system, o buong hard drive (pati settings at files).
+   * Paliwanag: Kapag nag-upgrade ka mula sa lumang hard drive papuntang bagong SSD, ginagawa mo ang disk cloning para eksaktong pareho ang Windows at files mo nang hindi na kailangan mag-install ulit. Sa Arduino naman, tinatawag na clone board ang legal na kopya ng open-source na disenyo.
+ * Cold Boot
+   * Definition: Ang proseso ng pagbubukas ng computer o device mula sa estado na ganap na nakapatay (zero power) kumpara sa simpleng pag-restart (warm boot).
+   * Paliwanag: Nakakatulong ang cold boot (patayin nang 10–30 segundo bago buksan ulit) para ma-clear nang tuluyan ang RAM at iba pang memory capacitor kapag naglo-loko ang router, PC, o cellphone.
+ * Concave Lens
+   * Definition: Lens na manipis sa gitna at makapal sa gilid na nagpapahiwalay o nagpapakalat (diverge) sa sinag ng liwanag na dumadaan dito.
+   * Paliwanag: Ito ang gamit sa salamin ng mga taong nearsighted (malabo ang tingin sa malayo)—tinutulungan nito ang mata na itama ang pagpokus ng imahe sa retina para luminaw ang malalayong bagay.
+ * Convex Lens
+   * Definition: Lens na makapal sa gitna at manipis sa gilid na nagtitipon (converge) sa sinag ng liwanag patungo sa iisang focal point.
+   * Paliwanag: Halimbawa nito ang magnifying glass at camera lens. Ginagamit ito sa salamin ng mga farsighted (malabo sa malapit) at pwede pa ngang makasunog ng papel kapag nakatutok sa sikat ng araw.
+Society, History & Culture
+ * Censor
+   * Definition: Ang opisyal na tao o ahensya na sumusuri sa mga libro, pelikula, balita, o laro upang alisin o ipagbawal ang mga bahaging itinuturing na hindi angkop o bawal.
+   * Paliwanag: Sa Pilipinas, halimbawa ng ahensyang sumusuri sa edad na angkop para sa pelikula at TV ang MTRCB (bagaman iba ang classification sa mahigpit na censorship).
+ * Chutzpah
+   * Definition: Salitang Yiddish na nangangahulugang matinding lakas ng loob, kapal ng mukha, o audacity—maaaring negatibo (kapal ng mukha) o positibo (nakakahangang tapang).
+   * Paliwanag: Halimbawa, ang isang bagong graduate na may kumpiyansang direktang humingi ng interview sa CEO ng pinakamalaking kompanya—iyon ay chutzpah.
+ * Circumstantial Evidence
+   * Definition: Ebidensya sa korte na hindi direktang nagpapatunay ng isang krimen, kundi nagmumungkahi lang ng kongklusyon kapag pinagsama-sama ang iba pang detalye.
+   * Paliwanag: Kung may CCTV na nakita ang taong bumaril, iyon ay direct evidence. Kung wala, pero nakita ang bakas ng sapatos niya sa labas, may pulbura sa kamay niya, at motibo—mga circumstantial evidence iyon na pwedeng maging sapat kung buo ang kuwento.
+ * Cult of Personality
+   * Definition: Sitwasyon kung saan ginagamit ng isang pinuno ang propaganda, media, at sining upang buuin ang imahe ng sarili bilang isang "perpekto," makapangyarihan, o halos diyos na dapat sambahin ng taumbayan.
+   * Paliwanag: Madalas itong makita sa mga diktadurya kung saan puno ng malalaking poster, rebulto, at papuri sa pinuno ang buong bansa habang ipinagbabawal ang anumang kritisismo.
+Economics & Law
+ * Cash Reserve Ratio
+   * Definition: Ang minimum na porsyento ng kabuuang deposito ng mga customer na kailangang itabi ng isang bangko bilang cash o deposito sa central bank at hindi pwedeng ipautang.
+   * Paliwanag: Ito ang safety net ng sistema ng bangko—tinitiyak nito na may sapat na cash ang bangko kapag may gustong mag-withdraw ng pera sa araw-araw.
+ * Collateral Damage
+   * Definition: Hindi sinasadyang pinsala o pagkawala ng buhay/ari-arian ng mga inosenteng sibilyan o bagay na nangyari sa paligid ng isang operasyong militar o malaking hakbang.
+   * Paliwanag: Ginagamit na rin ito sa opisina at buhay—halimbawa, kapag may dalawang manager na nag-away at pati ang mga inosenteng empleyado sa gitna ay naapektuhan, sila ang collateral damage.
+
+Batch 15
+Science, Electronics & Computing
+ * Capacitive Touchscreen
+   * Definition: Uri ng touchscreen na nakakaramdam ng pindot gamit ang natural na electrical charge ng katawan o daliri ng tao.
+   * Paliwanag: Ito ang gamit ng halos lahat ng modernong smartphone at tablet—kaya sobrang responsive at nakakabasa ng multi-touch (pinch to zoom), pero hindi gumagana kapag may suot kang makapal na gloves o kapag plastic ballpen ang ipinandutdot mo.
+ * Centrifuge
+   * Definition: Makina na nagpapaikot ng mga lalagyan sa napakabilis na takbo upang paghiwalayin ang mabibigat at magagaang bahagi ng isang likido o gas.
+   * Paliwanag: Ginagamit ito sa ospital para sa blood tests, sa industriya ng pagkain para ihiwalay ang cream sa gatas, at sa nuclear energy para magpino ng uranium.
+ * Coefficient
+   * Definition: Isang numero o constant na minu-multiply sa isang variable sa loob ng equation o formula sa matematika at physics.
+   * Paliwanag: Halimbawa, sa algebraic expression na 5x + 3, ang numerong 5 ang coefficient ng x. Sa physics naman, ginagamit ang coefficient of friction para sukatin kung gaano kadulas o kagaspang ang isang sahig.
+ * Combustion Engine
+   * Definition: Uri ng makina na gumagawa ng mekanikal na galaw sa pamamagitan ng pagsunog ng panggatong (fuel, tulad ng gasolina o diesel) sa loob ng isang cylinder.
+   * Paliwanag: Ang pagsabog ng gas sa loob ang nagtutulak sa piston, na siyang nagpapaikot sa crankshaft at sa mga gulong ng kotse, motor, o generator.
+ * Context Switching
+   * Definition: Sa operating systems, ang proseso ng pag-save ng estado ng isang kasalukuyang task at pag-load ng estado ng ibang task upang makapag-multitask ang iisang CPU core.
+   * Paliwanag: Parang nagbabasa ka ng isang libro, nilagyan mo ng bookmark bago sagutin ang text sa phone, at binalikan ulit ang binabasa mo. Kapag sobrang dami ng sabay-sabay na app, nagiging mabagal ang PC dahil puro context switching na lang ang ginagawa ng CPU.
+ * Cryogenics
+   * Definition: Sangay ng physics at engineering na nag-aaral sa paggawa at pag-uugali ng mga materyales sa napakababang temperatura (karaniwang mas mababa sa -150 °C).
+   * Paliwanag: Ginagamit ito sa liquid nitrogen (na ginagamit sa pagpreserba ng blood samples at cells), MRI machines (para palamigin ang superconductors), at rocket fuel (liquid oxygen at hydrogen).
+Society, History & Culture
+ * Canonization
+   * Definition: Sa Simbahang Katolika, ang pormal na proseso at deklarasyon na ang isang yumaong tao ay opisyal nang kinikilala bilang isang Santo (Saint).
+   * Paliwanag: Bago i-canonize ang isang tao (tulad nina San Lorenzo Ruiz at San Pedro Calungsod), dumadaan muna ito sa mahabang imbestigasyon ng buhay nila at pagpapatunay ng mga himala sa Vatican.
+ * Celestial
+   * Definition: Tumutukoy sa kalangitan, kalawakan, o mga bagay na matatagpuan sa labas ng Earth (tulad ng araw, buwan, planeta, at bituin).
+   * Paliwanag: Halimbawa, tinatawag na celestial bodies ang lahat ng natural na bagay sa kalawakan; ginagamit din ito sa celestial navigation (paggamit ng posisyon ng mga bituin para mahanap ang direksyon sa dagat).
+ * Civil Disobedience
+   * Definition: Ang aktibo at mapayapang pagtanggi na sumunod sa isang partikular na batas o utos ng gobyerno bilang protesta sa inaakalang kawalan ng hustisya.
+   * Paliwanag: Hindi ito marahas na rebelyon—ginawa itong sikat nina Mahatma Gandhi (sa India) at Martin Luther King Jr. (sa US) gamit ang mga mapayapang martsa at sit-in para magbago ang mga hindi patas na batas.
+ * Cognitive Dissonance
+   * Definition: Ang sikolohikal na pagkabahala o hindi komportableng pakiramdam kapag ang isang tao ay may hawak na dalawang magkasalungat na paniniwala, o kapag ang kilos niya ay taliwas sa paniniwala niya.
+   * Paliwanag: Halimbawa, alam mong nakakasama sa kalusugan ang paninigarilyo pero naninigarilyo ka pa rin. Para mawala ang discomfort, minsan ay kinukumbinsi ng utak mo ang sarili na "Okay lang, pampakalma naman ng stress" o "Hindi naman lahat nagkakasakit."
+Economics & Law
+ * Clearance
+   * Definition: Opisyal na pahintulot o sertipikasyon na nagpapatunay na wala nang utang, pending na kaso, o balakid ang isang tao (gaya ng NBI/Barangay/Employee clearance); sa retail, pagbebenta ng lumang stock sa murang presyo.
+   * Paliwanag: Kapag lumilipat ka ng trabaho o umaalis ng eskwelahan, kailangan mo ng clearance para mapatunayang naisauli mo lahat ng gamit at wala kang naiwang bayarin.
+ * Conglomerate
+   * Definition: Isang dambuhalang korporasyon na nagmamay-ari ng maraming maliliit na kompanya na nasa magkakaibang industriya (halimbawa: bangko, mall, airline, at telecommunication).
+   * Paliwanag: Sa Pilipinas, magandang halimbawa ng conglomerate ang Ayala Corporation, SM Investments, at San Miguel Corporation—magandang estratehiya ito para kahit humina ang isang negosyo (tulad ng tourism), malakas pa rin ang kita sa iba (tulad ng food at power).
+
+Batch 16
+Science, Electronics & Computing
+ * Carbon Dioxide (CO₂)
+   * Definition: Walang-kulay at walang-amoy na gas na binubuo ng isang carbon atom at dalawang oxygen atoms, na natural na ibinubuga ng tao at hayop kapag humihinga at sinisipsip ng mga halaman sa photosynthesis.
+   * Paliwanag: Mahalaga ito sa kalikasan dahil ito ang nagpapanatiling mainit ang Earth—pero kapag sobra na ang CO₂ mula sa usok ng sasakyan, pabrika, at pagsunog ng coal, nagiging greenhouse gas ito na nagdudulot ng global warming.
+ * Circuit Diagram (Schematic)
+   * Definition: Isang simpleng guhit na gumagamit ng mga standard symbols (tulad ng zigzag para sa resistor at tatsulok para sa diode) upang ipakita kung paano nakakonekta ang mga component sa isang electronic circuit.
+   * Paliwanag: Ito ang "blueprint" o "mapa" ng mga engineer at nag-aaral ng Arduino—kahit iba't ibang wika pa ang gamit sa ibang bansa, maiintindihan ng lahat kung paano buuin ang circuit basta marunong magbasa ng schematic.
+ * Clipboard
+   * Definition: Espesyal at pansamantalang bahagi ng memory (RAM) sa computer o smartphone na nagtatago ng huling text, file, o larawan na kinopya mo (Copy o Cut) upang mailipat sa ibang lugar (Paste).
+   * Paliwanag: Tuwing nagko-copy ka ng bagong text, napapalitan ang dating laman ng clipboard—kaya mawawala rin ito kapag ni-restart mo ang device (maliban kung may naka-enable na clipboard history).
+ * Common Ground
+   * Definition: Sa electronics, ang parehong reference point (0 volts / GND) kung saan nakakonekta ang negative terminal ng lahat ng power supply at component sa isang circuit.
+   * Paliwanag: Isang napakahalagang rule sa Arduino: kung gumagamit ka ng hiwalay na 12V battery para sa motor at 5V USB para sa Arduino, kailangan mong pagdugtungin ang GND ng dalawa (common ground) para magkaintindihan ang mga control signal nila.
+ * Coriolis Force
+   * Definition: Ang apparent (tila) puwersang kumikilos sa isang bagay na gumagalaw sa loob ng isang umiikot na sistema (tulad ng Earth), kaya lumilihis ito sa tuwid na linya.
+   * Paliwanag: Maliban sa pagpapaikot ng mga bagyo (typhoons), pinag-aaralan din ito sa malalayong byahe ng eroplano at long-range artillery (sniper shots na higit 1 km ang layo) para hindi sumablay sa target.
+ * Cut-off Frequency
+   * Definition: Sa electronics at audio, ang eksaktong frequency kung saan nagsisimulang humina o harangin ng isang filter (tulad ng low-pass o high-pass filter) ang signal.
+   * Paliwanag: Halimbawa, sa isang subwoofer, may low-pass filter ito na may cut-off frequency na mga 100 Hz—lahat ng mas mababa (bass/lagabog) ay pinapapasok, at ang mas mataas (boses/treble) ay hinaharangan.
+Society, History & Culture
+ * Capital Punishment
+   * Definition: Ang legal na pagpataw ng parusang kamatayan (death penalty) ng estado sa isang taong napatunayang nagkasala ng pinakamabibigat na krimen.
+   * Paliwanag: Isa ito sa pinakamatagal na debate sa batas at etika: may mga nagsasabing katarungan at panakot ito sa krimen, habang ang iba naman ay tumututol dahil sa panganib na mapatay ang isang inosenteng tao na nagkamaling mahatulan.
+ * Chaperone
+   * Definition: Isang mas nakatatanda o tagapagbantay na sumasama sa mga kabataan o isang grupo sa isang pagtitipon, field trip, o date upang matiyak ang kaligtasan at tamang asal.
+   * Paliwanag: Noong sinaunang panahon sa Pilipinas, sikat ang tradisyon ng pagkakaroon ng tsaperon (kapatid o tiyahin) kapag nanliligaw o lumalabas ang isang dalaga at binata.
+ * Colonial Mentality
+   * Definition: Ang pananaw o pakiramdam ng isang pangkat na dating sinakop na mas maganda, mas mataas, o mas sosyal ang kultura, produkto, at hitsura ng mga dayuhan kaysa sa sarili nilang bansa.
+   * Paliwanag: Makikita ito sa pagtangkilik lamang sa imported na brand dahil "mas maganda raw," o pagiging mas mapanghusga sa sariling kulay ng balat at lokal na sining.
+ * Crescendo
+   * Definition: Sa musika, ang unti-unting paglakas ng tunog mula mahina patungo sa malakas; sa kuwento o buhay, ang unti-unting pagtindi ng tensyon o kasabikan.
+   * Paliwanag: Kabaligtaran ito ng decrescendo (unti-unting paghina). Parang chorus ng kanta na palakas nang palakas bago ang pinakamatinding bagsak (drop o climax).
+Economics & Law
+ * Cashless Society
+   * Definition: Isang sistema ng ekonomiya kung saan ang karamihan o halos lahat ng transaksyon ay ginagawa nang digital (GCash, Maya, credit/debit cards, QR code) sa halip na papel na pera at barya.
+   * Paliwanag: Mabilis at maginhawa ito at nakakabawas sa paggamit ng papel, pero nangangailangan ito ng maaasahang internet, kuryente, at proteksyon laban sa cyber scams.
+ * Clawback
+   * Definition: Legal na probisyon sa kontrata kung saan binabawi ng kompanya o gobyerno ang pera, bonus, o komisyon na naibigay na sa isang tao dahil sa pagkakamali, pandaraya, o hindi natupad na kondisyon.
+   * Paliwanag: Halimbawa, kung nakatanggap ng malaking bonus ang isang executive pero natuklasang dinaya pala niya ang sales report ng kompanya, may karapatan ang kompanya na ipatupad ang clawback at bawiin ang pera.
+
+Batch 17
+Science, Electronics & Computing
+ * Capillarity
+   * Definition: Ang kakayahan ng isang likido na umakyat o bumaba sa napakakitid na tubo o pagitan ng mga hibla dahil sa balanse ng adhesion at cohesion (katulad ng capillary action).
+   * Paliwanag: Ito ang dahilan kung bakit kahit ibabad mo lang ang dulo ng tuwalya sa balde, unti-unting mababasa ang mas mataas na bahagi nito kahit hindi nakalubog sa tubig.
+ * Cardiology
+   * Definition: Sangay ng medisina na nakatuon sa pag-aaral, pagsusuri, at paggamot sa mga sakit at karamdaman ng puso at mga ugat (cardiovascular system).
+   * Paliwanag: Kapag nakakaramdam ng pananakit ng dibdib, mataas na presyon ng dugo (hypertension), o hindi regular na tibok ng puso (arrhythmia), isang cardiologist ang eksperto na kinokonsulta.
+ * Carrier Signal
+   * Definition: Sa telecommunications, isang steady na electrical o electromagnetic signal na ginagamit upang magdala ng boses, video, o data sa pamamagitan ng pagbabago ng amplitude, frequency, o phase nito (modulation).
+   * Paliwanag: Ito ang "sasakyan" ng impormasyon sa mga Wi-Fi router, radio station, at cell tower—kung walang carrier signal, hindi makakalipad nang malayo ang boses o internet data sa hangin.
+ * Closed Source (Proprietary Software)
+   * Definition: Software kung saan ang orihinal na source code ay nakatago at mahigpit na pagmamay-ari ng isang kompanya, kaya hindi ito pwedeng baguhin o kopyahin nang malaya ng publiko.
+   * Paliwanag: Kabaligtaran ito ng open source (tulad ng Linux at Arduino). Halimbawa ng closed source ang Microsoft Windows, Adobe Photoshop, at iOS—ginagamit mo lang ang app, pero hindi mo pwedeng silipin o baguhin ang code sa loob.
+ * Contactor
+   * Definition: Isang heavy-duty na electrically controlled switch (katulad ng relay) na sadyang ginawa upang magbukas at magsara ng napakalakas na kuryente (tulad ng aircon, water pump, o industrial motor).
+   * Paliwanag: Kung ang maliit na relay module ay para sa maliliit na bumbilya o Arduino load, ang contactor naman ang gamit sa malalaking motor at gusali dahil kaya nitong tiisin ang kislap (arcing) at mataas na amperes nang hindi nasusunog.
+ * Coulomb
+   * Definition: Ang standard na yunit ng sukat para sa electrical charge sa physics (sinisimbolo ng letrang C).
+   * Paliwanag: Ang 1 Ampere na kuryente ay katumbas lang ng 1 Coulomb ng electrical charge na dumadaan sa isang wire bawat segundo.
+Society, History & Culture
+ * Cabalistic
+   * Definition: May kinalaman sa Kabbalah (sinaunang mistikong tradisyon ng Judaism), o sa mas malawak na gamit ay isang bagay na misteryoso, mahiwaga, o mahirap unawain ng karaniwang tao.
+   * Paliwanag: Ginagamit ito kung minsan para ilarawan ang mga lihim na simbolo, ritwal, o napakateknikal na salita na parang sikreto lang ng iilang eksperto.
+ * Cathedral
+   * Definition: Ang pangunahing simbahan ng isang diocese (rehiyon ng simbahan) na kinaroroonan ng opisyal na upuan (cathedra) ng isang Obispo (Bishop).
+   * Paliwanag: Hindi lahat ng malaking simbahan ay cathedral. Kahit gaano kaliit o kalaki ang gusali, nagiging cathedral lang ito kung iyon ang pangunahing simbahan at tanggapan ng obispo sa lugar (tulad ng Manila Cathedral o Malolos Cathedral).
+ * Chauvinist
+   * Definition: Isang taong may sobrang bulag na pagmamalaki sa sariling grupo, bansa, o kasarian at minamaliit ang iba.
+   * Paliwanag: Madalas itong marinig bilang male chauvinist—isang lalaking naniniwalang mas nakahihigit ang kalalakihan kaysa sa kababaihan.
+ * Culinary Heritage
+   * Definition: Ang tradisyonal na mga pagkain, recipe, sangkap, at paraan ng pagluluto na ipinapasa mula sa isang henerasyon patungo sa susunod sa isang lugar o kultura.
+   * Paliwanag: Sa Pilipinas, halimbawa ng ating culinary heritage ang paggawa ng adobo, sinigang, lechon, bagoong, at ang mga kakanin na nagpapakita ng ating kasaysayan at lokal na pananim.
+Economics & Law
+ * Crony Capitalism
+   * Definition: Isang baluktot na uri ng kapitalismo kung saan ang tagumpay sa negosyo ay hindi nakasalalay sa patas na kompetisyon, kundi sa malapit na ugnayan at pabor sa mga makapangyarihang politiko o opisyal ng gobyerno.
+   * Paliwanag: Halimbawa, kapag laging nananalo sa malalaking kontrata ng gobyerno ang iisang kompanya dahil kaibigan o kamag-anak ng pinuno ang may-ari—ito ang tinatawag na crony capitalism.
+ * Custody
+   * Definition: Legal na karapatan at responsibilidad na alagaan, protektahan, at bantayan ang isang tao (lalo na ang bata sa kaso ng hiwalayan ng magulang) o ang isang bagay/ebidensya.
+   * Paliwanag: Ginagamit din ito sa police custody (kapag nasa pangangalaga o kulungan na ng pulisya ang isang suspek) at chain of custody (ang maingat na listahan kung sino ang humawak sa ebidensya ng krimen para hindi ito mapalitan o madaya).
+
+Batch 18
+Science, Electronics & Computing
+ * Capillary Tube
+   * Definition: Isang napakanipis at manipis na tubo (gawa sa salamin, plastic, o tanso) na ginagamit sa laboratoryo at refrigeration upang kontrolin ang daloy ng likido o refrigerant.
+   * Paliwanag: Sa loob ng refrigerator at aircon, ito ang manipis na tansong tubo na nagpapababa ng pressure ng freon/refrigerant bago ito pumasok sa evaporator para lumamig nang husto.
+ * Central Tendency
+   * Definition: Sa statistics, isang iisang numero na kumakatawan sa "gitna" o karaniwang halaga ng isang dataset—kabilang ang Mean (average), Median (pinakagitna), at Mode (pinakamadalas lumabas).
+   * Paliwanag: Kapag sinuri mo ang sahod o marka ng isang klase, ipinapakita ng central tendency ang pangkalahatang takbo nito imbes na tingnan nang isa-isa ang libo-libong numero.
+ * Chassis
+   * Definition: Ang pangunahing frame, kalansay, o metal na estruktura ng isang sasakyan, makina, PC, o electronic device kung saan nakakabit ang lahat ng ibang bahagi.
+   * Paliwanag: Sa kotse, sa chassis nakakabit ang makina, gulong, at upuan. Sa mga robot o Arduino car, ito ang plastic o aluminum na katawan na humahawak sa mga motor, baterya, at board.
+ * Circuit Topology
+   * Definition: Ang tiyak na paraan ng pagkakakonekta at pagkakaayos ng mga component sa loob ng isang electronic circuit o network (tulad ng series, parallel, star, o mesh).
+   * Paliwanag: Kahit eksaktong pareho ang mga resistor at baterya na gamit mo, mag-iiba ang takbo at boltahe kapag binago mo ang topology (pagkakakonekta) nito.
+ * Cloud Storage
+   * Definition: Serbisyo sa internet kung saan maaari kang mag-save, mag-backup, at mag-access ng mga file (litrato, video, dokumento) sa mga malalayong server ng isang provider.
+   * Paliwanag: Halimbawa nito ang Google Drive, iCloud, at Dropbox. Kahit mawala o masira ang cellphone mo, ligtas pa rin ang mga file mo dahil naka-save ito online.
+ * Cooling Fan (Heatsink Fan)
+   * Definition: Elektriko at umiikot na bentilador na ikinakabit sa loob ng mga computer, power supply, o amplifier upang ilabas ang sobrang init at magpasok ng malamig na hangin.
+   * Paliwanag: Kapag gumagana nang mabilis ang CPU, GPU, o power transistor, umiinit sila nang husto. Tinutulungan ng cooling fan na maiwasan ang overheating at thermal throttling (pagbagal dahil sa sobrang init).
+Society, History & Culture
+ * Calamity
+   * Definition: Isang malaki, biglaan, at nakapipinsalang sakuna na nagdudulot ng matinding pagkawasak, pagkawala ng buhay, o paghihirap sa isang komunidad.
+   * Paliwanag: Kabilang dito ang malalakas na bagyo, lindol, pagputok ng bulkan, at matinding baha—kaya nagdedeklara ng State of Calamity ang gobyerno para mabilis makapaglabas ng pondo at tulong sa mga nasalanta.
+ * Caravan
+   * Definition: Isang grupo ng mga manlalakbay, mangangalakal, o peregrino na magkakasamang naglalakbay (madalas sa disyerto gamit ang kamelyo) para sa kaligtasan; sa modernong gamit, isang malaking sasakyan o trailer na pwedeng tirhan habang bumibiyahe.
+   * Paliwanag: Noong panahon ng Silk Road, ang malalaking caravan ang nagdala ng seda, pampalasa, at kultura mula Asya papuntang Europa.
+ * Cemetery
+   * Definition: Isang lugar o lupain na sadyang itinalaga para sa paglilibing ng mga yumao at paglalagay ng mga nitso o puntod.
+   * Paliwanag: Tinatawag natin itong sementeryo. Karaniwan itong pampubliko o pribado at hiwalay sa churchyard (bakuran ng simbahan) noong sinaunang panahon.
+ * Cradle
+   * Definition: Maliit na higaang umuugoy para sa sanggol (duyan); sa talinghaga, ang lugar o panahon kung saan nagsimula at umusbong ang isang bagay.
+   * Paliwanag: Halimbawa, tinatawag na "cradle of humanity" ang Africa dahil doon natagpuan ang mga pinakaunang fossil ng tao.
+Economics & Law
+ * Cash Deposit
+   * Definition: Ang pisikal na paglalagay ng papel na pera o barya sa loob ng isang bank account o e-wallet sa pamamagitan ng teller, ATM, o over-the-counter partner.
+   * Paliwanag: Kabaligtaran ito ng cash withdrawal. Kapag nag-deposit ka sa GCash o bangko, ginagawa mong digital balance ang hawak mong pisikal na pera.
+ * Commission
+   * Definition: Halaga ng pera (kadalasang porsyento ng kabuuang benta) na binabayad sa isang tao, ahente, o platform kapalit ng matagumpay na pagbebenta ng produkto o serbisyo.
+   * Paliwanag: Pamilyar ito sa real estate agents, car salesmen, at affiliate marketers—halimbawa, kung 5% ang commission sa ₱1,000 na naibenta mong produkto, kikita ka ng ₱50.
+
+Batch 19
+Science, Electronics & Computing
+ * Calibration Factor
+   * Definition: Isang nakatakdang numero (multiplier) na ginagamit upang itama ang maliit na paglihis ng isang instrument o sensor upang magtugma ang output nito sa totoong sukat.
+   * Paliwanag: Halimbawa, kung laging mababa ng 2% ang reading ng isang load cell (digital weighing scale) sa Arduino, imu-multiply mo ito sa tamang calibration factor sa code para maging eksakto ang timbang na ipinapakita.
+ * Carbon Steel
+   * Definition: Uri ng bakal (steel) na pangunahing pinaghalong iron (bakal) at maliit na dami ng carbon (karaniwang 0.05% hanggang 2.1%).
+   * Paliwanag: Mas maraming carbon ang inilalagay, mas tumitigas ang bakal pero mas nagiging malutong (brittle). Ginagamit ito sa mga kutsilyo, martilyo, pako, at mga beam ng gusali.
+ * Chipset
+   * Definition: Grupo ng mga integrated circuits (chips) sa motherboard na namamahala sa daloy ng data sa pagitan ng CPU, RAM, storage, at iba pang device (tulad ng USB at Wi-Fi).
+   * Paliwanag: Kung ang CPU ang "utak" ng computer, ang chipset naman ang "traffic enforcer" na nagpapasiguro na nagkakausap nang maayos ang lahat ng bahagi sa loob ng motherboard.
+ * Cloudburst
+   * Definition: Biglaan at napakalakas na pagbuhos ng ulan (kadalasang may kasamang kulog o yelo) sa loob ng isang maliit na lugar at maikling panahon.
+   * Paliwanag: Parang may bumagsak na malaking balde ng tubig mula sa langit. Dahil sa sobrang dami ng ulan sa loob lang ng ilang minuto, madalas itong magdulot ng biglaang pagbaha (flash flood).
+ * Combustion Chamber
+   * Definition: Ang saradong bahagi sa loob ng makina (engine), jet, o rocket kung saan hinahalo at sinusunog ang panggatong (fuel) at hangin (oxygen) upang makalikha ng mataas na presyon.
+   * Paliwanag: Dito nangyayari ang maliliit pero napakabilis na pagsabog sa loob ng motor o kotse na nagtutulak sa piston para umikot ang mga gulong.
+ * Current Limiter
+   * Definition: Isang circuit o component (tulad ng simpleng resistor para sa LED) na pumipigil sa kuryente (amperes) na lumampas sa isang ligtas na limitasyon.
+   * Paliwanag: Kung ikakabit mo nang direkta ang isang maliit na LED sa 5V o 9V battery nang walang current-limiting resistor, hihila ito ng sobrang kuryente at agad masusunog.
+Society, History & Culture
+ * Citadel
+   * Definition: Isang napakatibay na kuta (fortress) na karaniwang itinayo sa mataas na lugar sa loob o gilid ng isang lungsod upang magsilbing huling depensa laban sa mga mananakop.
+   * Paliwanag: Noong unang panahon, kapag nabutas na ang labas na pader ng bayan, pumapasok ang mga sundalo at pinuno sa citadel para ipagpatuloy ang laban.
+ * Clairvoyance
+   * Definition: Ang inaangking paranormal na kakayahan na makakita o makaalam ng mga bagay, pangyayari, o hinaharap na lampas sa normal na pandama ng tao.
+   * Paliwanag: Sa siyensya, walang matibay na ebidensya na totoo ang clairvoyance, pero napakasikat na tema ito sa mga nobela, pelikula, at kuwentong-bayan.
+ * Conquistador
+   * Definition: Tawag sa mga Espanyol at Portuges na manlalayag at mandirigma na sumakop sa malaking bahagi ng Amerika (at maging sa Pilipinas) noong ika-15 hanggang ika-17 siglo.
+   * Paliwanag: Sa kasaysayan ng Pilipinas, pinakakilalang halimbawa nito si Miguel López de Legazpi, na nagtatag ng unang permanenteng kolonya ng Espanya sa Cebu at Manila.
+ * Crony
+   * Definition: Isang malapit na kaibigan o kasamahan—madalas ginagamit nang negatibo para sa taong binibigyan ng mataas na posisyon o pabor kahit walang sapat na kakayahan.
+   * Paliwanag: Kung ang isang politiko ay naglagay ng kanyang mga kaibigan sa gobyerno imbes na mga kwalipikadong eksperto, tinatawag ang mga iyon na kanyang cronies.
+Economics & Law
+ * Capitalization
+   * Definition: Ang kabuuang halaga ng pondo ng isang negosyo (utang + shares); sa stock market, ang market capitalization (market cap) ay ang presyo ng isang share × kabuuang bilang ng shares.
+   * Paliwanag: Ito ang pinakamabilis na sukatan kung gaano "kalaki" ang isang kompanya (halimbawa, kung ang isang kumpanya ay may 1 bilyong shares na tig-₱100 bawat isa, ang market cap nito ay ₱100 bilyon).
+ * Consent
+   * Definition: Malaya, malinaw, at boluntaryong pagpayag o pahintulot ng isang tao sa isang bagay o aksyon, nang walang pamimilit o panloloko.
+   * Paliwanag: Napakahalaga nito sa batas, medisina (informed consent bago operahan), at privacy online (cookie/data consent bago kunin ng app ang personal mong data).
+
+Batch 20
+Science, Electronics & Computing
+ * Capacitive Reactance
+   * Definition: Ang "resistance" (pagpigil) na ibinibigay ng isang capacitor laban sa pagbabago ng boltahe sa isang AC (Alternating Current) circuit, na sinusukat din sa Ohms (Ω).
+   * Paliwanag: Kakaiba ito sa normal na resistor: habang tumataas ang frequency ng signal, bumababa naman ang capacitive reactance. Kaya hinaharang ng capacitor ang DC (steady current) pero madaling pinapadaan ang AC at mga high-frequency audio/radio signal.
+ * Celiac Disease
+   * Definition: Isang autoimmune disorder kung saan nasisira ng sariling immune system ang lining ng maliit na bituka kapag kumain ng gluten (protina sa trigo, barley, at rye).
+   * Paliwanag: Kapag nakakain ng tinapay o pasta na may gluten ang taong may ganito, sumasakit ang tiyan nila at nahihirapang sumipsip ng sustansya ang katawan. Ang tanging lunas ay ang paglipat sa gluten-free na pagkain.
+ * Central Limit Theorem
+   * Definition: Pangunahing prinsipyo sa statistics na nagsasabing kapag kumuha ka ng maraming random sample mula sa kahit anong grupo at kinuha ang average ng bawat isa, ang mga average na ito ay kusang bubuo ng hugis bell curve (normal distribution).
+   * Paliwanag: Kahit magulo o pantay-pantay ang orihinal na data (halimbawa, paghagis ng dice), kapag inulit mo ito nang libo-libong beses at kinuha ang average, laging nagkakaroon ng maayos na bundok sa gitna. Napakahalaga nito sa mga survey, AI, at quality control.
+ * Circuit Simulation
+   * Definition: Paggamit ng computer software (tulad ng Tinkercad, Wokwi, Proteus, o LTSpice) upang subukan at i-test ang isang electronic circuit nang virtual bago ito buuin sa totoong breadboard.
+   * Paliwanag: Malaking tipid ito sa pera at oras—pwede mong subukan ang Arduino code at wiring mo sa screen, at kung magkamali ka at "sumabog" ang LED o resistor, walang totoong piyesang nasisira!
+ * Coaxial Cable
+   * Definition: Uri ng wire na may tansong core sa gitna, napapalibutan ng makapal na insulator, metal shield (kulambo), at plastic jacket sa labas—ginagamit para magdala ng high-frequency signals.
+   * Paliwanag: Ito ang makapal at matigas na itim na wire na nakakabit sa likod ng cable TV, satellite dish, at lumang broadband modem. Pinoprotektahan ng metal shield ang signal sa gitna laban sa interference mula sa ibang gadget.
+ * Compression Ratio
+   * Definition: Sa engine ng sasakyan, ang ratio sa pagitan ng kabuuang espasyo ng cylinder kapag nasa pinakababa ang piston at ng maliit na espasyong natitira kapag nasa pinakataas na ito.
+   * Paliwanag: Habang mas mataas ang compression ratio, mas nasisiksik ang hangin at gasolina bago pasabugin—kaya mas malakas ang makina at mas matipid sa fuel (pero madalas ay nangangailangan din ng mas mataas na octane na gasolina para hindi mag-knock).
+Society, History & Culture
+ * Cadence
+   * Definition: Ang natural na ritmo, daloy, at pagtaas-baba ng boses sa pagsasalita, tula, rap, o musika.
+   * Paliwanag: Sa hip-hop at battle rap, ang cadence ay isa sa pinakamahalagang sandata ng isang rapper—ito ang nagdidikta kung paano "sumasakay" o bumabagsak ang mga salita at tugma niya sa beat.
+ * Chattel
+   * Definition: Sa kasaysayan at batas, anumang personal na ari-arian na naililipat (tulad ng kasangkapan, hayop, o sasakyan—hiwalay sa lupa at bahay).
+   * Paliwanag: Sa madilim na bahagi ng kasaysayan, tinawag na chattel slavery ang uri ng pang-aalipin kung saan ang mga alipin ay legal na itinuring na parang "kagamitan" o hayop na pwedeng ibenta, bilhin, at ipamana.
+ * Complicity
+   * Definition: Ang pagiging kasabwat o pagkakaroon ng bahagi sa paggawa ng isang ilegal, masama, o hindi moral na bagay.
+   * Paliwanag: Kahit hindi ikaw mismo ang gumawa ng krimen o panloloko, kung alam mong nangyayari ito at tinulungan mo silang magtago o makinabang, may complicity ka na.
+ * Cosmology
+   * Definition: Sangay ng astronomiya at astrophysics na nag-aaral sa pinagmulan, estruktura, ebolusyon, at magiging katapusan ng buong uniberso.
+   * Paliwanag: Kung ang astronomy ay tumitingin sa mga bituin at planeta isa-isa, ang cosmology naman ang tumitingin sa "pinakamalaking larawan"—tulad ng Big Bang, dark matter, dark energy, at kung patuloy bang lalawak ang uniberso magpakailanman.
+Economics & Law
+ * Cashback
+   * Definition: Isang promo o reward sa credit card, e-wallet (gaya ng GCash/Maya), o shopping app kung saan ibabalik sa'yo ang maliit na porsyento ng perang ginastos mo.
+   * Paliwanag: Halimbawa, kung may 5% cashback at bumili ka ng groceries na ₱1,000, babalik sa wallet mo ang ₱50—maganda ito basta hindi ka nabubudol bumili ng mga bagay na hindi mo naman talaga kailangan.
+ * Contingency Plan
+   * Definition: Isang handang "Plan B" na nakasulat o napagkasunduan upang agad na masunod kapag pumalya ang orihinal na plano (Plan A) o may nangyaring emergency.
+   * Paliwanag: Halimbawa, sa isang outdoor event, ang contingency plan ay ang pagrenta ng malaking tent o paglipat sa covered court kung biglang bumuhos ang ulan.
+
+Batch 21
+Science, Electronics & Computing
+ * Capacitive Sensor
+   * Definition: Uri ng elektronikong sensor na nakakaramdam ng kalapitan (proximity) o pagdikit ng isang bagay (tulad ng daliri, tubig, o metal) sa pamamagitan ng pagsukat sa pagbabago ng capacitance.
+   * Paliwanag: Bukod sa touchscreen ng phone, ginagamit din ito bilang capacitive soil moisture sensor sa Arduino (mas tumatagal ito dahil hindi kinakalawang kumpara sa resistive sensor na nakalantad ang metal).
+ * Carbon Cycle
+   * Definition: Ang natural at patuloy na pag-ikot ng elementong carbon sa pagitan ng atmosphere, karagatan, lupa, halaman, at mga hayop.
+   * Paliwanag: Sinisipsip ng mga puno ang carbon dioxide (CO₂), kinakain natin ang halaman, ibinubuga natin ito pabalik sa hangin sa paghinga, at bumabalik din ito kapag nabulok ang mga patay na organismo—isang tuloy-tuloy na recycling ng kalikasan.
+ * Chromosphere
+   * Definition: Ang pangalawang layer ng atmosphere ng araw, na nasa pagitan ng makinang na ibabaw nito (photosphere) at ng napakainit na corona.
+   * Paliwanag: Karaniwan itong hindi nakikita dahil sa sobrang liwanag ng araw, pero lumilitaw ito bilang manipis at kulay pulang-rosas na singsing tuwing may total solar eclipse.
+ * Coercivity
+   * Definition: Sukat ng kakayahan ng isang magnetic material na labanan ang pagkawala ng magnetismo nito (demagnetization) kapag tinamaan ng ibang magnetic field.
+   * Paliwanag: Ang mga permanent magnet (tulad ng neodymium magnet sa speakers at motors) ay may napakataas na coercivity—ibig sabihin, hindi sila basta nawawalan ng dikit kahit gamitin nang maraming taon.
+ * Convolutional Neural Network (CNN)
+   * Definition: Espesyal na uri ng deep learning AI architecture na idinisenyo upang magproseso at umunawa ng mga larawan, video, at grid data.
+   * Paliwanag: Ito ang "utak" sa likod ng face unlock, medical X-ray reading, at self-driving cars (pagkilala sa pedestrian at stop sign). Hinahanap muna nito ang mga simpleng linya, tapos hugis, hanggang sa mabuo niya ang buong mukha o bagay.
+ * Critical Temperature
+   * Definition: Sa physics, ang temperatura sa itaas kung saan hindi na maaaring gawing likido ang isang gas gaano mo man ito i-compress ng pressure; sa superconductors, ito ang temperaturang nagpapawala ng electrical resistance.
+   * Paliwanag: Parang "hangganan ng pisika": kung lumampas na ang isang gas sa critical temperature nito, kahit durugin mo pa sa napakataas na pressure ay hindi ito magiging normal na tubig/likido.
+Society, History & Culture
+ * Caldera
+   * Definition: Isang napakalaki at Hugis-kawa na uka sa lupa na nabuo matapos bumagsak sa sarili ang tuktok ng isang bulkan kasunod ng napakalakas na pagsabog.
+   * Paliwanag: Mas malaki ito kaysa sa ordinaryong crater. Isang sikat na halimbawa sa Pilipinas ang Taal Caldera—ang malawak na lawa ng Taal mismo ay nabuo mula sa dambuhalang pagsabog libo-libong taon na ang nakalipas!
+ * Canto
+   * Definition: Pangunahing bahagi o "kabanata" ng isang napakahabang epic poem (tulad ng mga tula ni Dante o Divine Comedy).
+   * Paliwanag: Kung ang nobela ay nahahati sa chapters, ang mahabang klasikong tula naman ay nahahati sa mga cantos.
+ * Chiaroscuro
+   * Definition: Sikat na teknik sa pagpinta at photography na gumagamit ng matinding contrast sa pagitan ng napakaliwanag at napakadilim upang lumikha ng ilusyon ng lalim (3D) at drama.
+   * Paliwanag: Galing ito sa salitang Italyano na chiaro (maliwanag) at scuro (madilim). Makikita ito sa mga painting nina Caravaggio at Rembrandt, pati sa mga film noir at dramatic portraits.
+ * Cultural Appropriation
+   * Definition: Ang paggamit o paghiram ng mga elemento (tulad ng tradisyonal na damit, tattoo, o sayaw) mula sa isang minority culture ng isang dominanteng kultura—madalas nang walang paggalang, pag-unawa, o credit sa tunay na kahulugan nito.
+   * Paliwanag: Nagiging kontrobersyal ito kapag ginagawang costume o trend para kumita ang mga bagay na sagrado o pinaglaban ng isang katutubong grupo.
+Economics & Law
+ * Capital Flight
+   * Definition: Biglaan at malawakang paglabas ng pera at investments mula sa isang bansa patungo sa mas ligtas na lugar dahil sa krisis sa politika, digmaan, o pagbagsak ng ekonomiya.
+   * Paliwanag: Kapag natakot ang mga mayayaman at foreign investor na hindi na ligtas ang pera nila sa isang bansa, mabilis nila itong inililipat sa US Dollar, ginto, o bangko sa abroad—kaya biglang bumabagsak ang halaga ng lokal na pera.
+ * Ceteris Paribus
+   * Definition: Pariralang Latin na nangangahulugang "all other things being equal"—isang mahalagang assumption sa economics at science kapag sinusuri ang epekto ng iisa lang na variable habang hindi binabago ang lahat ng iba.
+   * Paliwanag: Halimbawa: "Kapag tumaas ang presyo ng mangga, bababa ang bumibili—ceteris paribus" (ibig sabihin, ipinagpapalagay nating hindi nagbago ang sweldo ng mga tao, ang presyo ng ibang prutas, o ang panahon).
+
+Batch 22
+Science, Electronics & Computing
+ * Capillary Barrier
+   * Definition: Sa engineering at geology, isang layer ng magaspang na bato o graba sa ilalim ng mas pinong lupa na pumipigil sa tubig na madaling bumaba maliban kung mapuno muna ito.
+   * Paliwanag: Ginagamit ito sa mga modernong landfill at green roofs para kontrolin ang daloy ng tubig-ulan at maiwasan ang pagtagas ng maruming likido papunta sa tubig-inumin sa ilalim ng lupa.
+ * Carbon Monoxide (CO)
+   * Definition: Napakapanganib at nakamamatay na gas na walang kulay, walang amoy, at walang lasa, na nabubuo mula sa hindi kumpletong pagsunog ng gasoline, uling, o LPG.
+   * Paliwanag: Tinatawag itong "silent killer." Kapag nalanghap mo ito sa isang saradong kwarto o garahe (halimbawa, mula sa andar ng kotse o generator), pumapalit ito sa oxygen sa dugo at pwedeng magdulot ng pagkahilo at kamatayan nang hindi mo namamalayan.
+ * Circuit Switching
+   * Definition: Lumang paraan ng komunikasyon sa network kung saan nagtatayo muna ng isang dedikado at tuloy-tuloy na linya sa pagitan ng dalawang panig bago sila makapag-usap (tulad ng lumang landline telephone).
+   * Paliwanag: Iba ito sa modernong packet switching ng internet (kung saan hinahati ang data sa maliliit na piraso at nakikihati sa iisang kalsada). Sa circuit switching, naka-reserve ang buong linya para sa tawag mo kahit wala namang nagsasalita.
+ * CMOS (Complementary Metal-Oxide-Semiconductor)
+   * Definition: Sikat na teknolohiya sa paggawa ng mga microchip (CPU, RAM, at camera sensors) na gumagamit ng napakaliit na kuryente at halos hindi umiinit kapag naka-standby.
+   * Paliwanag: Sa loob ng PC motherboard, may maliit na pilak na barya na baterya (CMOS battery)—ito ang nagpapanatiling buhay sa BIOS settings at orasan ng computer kahit tanggalin mo ito sa saksakan.
+ * Collision Domain
+   * Definition: Sa computer networking, isang bahagi ng network kung saan maaaring magbanggaan ang mga data packet kapag sabay na nagpadala ng mensahe ang dalawang device.
+   * Paliwanag: Madalas itong mangyari sa lumang network hub kaya bumabagal ang net. Sa modernong network switch, bawat port ay may sariling collision domain para tuloy-tuloy at mabilis ang daloy ng data.
+ * Cross-Platform
+   * Definition: Katangian ng isang software, app, o laro na kayang tumakbo sa iba't ibang operating system (tulad ng Android, iOS, Windows, macOS, at Linux) nang hindi kailangang isulat nang hiwalay mula sa simula.
+   * Paliwanag: Halimbawa nito ang mga app na ginawa gamit ang Flutter, React Native, o web apps—iisang codebase lang ang inaayos ng developer pero nagagamit na ng lahat kahit anong brand ng cellphone o laptop.
+Society, History & Culture
+ * Cant
+   * Definition: Isang espesyal at madalas sikretong wika o slang na ginagamit lamang ng isang partikular na grupo (gaya ng mga magnanakaw, mandaragat, o secret society) para hindi sila maintindihan ng ibang tao.
+   * Paliwanag: Halimbawa nito sa kasaysayan ang thieves' cant sa lumang London; sa moderno, parang mga code word o malalim na jargons ng isang closed community.
+ * Chronicle
+   * Definition: Isang detalyado, makatotohanan, at sunod-sunod ayon sa petsa (chronological) na nakasulat na talaan ng mga makasaysayang pangyayari.
+   * Paliwanag: Hindi ito palaging puno ng pagsusuri—isa itong tapat na listahan ng kung ano ang nangyari bawat taon para maalala ng mga susunod na henerasyon.
+ * Civic Center
+   * Definition: Isang pampublikong gusali o plaza sa gitna ng bayan o lungsod na nagsisilbing sentro para sa mga pagpupulong ng gobyerno, kaganapan ng komunidad, at kultural na aktibidad.
+   * Paliwanag: Kadalasan dito matatagpuan ang munisipyo, public library, covered court, o event hall na ginagamit ng taumbayan.
+ * Conclave
+   * Definition: Isang pribado, sarado, at lihim na pagpupulong—pinakasikat bilang opisyal na pagtitipon ng mga Cardinal sa Vatican upang pumili ng bagong Papa (Pope).
+   * Paliwanag: Galing ito sa salitang Latin na cum clave ("with a key"), dahil literal na ikinakandado ang mga cardinal sa loob ng Sistine Chapel hanggang sa makapili sila ng bagong lider (puting usok = may bagong Papa na!).
+Economics & Law
+ * Cash Crop
+   * Definition: Isang pananim na pangunahing itinatanim upang ibenta at pagkakitaan sa merkado, sa halip na kainin o gamitin lamang ng pamilya ng magsasaka.
+   * Paliwanag: Halimbawa ng mga cash crop sa Pilipinas ang kape, cacao, saging, tubo (sugarcane), at niyog—kumpara sa subsistence crops na itinatanim lang para sa sariling hapag-kainan.
+ * Counterfeiting
+   * Definition: Ilegal na paggawa o pagkopya ng isang bagay (lalo na ng pera, dokumento, gamot, o branded na produkto) na pinalalabas na tunay upang manloko.
+   * Paliwanag: Kaya may mga watermark, security thread, at hologram sa papel na pera natin—ito ay para pahirapan ang mga sindikato na mag-print ng pekeng pera (counterfeit bills).
+
+Batch 23
+Science, Electronics & Computing
+ * Caesium (Cesium)
+   * Definition: Napakalambot at kulay-gintong alkali metal (atomic number 55) na mabilis matunaw (malapit sa room temperature) at sumasabog kapag nadikit sa tubig.
+   * Paliwanag: Ito ang sikreto sa likod ng pinaka-eksaktong relo sa mundo—ang atomic clock. Ang opisyal na kahulugan ng "isang segundo" sa physics ay nakabatay sa eksaktong vibration ng caesium-133 atom.
+ * Cardiomegaly
+   * Definition: Kondisyon sa medisina kung saan mas malaki kaysa normal ang sukat ng puso ng isang tao (madalas nakikita sa chest X-ray).
+   * Paliwanag: Hindi ito iisang sakit lang, kundi isang senyales na labis na nahihirapan o napapagod ang puso—halimbawa dahil sa matagal na high blood pressure o sakit sa balbula ng puso.
+ * Chelation
+   * Definition: Kemikal na proseso kung saan kumakapit ang isang molekula (chelating agent) sa mga metal ions upang mahawakan o maalis ang mga ito sa katawan o solusyon.
+   * Paliwanag: Sa ospital, ginagamit ang chelation therapy bilang lunas kapag may heavy metal poisoning (tulad ng sobrang lead o mercury sa dugo) para ligtas itong mailabas sa ihi.
+ * Clock Tree
+   * Definition: Sa digital electronics at microprocessors, ang network ng mga wire at component na namamahagi ng clock signal mula sa iisang oscillator papunta sa iba't ibang bahagi ng chip nang halos sabay-sabay.
+   * Paliwanag: Parang "conductor" ng orkestra sa loob ng CPU: tinitiyak nito na pare-pareho ang tiyempo ng lahat ng transistor para hindi magkasalungat o mag-error ang data.
+ * Compton Scattering
+   * Definition: Pangyayari sa quantum physics kung saan tumatama ang isang high-energy photon (tulad ng X-ray) sa isang electron, naglilipat ng bahagi ng enerhiya, at tumatalbog palayo na may mas mahabang wavelength.
+   * Paliwanag: Isa ito sa mga matibay na patunay na ang liwanag ay hindi lang kumikilos bilang alon (wave), kundi pati rin bilang partikulo (particle) na parang bola ng bilyar.
+ * Cortex (Plant)
+   * Definition: Sa botany, ang layer ng mga cell sa tangkay at ugat ng halaman na nasa pagitan ng balat (epidermis) at ng panloob na daluyan ng tubig at sustansya.
+   * Paliwanag: Dito nag-iimbak ng starch (pagkain ng halaman) ang mga ugat at tangkay—kaya kapag kumakain ka ng kamote o patatas, malaking bahagi niyan ay cortex tissue!
+Society, History & Culture
+ * Cacophonous
+   * Definition: Pang-uri na naglalarawan sa isang bagay na maingay, magulo, at may hindi magkatugmang tunog.
+   * Paliwanag: Halimbawa, kung may nagpa-practice ng violin sa kabila habang may bumabarena ng pader at kumakanta nang sintunado sa karaoke—cacophonous ang paligid mo.
+ * Censorious
+   * Definition: Ugali ng isang tao na sobrang mapanghusga, mabilis pumuna, at laging naghahanap ng mali sa kilos ng iba.
+   * Paliwanag: Iba ito sa constructive criticism (tulong para gumaling); ang taong censorious ay parang laging may hawak na pulang ballpen na minamarkahan ang bawat pagkakamali ng kapwa.
+ * Commemorate
+   * Definition: Ang pormal na pag-alala at pagbibigay-parangal sa isang mahalagang tao o makasaysayang pangyayari sa pamamagitan ng seremonya, monumento, o holiday.
+   * Paliwanag: Halimbawa, tuwing June 12 ay nagko-commemorate tayo ng Araw ng Kalayaan, at tuwing August 21 o December 30 ay inaalala natin ang ating mga pambansang bayani.
+ * Contemporaneous
+   * Definition: Tumutukoy sa dalawa o higit pang pangyayari, tao, o bagay na umiral o naganap sa parehong panahon.
+   * Paliwanag: Halimbawa, sina Jose Rizal at Andres Bonifacio ay mga contemporaneous na bayani dahil nabuhay sila sa parehong henerasyon noong huling bahagi ng ika-19 na siglo.
+Economics & Law
+ * Capital Intensive
+   * Definition: Uri ng negosyo o industriya na nangangailangan ng napakalaking pera para sa makina, gusali, o teknolohiya bago pa man makapagsimula at kumita.
+   * Paliwanag: Halimbawa nito ang paggawa ng kotse, airline, power plant, at microchip factory—kumpara sa labor-intensive na negosyo (tulad ng farm o tailoring shop) na mas maraming tao kaysa mamahaling makina ang kailangan.
+ * Cease and Desist
+   * Definition: Isang pormal at nakasulat na legal na babala o utos na nagsasabi sa isang tao o kompanya na agad ihinto ang isang ilegal na gawain (tulad ng copyright infringement o paninirang-puri) at huwag na itong ulitin.
+   * Paliwanag: Ito ang unang hakbang bago magdemanda sa korte—isang seryosong "huling babala" mula sa abogado na kapag hindi sinunod ay siguradong mauuwi sa kaso.
+
+Batch 24
+Science, Electronics & Computing
+ * Capacitive Coupling
+   * Definition: Paraan ng paglilipat ng AC signal mula sa isang circuit stage papunta sa isa pa gamit ang isang capacitor, habang hinaharangan ang anumang DC voltage.
+   * Paliwanag: Ginagamit ito sa mga audio amplifier para maipasa lang ang tunog (AC) papunta sa speaker nang hindi napapasama ang DC power na pwedeng makasira dito.
+ * Chlorination
+   * Definition: Ang proseso ng pagdaragdag ng chlorine (o katulad na compound) sa tubig upang patayin ang mga mapanganib na bacteria, virus, at parasito.
+   * Paliwanag: Ito ang dahilan kung bakit ligtas inumin ang tap water mula sa gripo sa lungsod at bakit malinis ang tubig sa swimming pool (kaya amoy chlorine ito).
+ * Clock Divider
+   * Definition: Isang digital circuit na kumukuha ng mabilis na clock signal (frequency) at hinahati ito upang makagawa ng mas mabagal na frequency.
+   * Paliwanag: Parang gears ng bisikleta na nagpapabagal ng ikot. Halimbawa, kung masyadong mabilis ang 16 MHz clock ng microcontroller, hinahati ito ng clock divider (o prescaler) para makuha ang eksaktong bilis na kailangan para sa timer o Serial communication.
+ * Coaxial Speaker
+   * Definition: Isang speaker unit kung saan ang maliit na tweeter (para sa mataas na tunog) ay nakalagay sa eksaktong gitna ng mas malaking woofer (para sa mababang tunog/bass).
+   * Paliwanag: Pamilyar ito sa car audio—nakakatipid ito sa espasyo dahil isang butas lang ang kailangan sa pinto ng kotse pero buo na ang tunog (mula bass hanggang treble).
+ * Conduction Velocity
+   * Definition: Sa neuroscience, ang bilis ng paglalakbay ng isang electrical signal (nerve impulse) sa kahabaan ng isang ugat (axon).
+   * Paliwanag: Kapag nakatapak ka ng matulis na bato, ito ang nagtatakda kung gaano kabilis makakarating ang babalang "ARAY!" mula sa paa mo paakyat sa utak mo—umaabot ito sa mahigit 100 metro bawat segundo sa mga ugat na may myelin sheath.
+ * Cross-Talk (Crosstalk)
+   * Definition: Sa electronics at telecommunications, ang hindi gustong paglipat o paghalo ng signal mula sa isang wire o channel papunta sa katabing wire.
+   * Paliwanag: Halimbawa, kapag naririnig mo nang mahina ang boses ng kausap sa kabilang linya ng lumang telepono, o kapag ang signal sa manipis na PCB trace ay nagugulo ng katabi nitong power wire.
+Society, History & Culture
+ * Callous
+   * Definition: Walang pakiramdam, manhid, o walang malasakit sa sakit at paghihirap ng ibang tao.
+   * Paliwanag: Sa balat, ang callus ay kalyo (makapal at manhid na balat dahil sa kiskisan). Sa ugali naman, ang callous na tao ay parang "may kalyo sa puso"—hindi naaapektuhan kahit nakakasakit na siya.
+ * Centrist
+   * Definition: Sa politika, isang tao o partido na may balanse o gitnang pananaw—hindi masyadong far-left at hindi rin masyadong far-right.
+   * Paliwanag: Ang mga centrist ay karaniwang pumipili ng praktikal na solusyon mula sa parehong panig depende sa isyu, imbes na bulag na sumunod sa iisang mahigpit na ideolohiya.
+ * Coalition
+   * Definition: Isang pansamantalang alyansa o pagsasanib ng iba't ibang partido, grupo, o bansa upang makabuo ng mas malakas na pwersa para sa iisang layunin.
+   * Paliwanag: Sa gobyernong parliamentary, madalas nabubuo ang coalition government kapag walang iisang partido na nanalo ng mayorya, kaya nagkakasama sila para mamuno nang magkasama.
+ * Customary Law
+   * Definition: Mga nakagawiang tradisyon, asal, at patakaran ng isang komunidad o katutubong grupo na matagal nang sinusunod at kinikilalang may bigat na parang opisyal na batas kahit hindi ito laging nakasulat.
+   * Paliwanag: Sa ilang katutubong pamayanan sa Pilipinas (tulad ng mga Igorot at Lumad), kinikilala ng batas ang kanilang customary laws sa pag-aayos ng alitan sa lupa at pamilya.
+Economics & Law
+ * Chargeback
+   * Definition: Ang pagbawi o pagbalik ng pera sa credit card o debit card ng customer kapag nagreklamo siya sa bangko na peke, mali, o hindi na-deliver ang isang transaksyon.
+   * Paliwanag: Magandang proteksyon ito para sa mga buyer na na-scam online—kung hindi ka tulungan ng seller, pwede kang mag-file ng chargeback dispute sa bangko mo.
+ * Compliance Officer
+   * Definition: Ang opisyal sa isang kompanya na responsable sa pagtitiyak na ang lahat ng gawain, kontrata, at transaksyon ng negosyo ay sumusunod sa batas at patakaran ng gobyerno.
+   * Paliwanag: Sila ang nagbabantay para makaiwas ang kompanya sa malalaking multa, kaso, at pagkawala ng lisensya.
