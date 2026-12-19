@@ -1,0 +1,3 @@
+# New term|Existing term — treated as the same card (near-duplicates the plain check misses)
+Barometric Pressure|Atmospheric Pressure
+Bilateral Trade|Bilateral

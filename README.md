@@ -20,7 +20,7 @@ Flashcard games for Wikipedia terms explained in Tagalog (Definition + Paliwanag
    This adds the new terms (skipping any already in the deck, ignoring case and a trailing
    `(ABC)`), picks each one's category from its section heading, downloads the lead photo of
    its Wikipedia article, writes the app data, bumps the version and builds
-   `android/TermsA-Flashcards.apk`.
+   `android/WikipediaTerms-Flashcards.apk`.
 
 3. Check the photos: `python3 tools/flashcards.py sheet /tmp/sheet.png 156` makes a contact
    sheet from term 156 on. To change a photo, add a line to `data/image_overrides.txt`

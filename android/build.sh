@@ -22,5 +22,5 @@ if [ ! -f "$KS" ]; then
     -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Terms Flashcards" >/dev/null 2>&1
 fi
 apksigner sign --ks "$KS" --ks-pass pass:android --key-pass pass:android \
-  --out TermsA-Flashcards.apk "$OUT/aligned.apk"
-apksigner verify TermsA-Flashcards.apk && echo "Built: $(pwd)/TermsA-Flashcards.apk"
+  --out WikipediaTerms-Flashcards.apk "$OUT/aligned.apk"
+apksigner verify WikipediaTerms-Flashcards.apk && echo "Built: $(pwd)/WikipediaTerms-Flashcards.apk"

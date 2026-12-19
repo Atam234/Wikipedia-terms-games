@@ -59,6 +59,7 @@ public class MainActivity extends Activity {
 
     int mode = 0;            // 0 cards, 1 quiz, 2 list
     String cat = "all";
+    String letter = "all";   // "all" or a first letter such as "A" or "B"
     boolean rev = false, onlyNew = false, flipped = false, busy = false;
     int pos = 0;
 
@@ -91,7 +92,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(BG);
         root.setPadding(dp(16), dp(14), dp(16), dp(12));
 
-        TextView title = tv("Letrang A Flashcards", 26, Color.WHITE, true);
+        TextView title = tv("Wikipedia Terms Flashcards", 24, Color.WHITE, true);
         root.addView(title);
         TextView sub = tv(Terms.A.length + " terms mula sa Wikipedia", 14, 0xEEFFFFFF, false);
         root.addView(sub);
@@ -196,15 +197,42 @@ public class MainActivity extends Activity {
         List<Term> d = new ArrayList<Term>();
         for (int i : order) {
             Term x = all.get(i);
-            if ((cat.equals("all") || x.c.equals(cat)) && (!onlyNew || !known.contains(x.t))) d.add(x);
+            if (inFilter(x) && (!onlyNew || !known.contains(x.t))) d.add(x);
         }
         return d;
     }
 
     List<Term> inCat() {
         List<Term> d = new ArrayList<Term>();
-        for (Term x : all) if (cat.equals("all") || x.c.equals(cat)) d.add(x);
+        for (Term x : all) if (inFilter(x)) d.add(x);
         return d;
+    }
+
+    static String letterOf(Term x) { return x.t.substring(0, 1).toUpperCase(); }
+
+    boolean inFilter(Term x) {
+        return (cat.equals("all") || x.c.equals(cat)) && (letter.equals("all") || letterOf(x).equals(letter));
+    }
+
+    void pickLetter() {
+        final List<String> ls = new ArrayList<String>();
+        for (Term x : all) if (!ls.contains(letterOf(x))) ls.add(letterOf(x));
+        Collections.sort(ls);
+        final String[] items = new String[ls.size() + 1];
+        items[0] = "Lahat ng letra (" + all.size() + ")";
+        for (int i = 0; i < ls.size(); i++) {
+            int n = 0;
+            for (Term x : all) if (letterOf(x).equals(ls.get(i))) n++;
+            items[i + 1] = "Letrang " + ls.get(i) + " (" + n + ")";
+        }
+        new AlertDialog.Builder(this).setTitle("Pumili ng letra")
+                .setItems(items, new DialogInterface.OnClickListener() {
+                    public void onClick(DialogInterface d, int w) {
+                        letter = w == 0 ? "all" : ls.get(w - 1);
+                        pos = 0; flipped = false; qAns = null;
+                        setMode(mode);
+                    }
+                }).show();
     }
 
     void updateStats() {
@@ -240,6 +268,8 @@ public class MainActivity extends Activity {
 
         String catLabel = "Lahat ng kategorya ▾";
         for (int i = 0; i < 3; i++) if (CAT_KEYS[i].equals(cat)) catLabel = CAT_NAMES[i] + " ▾";
+        addOpt(opts, letter.equals("all") ? "Lahat ng letra ▾" : "Letrang " + letter + " ▾", !letter.equals("all"),
+                new Runnable() { public void run() { pickLetter(); } });
         addOpt(opts, catLabel, false, new Runnable() { public void run() { pickCategory(); } });
         addOpt(opts, "Baligtad", rev, new Runnable() { public void run() {
             rev = !rev; flipped = false; qAns = null; setMode(mode); } });

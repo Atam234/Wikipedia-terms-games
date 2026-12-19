@@ -52,9 +52,44 @@ def save(terms):
 
 
 def key(term):
-    """Duplicate key: case, spacing, punctuation and a trailing '(ABC)' are ignored."""
-    t = re.sub(r"\(.*?\)", "", term).lower()
-    return re.sub(r"[^a-z0-9]", "", t)
+    """Duplicate key: case, spacing and punctuation are ignored. A '(...)' part is
+    ignored when it only spells out or repeats the term (BIOS (Basic ...), Bubble
+    (Economic Bubble)); one that tells two meanings apart (Bridge (Civil Engineering))
+    is kept."""
+    m = re.match(r"^(.*?)\s*\((.*?)\)\s*$", term)
+    if m:
+        base, par = m.group(1), m.group(2)
+        abbr = lambda x: re.fullmatch(r"[A-Z0-9\-/&]{2,}", x.replace(" ", "")) is not None
+        if abbr(base) or abbr(par) or base.lower() in par.lower() or len(par.split()) > 2 \
+                or par.lower()[:3] == base.lower()[:3]:
+            term = base
+    return re.sub(r"[^a-z0-9]", "", term.lower())
+
+
+SUFFIXES = ("ship", "ness", "ity", "ism", "ence", "ent", "ance", "ant")
+
+
+def stem(term):
+    """Near-duplicate key for one-word terms: Banal = Banality, Benevolence = Benevolent."""
+    k = key(term)
+    if " " in term.strip() or len(k) < 5:
+        return None
+    for suf in SUFFIXES:
+        if k.endswith(suf) and len(k) - len(suf) >= 4:
+            return k[: -len(suf)]
+    return k
+
+
+def near_overrides():
+    """data/near_duplicates.txt: 'New term|Existing term' pairs to treat as duplicates."""
+    out = {}
+    fn = os.path.join(ROOT, "data", "near_duplicates.txt")
+    if os.path.exists(fn):
+        for line in open(fn, encoding="utf-8"):
+            if "|" in line and not line.startswith("#"):
+                a, b = line.strip().split("|", 1)
+                out[key(a)] = b
+    return out
 
 
 def slug(term):
@@ -84,7 +119,13 @@ def parse(text):
             continue
         m = re.match(r"^[*•\-]\s*(.+)$", line)
         if m and not re.match(r"^(Definition|Paliwanag)", m.group(1), re.I):
-            cur = {"term": m.group(1).strip(), "cat": cat, "def": "", "pal": ""}
+            name = m.group(1).strip()
+            if re.search(r"\buse\s*:", name, re.I):        # "Bicameral? Already done. Use: Blues"
+                name = re.split(r"\buse\s*:", name, flags=re.I)[-1].strip()
+            if not name or name.endswith("?"):        # "Barista? Skip... Use:" -> real term is next bullet
+                cur, field = None, None
+                continue
+            cur = {"term": name, "cat": cat, "def": "", "pal": ""}
             out.append(cur)
             field = None
             continue
@@ -100,14 +141,19 @@ def parse(text):
 def cmd_add(files):
     terms = load()
     seen = {key(t["term"]): t["term"] for t in terms}
+    stems = {stem(t["term"]): t["term"] for t in terms if stem(t["term"])}
+    near = near_overrides()
     added, dup = [], []
     for fn in files:
         for t in parse(open(fn, encoding="utf-8").read()):
             k = key(t["term"])
-            if k in seen:
-                dup.append((t["term"], seen[k]))
+            other = seen.get(k) or stems.get(stem(t["term"])) or near.get(k)
+            if other:
+                dup.append((t["term"], other))
                 continue
             seen[k] = t["term"]
+            if stem(t["term"]):
+                stems[stem(t["term"])] = t["term"]
             terms.append(t)
             added.append(t["term"])
     save(terms)

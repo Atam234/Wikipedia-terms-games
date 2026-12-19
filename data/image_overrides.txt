@@ -44,3 +44,139 @@ Affluence|Mansion
 Adjudication|Judge
 Actuary|Insurance
 Atmospheric Pressure|Barometer
+Bandwidth|Optical fiber
+Battery|Alkaline battery
+Binary|Punched tape
+Byte|Floppy disk
+Bail|Handcuffs
+Backend|Data center
+Browser|Web browser
+Bias|Müller-Lyer illusion
+Bicameralism|Congress of the Philippines
+Boundary|Boundary marker
+Bystander Effect|Crowd
+Backup|Tape drive
+Biometrics|Fingerprint
+Blockchain|Bitcoin
+Basin|Drainage basin
+Benevolence|Charity (practice)
+Bilateral|Diplomacy
+Base|Sodium bicarbonate
+Bit|Light switch
+Bug|Software bug
+Blasphemy|Bible
+Benchmark|Benchmark (surveying)
+Bond|Bond (finance)
+Backdoor|Padlock
+Baud Rate|Modem
+Buffer|Throbber
+Bipartisan|United States Capitol
+Blitz|Fast chess
+Bubble (Economic Bubble)|Tulip mania
+Bitrate|Compact disc
+Brute Force Attack|Combination lock
+Banality|Yawn
+Benevolent Dictatorship|Lee Kuan Yew
+Bountiful|Harvest
+Bootstrapping|Boot
+Backpropagation|Artificial neural network
+Boolean|Logic gate
+Belated|Birthday cake
+Burden of Proof|Courtroom
+Barriers to Entry|Cell site
+Blackout|Power outage
+Babushka|Matryoshka doll
+Boisterous|Playground
+Bootleg|Counterfeit consumer good
+Bottom Line|Calculator
+Bandwidth Throttling|Traffic congestion
+Benevolent Assimilation|William McKinley
+Blues|B.B. King
+Blue-Chip Stock|Casino token
+Back-EMF (Back Electromotive Force)|Electric motor
+Bactericide|Disinfectant
+Bellwether|Sheep
+Byline|Newspaper
+Balance of Trade|Container ship
+Bailout|Lifebuoy
+Beneficiary|Life insurance
+Bioavailability|Tablet (pharmacy)
+Backlash|Protest
+Bygone|Pocket watch
+Backlog|Queue area
+Bounty|Wanted poster
+Branching|Git
+Bestseller|Bookselling
+Bicultural|Multiculturalism
+Burden|Porter (carrier)
+Biomarker|Blood test
+Black Box|Flight recorder
+Burette|Titration
+Barbarism|Barbarian
+Baton|Relay race
+Bilingual Education|Classroom
+Bandgap Voltage Reference|Integrated circuit
+Backstory|Novel
+Backdating|Cheque
+Baffle|Loudspeaker enclosure
+Big-O Notation|Time complexity
+Bioaccumulation|Tuna
+Bluetooth Low Energy (BLE)|Smartwatch
+Braking Resistor|Resistor
+Blot|Ink
+Bravo|Applause
+Biaxial|Joystick
+Bravado|Boxing
+Base Rate|Bangko Sentral ng Pilipinas
+Bionics|Prosthesis
+Boot Sector|Hard disk drive
+Baseband|Smartphone
+Balance of Payments|Remittance
+Biodiversity|Coral reef
+Ballistics|Bullet
+Bear Market|American black bear
+Biosphere|The Blue Marble
+Big Data|Supercomputer
+Bronze Age|Bronze
+Byzantine|Hagia Sophia
+Baroque|Baroque architecture
+Bandgap|Solar cell
+Blackbody Radiation|Blacksmith
+Blood-Brain Barrier|Human brain
+Brownian Motion|Pollen
+Bastion|Intramuros
+Binary Search|Dictionary
+Backlighting|Liquid-crystal display
+Benzodiazepine|Diazepam
+Bucolic|Banaue Rice Terraces
+Bessel Function|Snare drum
+Booting|Personal computer
+Ballistic Missile|LGM-30 Minuteman
+Bandpass Filter|Graphic equalizer
+Bioengineering|Artificial cardiac pacemaker
+Bistable Multivibrator|Flip-flop (electronics)
+Brine|Salt evaporation pond
+Bus (Computing)|Motherboard
+Brinkmanship|Cuban Missile Crisis
+Brittleness|Safety glass
+Balance Sheet|Bookkeeping
+Bull Market|Wall Street
+Bona Fide|Oath
+Breach of Contract|Gavel
+Bridge (Network Bridge)|Ethernet hub
+Bohemian|Montmartre
+Bully|Bullying
+Bylaw|Gated community
+Bytecode|Source code
+Blason (Blazon)|Heraldry
+Buck Converter|Voltage regulator
+Biolistics|Genetic engineering
+Barring|Turnstile
+Bilateral Monopoly|Collective bargaining
+Balance Sheet|Accounting
+Bytecode|Java virtual machine
+Bully|Intimidation
+Biolistics|File:Genegun.jpg
+Balance Sheet|Spreadsheet
+Biolistics|Genetically modified maize
+Biolistics|Maize

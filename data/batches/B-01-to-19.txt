@@ -1,0 +1,780 @@
+Narito ang unang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Bacteria
+   * Definition: Napakaliliit at iisang-cell (single-celled) na mga mikrobyo na matatagpuan halos saanman sa Earth, mula sa lupa at tubig hanggang sa loob ng katawan ng tao.
+   * Paliwanag: Hindi lahat ng bacteria ay masama. May mga "bad bacteria" na nagdudulot ng sakit (tulad ng UTI o tuberculosis), pero marami ring "good bacteria" sa tiyan natin na tumutulong sa pagtunaw ng pagkain at sa paggawa ng yogurt at keso.
+ * Bandwidth
+   * Definition: Ang pinakamataas na dami ng data na kayang maipadala sa isang koneksyon sa internet o network sa loob ng isang takdang oras (madalas sinusukat sa Mbps o Gbps).
+   * Paliwanag: Isipin mong isang kalsada ang internet mo: ang bandwidth ay kung gaano kalapad ang kalsada. Kung malapad ang kalsada, mas maraming kotse (data tulad ng HD video o laro) ang sabay-sabay na makakadaan nang hindi nagta-traffic o nagba-buffering.
+ * Barometer
+   * Definition: Instrumentong siyentipiko na ginagamit upang sukatin ang presyon ng hangin (atmospheric pressure) sa paligid.
+   * Paliwanag: Mahalaga ito sa paghula ng panahon. Kapag biglang bumaba ang reading ng barometer, madalas itong senyales na may parating na bagyo o malakas na ulan; kapag mataas naman, karaniwang maaliwalas at maganda ang panahon.
+ * Battery
+   * Definition: Device na nag-iimbak ng chemical energy at ginagawa itong electrical energy kapag ikinabit sa isang circuit.
+   * Paliwanag: Parang portable na "tangke ng kuryente" na nagbibigay ng Direct Current (DC) sa cellphone, flashlight, at mga DIY project. Ang mga alkaline na baterya ay isang beses lang ginagamit, habang ang lithium-ion ay pwedeng i-recharge nang paulit-ulit.
+ * Big Bang Theory
+   * Definition: Ang nangungunang siyentipikong teorya na nagsasabing nagsimula ang ating uniberso mula sa isang napakaliit, napakainit, at napakasiksik na punto mga 13.8 bilyong taon na ang nakalipas at patuloy na lumalawak hanggang ngayon.
+   * Paliwanag: Hindi ito parang pagsabog ng bomba sa isang bakanteng kwarto, kundi ang mabilis na paglawak ng mismong espasyo at oras. Hanggang ngayon, napapansin pa rin ng mga astronomo na patuloy na lumalayo ang mga galaxy sa isa't isa dahil sa pangyayaring ito.
+ * Binary
+   * Definition: Sistema ng pagbilang na gumagamit lamang ng dalawang simbolo—0 at 1—upang kumatawan sa lahat ng numero, letra, at impormasyon.
+   * Paliwanag: Ito ang "katutubong wika" ng lahat ng computer, cellphone, at microcontroller. Madali itong gamitin sa electronics dahil katumbas lang ito ng dalawang simpleng kalagayan: 0 = OFF (walang kuryente) at 1 = ON (may kuryente).
+Society, History & Culture
+ * Biography
+   * Definition: Detalyadong kuwento ng totoong buhay ng isang tao na isinulat ng ibang tao.
+   * Paliwanag: Kung ang autobiography ay ikaw mismo ang nagsulat ng sarili mong talambuhay, ang biography naman ay sinulat ng ibang may-akda o researcher tungkol sa kabataan, tagumpay, at mga pinagdaanan ng isang kilalang tao.
+ * Biome
+   * Definition: Malawak na rehiyon ng mundo na may partikular na klima, uri ng lupa, at magkatulad na komunidad ng mga halaman at hayop.
+   * Paliwanag: Parang malalaking "neighborhood ng kalikasan." Halimbawa ng mga biome ang tropical rainforest (tulad ng kagubatan sa Pilipinas at Amazon), desert (disyerto), grassland (damuhan), at tundra (napakalamig na lugar na walang matataas na puno).
+ * Buddhism
+   * Definition: Isa sa mga pangunahing relihiyon at pilosopiya sa mundo na nagmula sa sinaunang India at itinatag mula sa mga turo ni Siddhartha Gautama (the Buddha).
+   * Paliwanag: Nakatuon ito sa pagkamit ng kapayapaan ng isip, kabutihan, at kalayaan mula sa pagdurusa (Nirvana) sa pamamagitan ng meditation, disiplina sa sarili, at pag-unawa na ang lahat ng bagay sa mundo ay pansamantala lang.
+ * Bureaucracy
+   * Definition: Sistema ng pamamahala sa gobyerno o malalaking kompanya kung saan maraming layer ng opisina, patakaran, dokumento, at opisyal na sinusunod bago maaprubahan ang isang bagay.
+   * Paliwanag: Ginawa ito para maging organisado at patas ang proseso, pero kapag sumobra (red tape), nagiging mabagal at nakakainis ito—tulad ng kailangang pumila sa limang magkakaibang bintana at kumuha ng maraming pirma para lang sa isang simpleng ID o permit.
+Economics & Politics
+ * Bankruptcy
+   * Definition: Legal na kalagayan kung saan ang isang tao o kompanya ay hindi na kayang magbayad ng kanyang mga naipong utang.
+   * Paliwanag: Hindi lang ito basta "walang pera"—isang pormal na proseso ito sa korte para ayusin ang pagbebenta ng mga natitirang ari-arian ng umutang upang mabayaran nang patas (kahit bahagya) ang mga pinagkakautangan at makapagsimula muli.
+ * Budget Deficit
+   * Definition: Sitwasyon sa pananalapi (madalas sa gobyerno) kung saan mas malaki ang gastos kaysa sa kinita (tulad ng buwis) sa loob ng isang takdang panahon.
+   * Paliwanag: Kung ang gobyerno ay kumita lang ng ₱3 trilyon sa buwis ngayong taon pero gumastos ng ₱4 trilyon para sa kalsada, sahod, at proyekto, mayroon itong ₱1 trilyon na budget deficit—na kailangang punan sa pamamagitan ng pangungutang.
+
+Narito ang ikalawang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science & Technology
+ * Algorithmic? No—skip duplicates! Let's use:
+ * Biodegradable
+   * Definition: Katangian ng isang materyal o basura na kayang natural na mabulok at matunaw ng mga mikrobyo tulad ng bacteria at fungi sa paglipas ng panahon.
+   * Paliwanag: Ang mga balat ng prutas, papel, at kahoy ay biodegradable dahil bumabalik sila sa lupa nang hindi nag-iiwan ng lason. Ang ordinaryong plastic naman ay non-biodegradable dahil inaabot ito ng daan-daang taon bago madurog.
+ * Biodiversity
+   * Definition: Ang kabuuang pagkakaiba-iba at yaman ng lahat ng buhay na organismo—halaman, hayop, at mikrobyo—sa isang lugar o sa buong mundo.
+   * Paliwanag: Mas mataas ang biodiversity sa isang kagubatan o coral reef kapag maraming iba't ibang uri ng species ang naninirahan doon. Mahalaga ito dahil kapag namatay ang isang uri, may iba pang species na pumupuno sa papel nito sa kalikasan.
+ * Black Hole
+   * Definition: Isang rehiyon sa kalawakan kung saan napakalakas ng gravity kaya wala nang kahit ano—kahit ang liwanag—ang nakakawala kapag lumampas na ito sa hangganan (event horizon).
+   * Paliwanag: Nabubuo ito kapag bumagsak sa sarili ang isang napakalaking bituin sa dulo ng buhay nito. Hindi mo ito makikita nang direkta dahil itim ito, pero nalalaman ng mga siyentipiko na nandoon ito dahil nakikita nilang hinihila nito ang mga kalapit na bituin.
+ * Bluetooth
+   * Definition: Wireless na teknolohiya na gumagamit ng maikling-distansyang radio waves para magkonekta at magpalitan ng data ang mga device nang walang wire.
+   * Paliwanag: Ito ang ginagamit ng wireless earphones, smartwatches, at portable speakers kapag nakakonekta sa cellphone mo sa loob ng humigit-kumulang 10 metro. Tipid ito sa baterya kumpara sa Wi-Fi pero mas maikli rin ang abot na distansya.
+ * Buoyancy
+   * Definition: Ang paitaas na puwersa na ibinibigay ng isang likido (tulad ng tubig) o gas sa isang bagay na nakalubog dito.
+   * Paliwanag: Ito ang dahilan kung bakit lumulutang ang salbabida, kahoy, at barko, at kung bakit pakiramdam mong mas magaan ka kapag nasa loob ng swimming pool. Kung mas mabigat ang bagay kaysa sa tubig na itinutulak nito, lulubog ito; kung mas magaan, lulutang ito.
+ * Byte
+   * Definition: Pangunahing yunit ng sukat ng digital data sa computing, na karaniwang binubuo ng 8 bits (8 na 0 at 1).
+   * Paliwanag: Halimbawa, ang isang simpleng letra (gaya ng letrang A) na nakasulat sa text file ay sumasakop ng 1 byte. Kapag sinabing megabyte (MB) o gigabyte (GB), milyon-milyon o bilyon-bilyong byte na iyon ng litrato, kanta, o video.
+Society, History & Culture
+ * Ballot
+   * Definition: Ang opisyal na papel o digital na sistema na ginagamit ng isang botante upang itala nang palihim ang kanyang boto sa isang eleksyon.
+   * Paliwanag: Sa secret ballot, walang ibang nakakaalam kung sino ang ibinoto mo para hindi ka matakot, mapilit, o mabayaran ng iba.
+ * Bilingualism
+   * Definition: Ang kakayahan ng isang tao o lipunan na makaintindi, makapagsalita, at gumamit ng dalawang magkaibang wika nang mahusay.
+   * Paliwanag: Karaniwan ito sa Pilipinas—maraming Pilipino ang bilingual dahil sanay silang gumamit pareho ng Tagalog (o lokal na wika) at English sa araw-araw na buhay.
+ * Boycott
+   * Definition: Sinasadya at organisadong pagtanggi na bumili ng produkto, gumamit ng serbisyo, o sumuporta sa isang kompanya o bansa bilang protesta.
+   * Paliwanag: Ginagamit ito ng mga tao para pilitin ang isang malaking kompanya o gobyerno na baguhin ang hindi patas na patakaran nito—dahil kapag nawalan sila ng benta o suporta, napipilitan silang makinig.
+ * Bronze Age
+   * Definition: Sinaunang yugto sa kasaysayan ng tao (humigit-kumulang 3300 BCE hanggang 1200 BCE) kung kailan natutong gumamit ng bronze (halong copper at tin) sa paggawa ng kasangkapan at sandata.
+   * Paliwanag: Bago ito, bato lang ang gamit ng mga tao (Stone Age). Nang matuklasan ang bronze, naging mas matibay ang mga araro, espada, at kagamitan kaya bumilis ang pag-unlad ng agrikultura at kalakalan.
+Economics & Law
+ * Bail
+   * Definition: Perang deposito o garantiya na ibinabayad sa korte upang pansamantalang makalaya ang isang inaakusahang tao habang hinihintay pa ang kanyang paglilitis.
+   * Paliwanag: Kilala ito sa Tagalog bilang piyansa. Hindi nito pinapawalang-sala ang tao—sinisiguro lang nito sa korte na babalik siya sa mga susunod na hearing, at kung hindi siya sisipot, hindi na ibabalik ang pera at aarestuhin siya ulit.
+ * Barter
+   * Definition: Sinaunang sistema ng kalakalan kung saan direktang nagpapalitan ng produkto o serbisyo ang dalawang panig nang hindi gumagamit ng pera.
+   * Paliwanag: Halimbawa, kung may sobra kang bigas at ang kapitbahay mo ay may sobrang isda, magpapalitan na lang kayo nang walang binabayarang piso. Ito ang ginagamit ng mga tao bago pa naimbento ang mga barya at papel na pera.
+
+Narito ang ikatlong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backend
+   * Definition: Sa software development, ang bahagi ng website o app na nasa likod ng eksena (server, database, at logic) na hindi direktang nakikita ng user.
+   * Paliwanag: Kung ang frontend ay ang dining area at menu ng isang restaurant, ang backend naman ang kusina kung saan niluluto ang pagkain at itinatago ang mga sangkap. Dito nangyayari ang pag-check ng password, pag-save ng order, at pag-proseso ng data.
+ * Blood Pressure
+   * Definition: Ang puwersang itinutulak ng dugo laban sa pader ng mga ugat (arteries) habang bumobomba ang puso.
+   * Paliwanag: Sinusukat ito sa dalawang numero (halimbawa, 120/80 mmHg): ang una (systolic) ay ang presyon kapag tumitibok ang puso, at ang pangalawa (diastolic) ay kapag nagpapahinga ito sa pagitan ng tibok.
+ * Boiling Point
+   * Definition: Ang eksaktong temperatura kung kailan nagsisimulang maging gas (singaw) ang isang likido sa ilalim ng normal na air pressure.
+   * Paliwanag: Para sa purong tubig sa sea level, ito ay 100 °C (212 °F). Kapag mas mataas ang lugar (tulad sa tuktok ng bundok), bumababa ang air pressure kaya kumukulo ang tubig sa mas mababang temperatura.
+ * Breadboard
+   * Definition: Muling magagamit na plastic board na may maliliit na butas at koneksyong metal sa loob na ginagamit sa pagbuo at pagsubok ng mga electronic circuit nang hindi kailangang maghinang (solder).
+   * Paliwanag: Ito ang paboritong kasangkapan ng mga nag-aaral ng electronics at Arduino. Itinutusok mo lang ang mga jumper wire, resistor, at LED sa mga butas para mabilis mong mabago o ma-test ang circuit bago gawing permanente.
+ * Bronchitis
+   * Definition: Pamamaga ng lining ng mga bronchial tubes (mga daluyan ng hangin papunta sa baga) na madalas nagdudulot ng matagalang ubo at plema.
+   * Paliwanag: Karaniwan itong sanhi ng virus (tulad ng sipon o trangkaso) o matagalang paglanghap ng usok ng sigarilyo at polusyon.
+ * Browser
+   * Definition: Software application (tulad ng Chrome, Safari, Firefox, o Edge) na ginagamit upang magbukas, magbasa, at makipag-ugnayan sa mga website sa internet.
+   * Paliwanag: Hindi ito ang mismong internet—ito ang "bintana" o "sasakyan" mo para mapuntahan at makita ang iba't ibang pahina sa World Wide Web.
+Society, Psychology & Culture
+ * Bias
+   * Definition: Hindi patas o hindi balanseng pagkiling pabor o laban sa isang tao, grupo, ideya, o bagay.
+   * Paliwanag: Halimbawa ng confirmation bias: kapag naniniwala ka na sa isang bagay, mas pinapansin mo lang ang mga balitang sumasang-ayon sa'yo at binabalewala ang mga ebidensyang kumokontra.
+ * Bicameralism
+   * Definition: Sistema ng pamahalaan kung saan nahahati sa dalawang magkaibang kapulungan (chambers) ang tagagawa ng batas (legislature).
+   * Paliwanag: Sa Pilipinas at Estados Unidos, bicameral ang Kongreso: may Senate (Mataas na Kapulungan) at House of Representatives (Mababang Kapulungan). Ginawa ito para may check and balance at masuri nang dalawang beses ang bawat panukalang batas.
+ * Boundary
+   * Definition: Pisikal, legal, o emosyonal na linya o hangganan na nagtatakda kung saan nagtatapos ang isang bagay at nagsisimula ang isa pa.
+   * Paliwanag: Bukod sa hangganan sa mapa ng dalawang bansa o lupa, ginagamit din ito sa sikolohiya—halimbawa, ang pagtatakda ng personal boundaries sa trabaho (hindi sumasagot ng work chat kapag oras na ng pahinga).
+ * Bystander Effect
+   * Definition: Sikolohikal na pangyayari kung saan mas maliit ang tsansang tumulong ang isang tao sa nasa emergency kapag maraming ibang taong nanonood sa paligid.
+   * Paliwanag: Dahil maraming nakakakita, iniisip ng bawat isa na "May iba namang tutulong diyan" o "Baka may tumawag na ng ambulansya." Kaya kapag may emergency, mas epektibo na ituro ang isang partikular na tao (hal. "Kuya naka-asul, tumawag ka ng ambulansya!").
+Economics & Business
+ * Balance Sheet
+   * Definition: Pangunahing financial statement na nagpapakita ng Assets (pag-aari), Liabilities (utang), at Equity (natitirang halaga) ng isang negosyo sa isang eksaktong petsa.
+   * Paliwanag: Parang "litrato" ito ng kalusugang pinansyal ng kompanya. Laging sinusunod nito ang simpleng formula: Assets = Liabilities + Equity.
+ * Bull Market
+   * Definition: Panahon sa stock market o crypto market kung saan patuloy na tumataas ang presyo ng mga investment at positibo ang tiwala ng mga investor.
+   * Paliwanag: Kabaligtaran ito ng Bear Market (bumabagsak ang presyo). Tinawag itong bull (toro) dahil sumusuwag ito pataas gamit ang kanyang sungay, habang ang bear (oso) naman ay sumasampal pababa gamit ang kanyang kuko.
+
+Narito ang ika-apat na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Technology & Engineering
+ * Backup
+   * Definition: Kopya ng mga digital na file, litrato, o database na itinatago sa hiwalay na lugar (tulad ng external drive o cloud) bilang proteksyon laban sa pagkawala ng data.
+   * Paliwanag: Kung masira, manakaw, o magka-virus ang cellphone o laptop mo, ang backup ang sasagip sa'yo para maibalik mo pa rin ang mga importanteng files at alaala.
+ * Ballistics
+   * Definition: Sangay ng physics at engineering na nag-aaral sa paglipad, paggalaw, at epekto ng mga projectile (tulad ng bala, rocket, o artilerya) sa hangin.
+   * Paliwanag: Ginagamit ito ng mga eksperto sa forensic science para malaman kung saang distansya at anggulo binaril ang isang sandata, at kung aling baril ang ginamit base sa mga gasgas sa bala.
+ * Baryon
+   * Definition: Uri ng subatomic particle na binubuo ng tatlong mas maliliit na particle na tinatawag na quarks.
+   * Paliwanag: Ang mga pamilyar na protons at neutrons sa gitna ng bawat atom ay mga baryon. Dahil sila ang bumubuo sa halos lahat ng bigat ng katawan natin, mga planeta, at bituin, tinatawag na baryonic matter ang normal na matter sa uniberso.
+ * Biometrics
+   * Definition: Paggamit ng mga natatangi at nasusukat na katangian ng katawan o kilos ng tao upang kumpirmahin ang kanyang pagkakakilanlan.
+   * Paliwanag: Halimbawa nito ang fingerprint unlock, Face ID, at iris scan sa smartphone o sa airport. Mas ligtas ito kaysa sa simpleng password dahil mahirap gayahin o kalimutan.
+ * Biosphere
+   * Definition: Ang kabuuang bahagi ng Earth—mula sa pinakamalalim na karagatan hanggang sa ilang kilometro sa himpapawid—kung saan mayroong nabubuhay na organismo.
+   * Paliwanag: Kung iisipin mong mansanas ang Earth, ang biosphere ay parang manipis na balat lang nito—pero dito nakatira ang lahat ng halaman, hayop, at tao na kilala natin.
+ * Blockchain
+   * Definition: Disentralisadong digital ledger (listahan ng mga transaksyon) na naka-imbak sa maraming computer nang sabay-sabay at protektado ng cryptography kaya napakahirap baguhin o dayain.
+   * Paliwanag: Ito ang teknolohiya sa likod ng mga cryptocurrency tulad ng Bitcoin. Dahil nakakalat ang kopya ng "record book" sa libo-libong computer sa buong mundo, walang iisang tao o bangko na kayang basta magbura o mandaya sa transaksyon.
+Society, History & Culture
+ * Ballad
+   * Definition: Isang tula o kanta na nagkukuwento, na kadalasang may mabagal at madamdaming himig tungkol sa pag-ibig, trahedya, o kasaysayan.
+   * Paliwanag: Noong unang panahon, ipinapasa ang mga kuwento at alamat sa pamamagitan ng pagkanta ng ballad. Sa modernong musika, madalas itong tumutukoy sa mga emosyonal at slow love songs.
+ * Basin
+   * Definition: Sa heograpiya, isang malawak at mababang bahagi ng lupa (parang mangkok) na mas mababa kaysa sa nakapalibot na burol o bundok.
+   * Paliwanag: Kapag umuulan, lahat ng tubig mula sa matataas na lugar ay dumadaloy pababa sa isang river basin. Dito rin madalas naiipon ang tubig kaya kadalasang mataba ang lupa at may malalaking ilog o lawa.
+ * Benevolence
+   * Definition: Ang katangian ng pagiging mabait, mapagbigay, at may sinserong kagustuhang tumulong sa kapwa nang hindi naghihintay ng kapalit.
+   * Paliwanag: Mas pormal itong salita para sa kabutihang-loob—gaya ng isang lider o organisasyon na gumagawa ng proyekto para sa kapakanan ng mahihirap.
+ * Bourgeoisie
+   * Definition: Salitang Pranses na tumutukoy sa gitnang uri (middle class) o sa mga may-ari ng negosyo, pabrika, at kapital sa isang kapitalistang lipunan.
+   * Paliwanag: Sa kasaysayan at sosyolohiya (lalo na sa mga akda ni Karl Marx), sila ang grupong nagmamay-ari ng means of production, kabaligtaran ng proletariat (mga manggagawa na sumasahod).
+Economics & Law
+ * Bear Market
+   * Definition: Panahon sa stock market o iba pang merkado kung saan patuloy na bumababa ang presyo ng mga asset (karaniwang 20% o higit pa mula sa pinakamataas) at takot o negatibo ang mga investor.
+   * Paliwanag: Kabaligtaran ito ng Bull Market. Madalas itong sinasabayan ng pagbagal ng ekonomiya at maraming tao ang nagbebenta ng kanilang shares para hindi na lalong malugi.
+ * Bilateral
+   * Definition: Tumutukoy sa isang kasunduan, relasyon, o kontrata na kinasasangkutan ng dalawang panig o dalawang bansa.
+   * Paliwanag: Kapag gumawa ng bilateral trade agreement ang Pilipinas at Japan, silang dalawa lang ang magkasundong magbabawas ng buwis o magpapalitan ng produkto (kumpara sa multilateral na tatlo o higit pang bansa).
+
+Narito ang ika-limang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Base
+   * Definition: Sa chemistry, isang sangkap na may pH level na mas mataas sa 7, kayang tumanggap ng hydrogen ions, at nagpapawalang-bisa (neutralize) sa acid.
+   * Paliwanag: Kabaligtaran ito ng acid—karaniwang madulas sa kamay at mapait ang lasa (gaya ng sabon, baking soda, at ammonia). Ginagamit ito sa mga gamot sa pangangasim ng sikmura.
+ * Big Data
+   * Definition: Napakalaki at napakakumplikadong koleksyon ng impormasyon na hindi kayang iproseso ng ordinaryong software o database tools nang mabilisan.
+   * Paliwanag: Isipin mo ang bilyon-bilyong post, search, GPS location, at online purchase na nangyayari bawat segundo. Sinusuri ito ng mga supercomputer at AI para makahanap ng mga pattern—gaya ng paghula sa traffic, trend sa shopping, o pagkalat ng sakit.
+ * Bit
+   * Definition: Ang pinakamaliit na yunit ng data sa computing (mula sa salitang binary digit) na maaari lamang magkaroon ng halagang 0 o 1.
+   * Paliwanag: Kung ang byte ay isang letra (binubuo ng 8 bits), ang isang bit ay parang iisang switch ng ilaw lang: pwedeng nakapatay (0) o nakabukas (1). Lahat ng video, kanta, at app na gamit mo ay gawa sa bilyon-bilyong bit.
+ * Bootloader
+   * Definition: Maliit at espesyal na program na unang tumatakbo kapag binuksan mo ang isang computer, smartphone, o microcontroller upang ihanda at i-load ang pangunahing operating system.
+   * Paliwanag: Parang "alarm clock" at "check-up crew" ng device mo: tinitingnan muna nito kung maayos ang hardware bago nito gisingin ang Windows, Android, o ang sketch na na-upload mo sa Arduino.
+ * Botany
+   * Definition: Sangay ng biology na nakatuon sa siyentipikong pag-aaral ng mga halaman, kabilang ang kanilang estruktura, paglaki, pagpaparami, at sakit.
+   * Paliwanag: Mula sa pinakamaliit na lumot hanggang sa pinakamataas na puno sa kagubatan, pinag-aaralan ng mga botanist kung paano gumagana ang mga halaman at kung paano sila mapapakinabangan sa pagkain, gamot, at kapaligiran.
+ * Bug
+   * Definition: Sa computer science, isang pagkakamali, sira, o hindi inaasahang problema sa code ng isang software o hardware na nagiging sanhi upang mali ang resulta o mag-crash ang programa.
+   * Paliwanag: Nagmula raw ang sikat na tawag na ito noong 1947 nang may totoong gamugamo (moth) na naipit sa loob ng isang lumang computer at nagpasira sa takbo nito. Ang pag-aayos naman nito ay tinatawag na debugging.
+Society, History & Geography
+ * Bay
+   * Definition: Bahagi ng dagat o lawa na medyo napapalibutan ng lupa sa tatlong gilid, na karaniwang may mas kalmadong tubig kaysa sa bukas na karagatan.
+   * Paliwanag: Dahil protektado ito sa malalakas na alon at hangin, magandang gawing daungan (port) ng mga barko at pangingisdaan—tulad ng Manila Bay at Subic Bay.
+ * Blasphemy
+   * Definition: Ang pagsasalita, pagsulat, o paggawa ng bagay na itinuturing na walang galang, panlalait, o pang-iinsulto sa Diyos o sa mga sagradong bagay ng isang relihiyon.
+   * Paliwanag: Magkaiba ang turing dito sa iba't ibang bansa: sa mga sekular na bansa ay protektado ng freedom of speech ang kritisismo sa relihiyon, habang sa ilang bansa naman ay mabigat na krimen ang blasphemy.
+ * Blitzkrieg
+   * Definition: Salitang Aleman na nangangahulugang "lightning war"; isang estratehiya sa digmaan na gumagamit ng napakabilis, sabay-sabay, at biglaang pag-atake ng eroplano, tangke, at sundalo.
+   * Paliwanag: Ginamit ito noong World War II upang gulatin at talunin agad ang kalaban bago pa sila makapaghanda o makapagtayo ng matibay na depensa.
+ * Byzantine
+   * Definition: Tumutukoy sa Byzantine Empire (Eastern Roman Empire), o sa modernong gamit ay isang sistema o proseso na sobrang kumplikado, magulo, at puno ng lihim o red tape.
+   * Paliwanag: Kung sinabing "byzantine ang mga rules nila," ibig sabihin ay napakahirap sundin at sobrang paligoy-ligoy ang patakaran kaya nakakalito.
+Economics & Law
+ * Benchmark
+   * Definition: Isang pamantayan, sukat, o basehan kung saan ikinukumpara ang kalidad, bilis, o performance ng isang produkto, tao, o kompanya.
+   * Paliwanag: Halimbawa, sa cellphone at laptop reviews, gumagamit sila ng benchmark tests para sukatin at ikumpara nang patas kung aling processor ang mas mabilis.
+ * Bond
+   * Definition: Instrumento sa pananalapi kung saan nagpapautang ang isang investor ng pera sa gobyerno o kompanya kapalit ng regular na interes at pagbabalik ng prinsipal sa takdang petsa (maturity).
+   * Paliwanag: Mas ligtas ito karaniwan kaysa sa stocks dahil hindi ka nakikipagsapalaran bilang may-ari ng kompanya—nagpapahiram ka lang nang may malinaw na pangakong babayaran ka na may tubo (tulad ng Retail Treasury Bonds sa Pilipinas).
+
+Narito ang ika-anim na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backdoor
+   * Definition: Sa cybersecurity, isang nakatago o lihim na paraan ng pagpasok sa isang computer system, software, o network na lumalampas sa normal na password o security check.
+   * Paliwanag: Minsan sinasadya ito ng mga developer para madaling ayusin ang sistema, pero madalas itong ginagawa o inaabuso ng mga hacker para makabalik at makapagnakaw ng data kahit napalitan na ang password.
+ * Bacteriophage
+   * Definition: Isang uri ng virus na bacteria lamang ang sinisira at pinapapasok, hindi ang mga cell ng tao o hayop.
+   * Paliwanag: Parang "tiny alien robot" ang hitsura nito sa ilalim ng microscope. Pinag-aaralan ito ng mga siyentipiko bilang posibleng alternatibo sa antibiotics kapag nagiging resistant na ang mga bacteria sa gamot.
+ * Baud Rate
+   * Definition: Sukat ng bilis ng komunikasyon sa isang serial data channel—kung ilang signal changes o simbolo ang naipapadala bawat segundo.
+   * Paliwanag: Pamilyar ito sa Arduino at electronics kapag nakikita mo ang Serial.begin(9600). Kailangang pareho ang baud rate ng magkausap na device (halimbawa, parehong 9600) para magkaintindihan sila; kung magkaiba, puro magulo o gibberish na karakter lang ang lalabas.
+ * Biofuel
+   * Definition: Gasolina o panggatong na gawa mula sa nabubuhay o kamakailang nabuhay na materyal (biomass) tulad ng halaman, mais, tubo, o mantika ng hayop.
+   * Paliwanag: Halimbawa nito ang biodiesel (mula sa langis ng niyog o gulay) at bioethanol (mula sa tubo). Mas renewable ito kaysa sa petrolyo dahil pwedeng magtanim ulit ng mga halaman para gawing panggatong.
+ * BIOS (Basic Input/Output System)
+   * Definition: Pangunahing firmware na nakatago sa isang chip sa motherboard ng computer na unang gumagana para suriin ang hardware (RAM, keyboard, storage) bago simulan ang operating system.
+   * Paliwanag: Kung ang Windows ay ang "trabahador" sa opisina, ang BIOS naman ang "security guard" na nagbubukas ng pinto, nagsisindi ng ilaw, at tinitiyak na gumagana ang lahat ng gamit bago papasukin ang mga empleyado.
+ * Buffer
+   * Definition: Pansamantalang lugar sa memory (RAM) kung saan iniimbak ang data habang inililipat ito mula sa isang device o program papunta sa iba.
+   * Paliwanag: Ito ang dahilan kung bakit may "buffering..." kapag nanonood ka ng YouTube o Netflix na mabagal ang internet—nag-iipon muna ang device mo ng ilang segundong video sa buffer para maging tuloy-tuloy at hindi putol-putol ang panonood mo.
+Society, History & Culture
+ * Baroque
+   * Definition: Estilo sa sining, arkitektura, at musika na nagsimula sa Europa noong ika-17 siglo na kilala sa pagiging sobrang detalyado, madrama, engrande, at puno ng palamuti.
+   * Paliwanag: Makikita ito sa mga lumang simbahan sa Pilipinas na may makakapal at magagarbong ukit sa altar at kisame, pati na rin sa mga klasikong musika nina Bach at Vivaldi.
+ * Bicameral? Already done. Let's use: Bipartisan
+   * Definition: Tumutukoy sa isang kasunduan, batas, o pagkilos sa politika na suportado ng dalawang magkatunggaling partido.
+   * Paliwanag: Kahit madalas nag-aaway ang dalawang malaking partido sa gobyerno, kapag sinabing bipartisan effort, ibig sabihin ay nagkaisa silang ipasa ang isang mahalagang batas para sa ikabubuti ng bansa.
+ * Blitz
+   * Definition: Biglaan, matindi, at nakatuong pag-atake o pagsisikap na gawin ang isang bagay sa napakaikling panahon.
+   * Paliwanag: Galing ito sa terminong militar, pero ginagamit din ito sa sports (tulad ng blitz chess na napakabilis ang timer) at sa negosyo (marketing blitz kung saan sunod-sunod ang ads sa lahat ng platform).
+ * Bona Fide
+   * Definition: Pariralang Latin na nangangahulugang "in good faith"—totoo, lehitimo, sinsero, at walang halong panloloko.
+   * Paliwanag: Kapag sinabing bona fide student o bona fide member, ibig sabihin ay totoong naka-enroll o lehitimong miyembro ka talaga at hindi peke.
+Economics & Law
+ * Bribery
+   * Definition: Ilegal na pagbibigay, pag-aalok, o pagtanggap ng pera, regalo, o pabor upang impluwensyahan ang desisyon o kilos ng isang tao na nasa posisyon o awtoridad.
+   * Paliwanag: Kilala ito sa tawag na suhol o lagay—gaya ng pagbibigay ng pera sa opisyal para makalusot sa traffic violation o para mapabilis ang permit na hindi dumadaan sa tamang proseso.
+ * Bubble (Economic Bubble)
+   * Definition: Sitwasyon sa merkado kung saan mabilis na lumolobo ang presyo ng isang asset (tulad ng lupa, stocks, o crypto) nang sobrang taas kaysa sa tunay nitong halaga dahil sa hype, bago ito biglang pumutok at bumagsak.
+   * Paliwanag: Parang totoong bula ng sabon—palaki nang palaki habang marami ang bumibili dahil sa takot maiwanan (FOMO), pero kapag naubos na ang bagong bibili at nagbenta ang lahat, bigla itong pumuputok at maraming nalulugi.
+
+Narito ang ika-pitong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Bandgap
+   * Definition: Sa solid-state physics, ang minimum na halaga ng enerhiya na kailangan upang mapalipat ang isang electron mula sa valence band patungo sa conduction band upang makadaloy ang kuryente sa isang materyal.
+   * Paliwanag: Ito ang nagdidikta kung conductor (tulad ng tanso, halos walang bandgap), insulator (tulad ng goma, napakalaki ng bandgap), o semiconductor (tulad ng silicon sa mga microchip at solar panel, sakto lang ang bandgap) ang isang materyal.
+ * Bioluminescent
+   * Definition: Kakayahan ng ilang buhay na organismo na gumawa at maglabas ng sarili nilang liwanag sa pamamagitan ng kemikal na reaksyon sa katawan.
+   * Paliwanag: Halimbawa nito ang mga alitaptap (fireflies), ilang uri ng kabute, at maraming hayop sa napakalalim na bahagi ng karagatan (anglerfish, ilang dikya at plankton). Hindi ito umiinit tulad ng bumbilya, kaya tinatawag itong "cold light."
+ * Blackbody Radiation
+   * Definition: Ang thermal electromagnetic radiation (init at liwanag) na inilalabas ng isang bagay dahil lamang sa kanyang temperatura.
+   * Paliwanag: Kahit hindi salamin ang isang bagay, naglalabas ito ng liwanag kapag pinainit nang husto—gaya ng bakal sa panday na nagiging pula, tapos kahel, at kapag sobrang init ay puti. Ganito rin nalalaman ng mga astronomo ang temperatura ng isang bituin base sa kulay nito.
+ * Bitrate
+   * Definition: Ang dami ng bits (data) na pinoproseso o ipinapadala bawat segundo sa isang audio o video file (karaniwang sinusukat sa kbps o Mbps).
+   * Paliwanag: Mas mataas ang bitrate ng isang kanta o video, mas malinaw at detalyado ang tunog o larawan—pero mas malaki rin ang kinakain nitong storage at internet data.
+ * Blood-Brain Barrier
+   * Definition: Isang napakasikip at piling layer ng mga cell sa paligid ng mga ugat sa utak na nagsisilbing "filter" upang hadlangan ang nakakasamang kemikal at mikrobyo mula sa dugo.
+   * Paliwanag: Parang VIP security gate ito ng utak: pinapapasok lang nito ang mahahalagang bagay tulad ng oxygen at glucose, pero hinaharang ang karamihan ng lason, bacteria, at kahit ilang gamot.
+ * Brute Force Attack
+   * Definition: Paraan ng pag-hack kung saan gumagamit ng automated program na sinusubukan ang bawat posibleng kombinasyon ng password hanggang sa mahulaan ito nang tama.
+   * Paliwanag: Ito ang dahilan kung bakit sinasabing gumamit ng mahabang password na may halong malaki/maliit na letra, numero, at simbolo—dahil habang humahaba ang password, nagiging libo-libong taon ang kailangan bago ito mahulaan ng brute force.
+Society, History & Culture
+ * Babylon
+   * Definition: Sinauna at makapangyarihang lungsod-estado sa Mesopotamia (sa kasalukuyang Iraq) na naging sentro ng agham, batas, arkitektura, at kalakalan libo-libong taon na ang nakalipas.
+   * Paliwanag: Kilala ito sa Hanging Gardens of Babylon at sa isa sa mga pinakaunang nakasulat na batas sa mundo (Code of Hammurabi).
+ * Banality
+   * Definition: Ang katangian ng pagiging sobrang karaniwan, paulit-ulit, nakakabagot, o walang bagong kaisipan.
+   * Paliwanag: Ginagamit ito para ilarawan ang mga pangungusap o palabas na "cliché" o gasgas na. Sa pilosopiya naman, sikat ang pariralang "banality of evil" na nagsasabing minsan ang malalaking kasamaan ay ginagawa ng mga ordinaryong taong "sumusunod lang sa utos" nang hindi nag-iisip.
+ * Benevolent Dictatorship
+   * Definition: Uri ng pamahalaan kung saan hawak ng iisang pinuno ang ganap na kapangyarihan, pero ginagamit niya ito upang paunlarin ang ekonomiya at kapakanan ng mamamayan imbes na para lang sa sarili.
+   * Paliwanag: Bihira ito sa kasaysayan, pero madalas gamiting halimbawa ng mga political scientist ang pamumuno ni Lee Kuan Yew sa Singapore dahil mabilis nitong pinaunlad ang bansa kahit mahigpit ang kontrol sa politika.
+ * Bountiful
+   * Definition: Sagana, masagana, o nagbibigay ng napakaraming dami (karaniwang ginagamit sa ani, pagkain, o likas na yaman).
+   * Paliwanag: Halimbawa, kung naging maganda ang ulan at sikat ng araw, nagkakaroon ng bountiful harvest ang mga magsasaka.
+Economics & Law
+ * Bootstrapping
+   * Definition: Sa negosyo, ang pagsisimula at pagpapalago ng isang kompanya gamit lamang ang sariling ipon at kita mula sa benta, nang hindi kumukuha ng malaking pautang o external investors.
+   * Paliwanag: Mahirap ito sa simula dahil limitado ang pondo, pero ang malaking bentahe nito ay 100% hawak mo pa rin ang negosyo at walang ibang boss o investor na nagdidikta sa'yo.
+ * Breach of Contract
+   * Definition: Ang paglabag o hindi pagtupad ng isang panig sa isa o higit pang napagkasunduang kondisyon sa loob ng isang legal na kontrata.
+   * Paliwanag: Halimbawa, kung pumirma ka ng kontrata sa isang contractor na tatapusin ang bahay mo sa loob ng 3 buwan pero iniwan niya itong kalahati lang nang walang sapat na dahilan, iyon ay breach of contract at pwede siyang kasuhan o singilin ng danyos.
+
+Narito ang ika-walong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backpropagation
+   * Definition: Sa machine learning at neural networks, isang algorithm na nagwawasto ng mga pagkakamali ng AI sa pamamagitan ng pag-adjust ng mga timbang (weights) nito pabalik mula sa dulo papunta sa simula.
+   * Paliwanag: Parang estudyanteng nag-aaral para sa exam: kapag mali ang sagot niya, tinitingnan niya kung saang hakbang siya nagkamali at inaayos ang diskarte niya para sa susunod na tanong. Ito ang dahilan kung bakit gumagaling ang mga AI habang sinasanay.
+ * Benzene
+   * Definition: Isang walang-kulay, madaling magliyab na kemikal na likido na gawa sa anim na carbon atoms na nakaayos sa hugis singsing (hexagon).
+   * Paliwanag: Isa ito sa pinakamahalagang pundasyon ng organic chemistry at ginagamit sa paggawa ng plastic, goma, at tina—pero mapanganib din ito dahil kilala itong nakakakanser (carcinogen) kapag madalas nalalanghap.
+ * Biomimicry
+   * Definition: Sining at agham ng pagdisenyo ng mga makabagong teknolohiya at solusyon sa pamamagitan ng paggaya sa mga estruktura at sistemang nakikita sa kalikasan.
+   * Paliwanag: Halimbawa nito ang Velcro (ginaya sa mga buto ng halaman na dumidikit sa balahibo ng aso), o ang matulis na unahan ng bullet train sa Japan (ginaya sa tuka ng ibong kingfisher para mabawasan ang ingay at hangin).
+ * Boolean
+   * Definition: Uri ng data o lohika sa computer science at matematika na may dalawang posibleng halaga lamang: TRUE (totoo) o FALSE (mali).
+   * Paliwanag: Ginagamit ito sa programming (tulad ng if statements sa Arduino o Python) at sa search engines (gamit ang AND, OR, NOT). Halimbawa: "Kung umuulan (TRUE), dalhin ang payong."
+ * Braking (Regenerative Braking)
+   * Definition: Sistema sa mga electric at hybrid na sasakyan na kumukuha ng enerhiya habang pumepreno at ibinabalik ito sa baterya imbes na masayang lang bilang init.
+   * Paliwanag: Kapag binitawan ng driver ang silinyador, gumagana nang pabaligtad ang electric motor bilang generator—pinapabagal nito ang gulong habang sabay na nagcha-charge sa baterya.
+ * Brownian Motion
+   * Definition: Ang random at patuloy na pagtalbog-talbog o paggalaw ng maliliit na partikulo na nakalutang sa loob ng likido o gas dahil sa pagbangga ng mga hindi nakikitang molekula.
+   * Paliwanag: Kung makikita mo ang alikabok na sumasayaw sa sinag ng araw sa kwarto, ganun ang hitsura ng Brownian motion. Ito ang isa sa mga unang ebidensya ni Albert Einstein na talagang totoo ang mga atom at molekula.
+Society, History & Culture
+ * Banter
+   * Definition: Masigla, magaan, at mapaglarong pag-aasaran o palitan ng mga nakakatawang biro sa pagitan ng mga magkakaibigan o katrabaho.
+   * Paliwanag: Hindi ito totoong away o pambubully; sa banter, parehong natatawa ang magkausap at paraan ito ng pagpapakita ng pagiging komportable sa isa't isa.
+ * Bastion
+   * Definition: Isang nakausling bahagi ng pader ng sinaunang kuta (fort) na nagbibigay ng magandang pwesto para bantayan at ipagtanggol ang paligid; sa talinghaga, matibay na tagapagtanggol ng isang ideya o tradisyon.
+   * Paliwanag: Makikita ito sa lumang pader ng Intramuros sa Manila (gaya ng Bastion de San Diego). Ginagamit din ito sa pangungusap tulad ng: "Ang unibersidad na ito ay bastion ng malayang pag-iisip."
+ * Belated
+   * Definition: Dumating, nangyari, o ginawa nang mas huli kaysa sa inaasahan o tamang oras.
+   * Paliwanag: Pinakapamilyar ito sa bating "Belated Happy Birthday!"—pagbati ng maligayang kaarawan na naibigay lang matapos na lumipas ang mismong araw.
+ * Burden of Proof
+   * Definition: Sa batas at debate, ang obligasyon ng isang panig na magbigay ng sapat na ebidensya upang patunayan na totoo ang kanyang paratang o pahayag.
+   * Paliwanag: Sa korte, "innocent until proven guilty"—ibig sabihin, ang burden of proof ay nasa tagausig (prosecutor), hindi sa akusado. Hindi kailangang patunayan ng akusado na inosente siya kung walang ebidensya ang nagbibintang.
+Economics & Business
+ * Barriers to Entry
+   * Definition: Mga balakid (tulad ng malaking puhunan, mahigpit na batas, o patent) na nagpapahirap sa mga bagong kompanya na pumasok at makipagkumpetensya sa isang industriya.
+   * Paliwanag: Halimbawa, napakataas ng barriers to entry sa pagtatayo ng sariling telecom company o airline dahil bilyon-bilyon ang kailangan para sa towers at eroplano—kumpara sa pagbubukas ng simpleng online shop na mababa lang ang puhunan.
+ * Break-Even Point
+   * Definition: Ang eksaktong punto sa negosyo kung saan ang kabuuang kita ay pantay na sa kabuuang gastos—walang tubo pero wala ring lugi.
+   * Paliwanag: Kung gumastos ka ng ₱10,000 para magtayo ng food cart at ₱10,000 na rin ang kabuuang benta mo, naabot mo na ang break-even point (bawi puhunan). Lahat ng ibebenta mo pagkatapos noon ay magiging kita na.
+
+Narito ang ika-siyam na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Barista? Skip—let's stick to Wikipedia terminology. Use:
+ * Barium
+   * Definition: Isang malambot at kulay-pilak na alkaline earth metal (atomic number 56) na hindi matatagpuan nang puro sa kalikasan dahil mabilis itong mag-react sa hangin at tubig.
+   * Paliwanag: Ginagamit ito sa medisina bilang barium meal (isang likidong iniinom bago mag-X-ray ng tiyan o bituka para mas malinaw makita ang loob) at sa paggawa ng kulay berdeng paputok (fireworks).
+ * Binary Search
+   * Definition: Napakabilis na algorithm sa paghahanap ng isang bagay sa isang nakaayos (sorted) na listahan sa pamamagitan ng paulit-ulit na paghahati nito sa gitna.
+   * Paliwanag: Parang paghahanap ng salita sa makapal na diksyunaryo: hindi mo binabasa mula pahina 1. Binubuksan mo ito sa gitna—kung lampas na, sa kaliwang kalahati ka titingin; kung kulang pa, sa kanang kalahati—hanggang makuha mo agad sa loob lang ng ilang hakbang.
+ * Biopsy
+   * Definition: Medikal na pamamaraan kung saan kumukuha ang doktor ng maliit na piraso ng tissue o cell mula sa katawan upang suriin ito sa ilalim ng microscope.
+   * Paliwanag: Ito ang pinaka-tiyak na paraan para malaman kung ang isang bukol o sugat ay benign (hindi delikado) o malignant (kanser).
+ * Bitumen
+   * Definition: Napakalapot, itim, at madikit na anyo ng petrolyo na natural na matatagpuan o nakukuha mula sa pagpino ng krudo (crude oil).
+   * Paliwanag: Ito ang pangunahing sangkap na pandikit sa bato at buhangin kapag gumagawa ng aspalto (asphalt) para sa mga kalsada, at ginagamit din sa mga waterproofing na pintura para sa bubong.
+ * Boiler
+   * Definition: Isang saradong tangke o sisidlan kung saan pinapainit ang tubig upang maging steam (mainit na singaw) na ginagamit sa pagpapainit o pagpapatakbo ng makina.
+   * Paliwanag: Sa mga power plant (coal, geothermal, o nuclear), ang steam mula sa malalaking boiler ang umiikot sa mga turbine para makalikha ng kuryenteng dumadaloy sa mga bahay natin.
+ * Bridge (Network Bridge)
+   * Definition: Device o software sa computer networking na nagdudugtong sa dalawang magkaibang local area network (LAN) upang kumilos sila bilang iisang malaking network.
+   * Paliwanag: Parang tulay na nagkokonekta sa dalawang magkatabing subdivision—tinitingnan nito ang mga dumadaang data (MAC address) at pinapadaan lang ang mga kailangan talagang pumunta sa kabilang side para hindi bumagal ang koneksyon.
+Society, History & Culture
+ * Balkans
+   * Definition: Malawak na heograpikal at kultural na rehiyon sa Timog-Silangang Europa (tulad ng Greece, Croatia, Serbia, at Bulgaria).
+   * Paliwanag: Kilala ito sa napakayaman pero kumplikadong kasaysayan dahil nagsilbi itong tulay at tagpuan ng iba't ibang imperyo, relihiyon, at kultura sa Europa at Asya.
+ * Bicameral? Already done. Use: Belligerent
+   * Definition: Isang bansa, grupo, o tao na nasa kalagayan ng pakikipagdigma, o kumikilos nang agresibo at palaban.
+   * Paliwanag: Sa balitang pandaigdig, ang mga bansang kasali sa digmaan ay tinatawag na belligerent nations. Sa pang-araw-araw na usapan naman, kung sinabing belligerent ang lasing sa kanto, ibig sabihin ay naghahamon na ito ng away.
+ * Bohemian
+   * Definition: Tumutukoy sa isang tao (madalas artista, musikero, o manunulat) na namumuhay nang malaya, simple, hindi sumusunod sa karaniwang uso o patakaran ng lipunan, at nakatuon sa sining.
+   * Paliwanag: Dito galing ang sikat na Boho (bohemian) fashion at home decor style—makulay, komportable, may halong etniko, at malikhain imbes na pormal o mahigpit.
+ * Bully
+   * Definition: Tao na paulit-ulit na gumagamit ng lakas, posisyon, o salita upang manakot, manakit, o mamahiya ng mas mahinang tao.
+   * Paliwanag: Bukod sa pisikal na pambubully sa eskwelahan, nangyayari rin ito online (cyberbullying) sa pamamagitan ng masasakit na komento, pagkalat ng tsismis, o pamamahiya sa social media.
+Economics & Law
+ * Barter? Already done. Use: Brokerage
+   * Definition: Negosyo o serbisyo ng isang broker (tulad ng stockbroker o real estate broker) na nagsisilbing tulay sa pagitan ng bumibili at nagbebenta kapalit ng maliit na bayad o komisyon.
+   * Paliwanag: Halimbawa, hindi ka basta makakabili ng shares ng Jollibee o SM nang direkta sa kompanya; kailangan mong dumaan sa isang licensed stock brokerage app o opisina para sila ang magproseso ng pagbili mo.
+ * Bylaw
+   * Definition: Mga panloob na patakaran o batas na ginawa ng isang organisasyon, kompanya, homeowner's association (HOA), o lokal na pamahalaan upang pamahalaan ang sarili nitong mga miyembro.
+   * Paliwanag: Hindi ito pambansang batas na ginawa ng Kongreso—sariling "house rules" ito ng isang grupo o subdivision (halimbawa: bawal mag-park sa gitna ng kalsada o kailangan magbayad ng buwanang association dues).
+
+Narito ang ika-sampung batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backlighting
+   * Definition: Teknolohiya sa mga display (tulad ng LCD TV, monitor, at laptop keyboard) na nagbibigay ng liwanag mula sa likod ng screen o keys para madaling makita.
+   * Paliwanag: Hindi katulad ng OLED screen na ang bawat pixel ay gumagawa ng sariling ilaw, ang ordinaryong LCD screen ay kailangan ng backlight sa likod—kaya kapag madilim ang eksena, minsan mukhang dark gray pa rin ito imbes na purong itim.
+ * Basalt
+   * Definition: Maitim, pino, at matigas na igneous rock na nabuo mula sa mabilis na paglamig ng lava sa ibabaw ng lupa o sa ilalim ng karagatan.
+   * Paliwanag: Ito ang pinakakaraniwang bato sa sahig ng karagatan sa buong mundo. Dahil matigas ito at hindi madaling madurog, madalas itong dinudurog para gawing graba sa mga kalsada at semento.
+ * Benzodiazepine
+   * Definition: Grupo ng mga gamot na nagpapakalma sa central nervous system upang gamutin ang matinding anxiety, hindi makatulog (insomnia), o kombulsyon (seizures).
+   * Paliwanag: Pinapabagal nito ang sobrang bilis na aktibidad ng utak para kumalma ang pasyente. Mahigpit itong binabantayan ng doktor at kailangan ng reseta dahil nakakaadik ito kapag ginamit nang matagal o walang gabay.
+ * Binary Tree
+   * Definition: Sa computer science, isang uri ng data structure na parang nakabaligtad na puno kung saan ang bawat punto (node) ay maaaring magkaroon ng pinakamaraming dalawang sanga (left at right child).
+   * Paliwanag: Parang tournament bracket o family tree na may maximum 2 anak bawat magulang. Ginagamit ito ng mga programmer para ayusin ang data nang mabilis mahanap, tulad ng sa database indexes at file systems.
+ * Biohazard
+   * Definition: Anumang biyolohikal na sangkap (tulad ng virus, bacteria, dugo, o dumi ng ospital) na may panganib sa kalusugan ng tao, hayop, o kalikasan.
+   * Paliwanag: Makikita mo ang sikat na dilaw o pulang biohazard symbol sa mga dilaw na trash bin ng ospital, laboratoryo, at mga ginamit na karayom (sharps container) para magbigay ng babala na hindi ito dapat hawakan nang basta-basta.
+ * Blackout
+   * Definition: Ganap na pagkawala ng kuryente sa isang lugar o lungsod (power outage); sa medisina, pansamantalang pagkawala ng malay o alaala.
+   * Paliwanag: Sa kuryente, nangyayari ito kapag bumagsak ang power grid dahil sa bagyo o sobrang taas ng demand. Sa tao naman, maaari itong mangyari dahil sa sobrang pag-inom ng alak o matinding pagod at stress sa utak.
+Society, History & Culture
+ * Babushka
+   * Definition: Salitang Ruso na nangangahulugang "lola" o matandang babae, at tumutukoy rin sa tradisyonal na headscarf (batal o panyo sa ulo) na nakatali sa ilalim ng baba.
+   * Paliwanag: Madalas din itong iugnay sa mga Matryoshka dolls (yung mga wooden Russian nesting dolls na may mas maliliit na manika sa loob ng isa't isa).
+ * Benevolent
+   * Definition: Nagpapakita ng kabutihan, malasakit, at pagnanais na makagawa ng mabuti sa iba nang walang masamang intensyon.
+   * Paliwanag: Kung mayroon kang benevolent boss o mentor, ibig sabihin ay maalaga siya, patas, at talagang gustong umunlad ka imbes na pagsamantalahan ka lang.
+ * Boisterous
+   * Definition: Maingay, masigla, at punong-puno ng enerhiya—madalas mahirap patahimikin o pigilan.
+   * Paliwanag: Magandang salita ito para ilarawan ang masayang party, mga batang naglalaro sa playground, o malalakas na alon sa dagat kapag mahangin.
+ * Bucolic
+   * Definition: Tumutukoy sa tahimik, maganda, at payak na buhay sa probinsya o bukirin.
+   * Paliwanag: Kung pumunta ka sa isang lugar na puno ng berdeng palayan, malinis na hangin, kubo, at malayo sa ingay at traffic ng siyudad, matatawag mong bucolic ang paligid doon.
+Economics & Law
+ * Bootleg
+   * Definition: Produktong ilegal na ginawa, kinopya, o ibinebenta nang walang pahintulot ng orihinal na may-ari (pirated o peke).
+   * Paliwanag: Nagsimula ang salitang ito sa ilegal na pagbebenta ng alak noon (itinatago sa bota o boot). Ngayon, tumutukoy ito sa mga pirated na DVD, pekeng sapatos, o ilegal na kopya ng software at kanta.
+ * Bottom Line
+   * Definition: Sa accounting at negosyo, ang pinakahuling numero sa dulo ng income statement na nagpapakita ng net income (kabuuang tubo o lugi matapos ibawas ang lahat ng gastos at buwis).
+   * Paliwanag: Dahil ito ang nasa pinakababa ng papel, ginagamit na rin ang pariralang "the bottom line is..." sa araw-araw na usapan para sabihing "ang pinakapunto o pinakamahalaga ay..."
+
+Narito ang ika-labing-isang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Bandwidth Throttling
+   * Definition: Sinasadyang pagbagal ng bilis ng internet connection ng isang Internet Service Provider (ISP) o administrator ng network.
+   * Paliwanag: Ginagawa ito kapag naabot mo na ang data cap mo sa plan (halimbawa, biglang bumabagal ang net sa 256 kbps), o kapag may malalaking pag-download para hindi maubos ang bandwidth ng ibang gumagamit sa parehong network.
+ * Bessel Function
+   * Definition: Espesyal na pamilya ng mga mathematical functions na ginagamit sa physics at engineering upang ilarawan ang mga alon at vibration sa mga bilog o cylinder na bagay.
+   * Paliwanag: Halimbawa, kung ang simpleng alon ng gitara (isang tuwid na linya) ay inilalarawan ng sine wave, ang pag-alog naman ng balat ng drum, pagkulo ng tubig sa bilog na kaldero, o ang pagkalat ng Wi-Fi signal sa antenna ay ginagamitan ng Bessel function.
+ * Biogas
+   * Definition: Pinaghalong gas (pangunahing methane at carbon dioxide) na nabubuo mula sa natural na pagkabulok ng organikong bagay tulad ng dumi ng hayop, tira-tirang pagkain, at halaman sa isang lugar na walang oxygen.
+   * Paliwanag: Magandang halimbawa ito ng renewable energy sa mga farm—ang dumi ng baboy o manok sa loob ng digester tank ay gumagawa ng biogas na pwedeng ipampaluto sa kalan o pang-andar ng generator.
+ * BJT (Bipolar Junction Transistor)
+   * Definition: Isang uri ng transistor na gumagamit ng parehong electrons at holes upang palakasin (amplify) ang signal o gumana bilang electronic switch.
+   * Paliwanag: Sa mga basic Arduino at electronics project, ito ang ginagamit (tulad ng sikat na 2N2222 o BC547) kapag gusto mong patakbuhin ang mas malakas na motor o buzzer gamit ang maliit na kuryente mula sa Arduino pin.
+ * Blizzard
+   * Definition: Matindi at mapanganib na bagyo ng niyebe (snowstorm) na may napakalakas na hangin (karaniwang 56 km/h o higit pa) at halos zero na visibility na tumatagal nang hindi bababa sa tatlong oras.
+   * Paliwanag: Hindi ito simpleng pag-ulan ng snow. Dahil sa sobrang lakas ng hangin na nagpapalipad ng niyebe, halos puti na lang ang makikita mo (whiteout) at napakabilis bumaba ng temperatura kaya delikadong lumabas.
+ * Botnet
+   * Definition: Malaking network ng mga computer, cellphone, o smart device na nahack at lihim na kinokontrol ng isang attacker nang hindi alam ng mga may-ari.
+   * Paliwanag: Parang "hukbo ng mga zombie computer." Ginagamit ito ng mga hacker para sabay-sabay na atakehin at pabagsakin ang isang website (DDoS attack) o magpadala ng milyon-milyong spam email.
+Society, History & Culture
+ * Bazaar
+   * Definition: Tradisyonal at bukas na pamilihan na puno ng maliliit na tindahan at stall, na orihinal na nagmula sa Middle East at Asya.
+   * Paliwanag: Sa Pilipinas, pamilyar ito tuwing Pasko o pista (Christmas bazaar), kung saan maraming maliliit na negosyante ang sama-samang nagbebenta ng damit, pagkain, at handmade na gamit sa isang lugar.
+ * Benevolent Assimilation
+   * Definition: Ang opisyal na patakaran ni US President William McKinley noong 1898 na nag-aangkin sa Pilipinas matapos bilhin ito mula sa Espanya, sa dahilang "turuan at paunlarin" daw ang mga Pilipino.
+   * Paliwanag: Mahalagang bahagi ito ng kasaysayan ng Pilipinas. Kahit maganda pakinggan ang salitang "benevolent" (mabait), ito ang naging mitsa ng Philippine-American War dahil gusto na ng mga Pilipinong maging malaya matapos ang rebolusyon laban sa Espanya.
+ * Bicameral? Already done. Use: Blues
+   * Definition: Genre ng musika na nilikha ng mga African American sa Timog ng Estados Unidos noong dulo ng ika-19 na siglo, na kilala sa malungkot at madamdaming himig, gitara, at 12-bar chord structure.
+   * Paliwanag: Ito ang "ninuno" ng napakaraming modernong musika ngayon—mula sa jazz, rock and roll, R&B, hanggang sa hip-hop.
+ * Burial Mound
+   * Definition: Artipisyal na bunton o burol ng lupa at bato na itinayo sa ibabaw ng libingan noong sinaunang panahon.
+   * Paliwanag: Bago pa naimbento ang mga sementadong nitso at pyramid, maraming sinaunang kultura sa Europa, Asya, at Amerika ang gumagawa ng malalaking burol ng lupa para parangalan at ingatan ang mga labi ng kanilang mga pinuno.
+Economics & Law
+ * Black Market
+   * Definition: Ang ilegal o tagong sistema ng pagbili at pagbebenta ng mga produkto at serbisyo na lumalabag sa batas o umiiwas sa regulasyon at buwis ng gobyerno.
+   * Paliwanag: Dito madalas ibinebenta ang mga ipinagbabawal na bagay, mga smuggled na produkto, o kahit legal na ticket na sobrang mahal ang patong (scalping).
+ * Blue-Chip Stock
+   * Definition: Shares ng isang napakalaki, matatag, at respetadong kompanya na may mahabang kasaysayan ng matibay na kita at regular na pagbibigay ng dibidendo (dividends).
+   * Paliwanag: Galing ang tawag sa blue chips sa poker (na siyang pinakamataas ang halaga). Sa Pilipinas, halimbawa nito ang mga dambuhalang kompanya tulad ng SM, Ayala, BDO, o Jollibee—mas mababa ang risk kumpara sa maliliit at bagong kompanya.
+
+Narito ang ika-labindalawang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Back-EMF (Back Electromotive Force)
+   * Definition: Boltaheng nabubuo nang pabaligtad sa isang electric motor o coil (tulad ng relay) kapag biglang pinutol ang kuryente dito o habang umiikot ito.
+   * Paliwanag: Ito ang dahilan kung bakit kailangan ng flyback diode kapag nagkokonekta ng motor o relay sa Arduino o microcontroller—kung wala ito, ang biglaang "sipa" ng pabaligtad na boltahe ay pwedeng sumira sa transistor o sa mismong Arduino board.
+ * Bactericide
+   * Definition: Anumang sangkap o kemikal na direktang pumapatay ng bacteria (kumpara sa bacteriostatic na pumipigil lang sa pagdami nito).
+   * Paliwanag: Kabilang dito ang ilang malalakas na antibiotics, rubbing alcohol, at bleach (chlorox) na ginagamit sa paglilinis at pag-disinfect ng sugat o sahig.
+ * Beryllium
+   * Definition: Magaan, matigas, at kulay-abong chemical element (atomic number 4) na ginagamit sa mga aerospace part, X-ray window, at espesyal na alloy.
+   * Paliwanag: Napakahalaga nito sa paggawa ng malalaking space telescope (tulad ng mga salamin ng James Webb Space Telescope) dahil sobrang gaan ito pero hindi madaling mabali o magbago ng hugis kahit sa sobrang lamig ng kalawakan.
+ * Bioluminescence
+   * Definition: Ang proseso kung saan gumagawa ng liwanag ang mga buhay na organismo (ang mismong pangyayari o mekanismo).
+   * Paliwanag: Kung bioluminescent ang tawag sa katangian ng alitaptap o dikya, bioluminescence naman ang tawag sa mismong natural na proseso ng paggawa ng "cold light" sa katawan nila para makipag-usap, mag-akit ng kapareha, o manghuli ng pagkain sa dilim.
+ * Booting
+   * Definition: Ang proseso ng pagpapaandar ng computer o smartphone mula sa pagkapatay hanggang sa maging handa na itong gamitin ng tao.
+   * Paliwanag: May dalawang uri ito: cold boot (pagbukas mula sa totally off) at warm boot (simpleng pag-restart). Galing ang salita sa pariralang "pull oneself up by one's bootstraps" dahil parang "binubuhat" ng computer ang sarili nito para magising.
+ * Bridge (Civil Engineering)
+   * Definition: Estrukturang itinayo upang malampasan ang isang pisikal na harang—tulad ng ilog, bangin, o kalsada—nang hindi sinasara ang daanan sa ilalim nito.
+   * Paliwanag: Marami itong disenyo depende sa haba at bigat na dadalhin: beam bridge (pinakasimple, tulad ng tulay sa sapa), arch bridge (kurbadong suporta), at suspension bridge (nakabitin sa malalaking kable, tulad ng San Juanico Bridge o Golden Gate Bridge).
+Society, History & Culture
+ * Ballistic Missile
+   * Definition: Isang rocket-propelled na sandata na inilulunsad pataas sa matataas na bahagi ng atmosphere (o kalawakan) at pagkatapos ay bumabagsak sa target gamit ang gravity.
+   * Paliwanag: Iba ito sa cruise missile na lumilipad nang mababa at parang maliit na eroplano; ang ballistic missile ay gumagawa ng mataas na arko (trajectory) parang bolang inihagis pataas nang napakalakas.
+ * Bayonet
+   * Definition: Matalim na patalim o kutsilyo na idinisenyo upang ikabit sa dulo ng baril (rifle) para magamit bilang sibat sa malapitang labanan.
+   * Paliwanag: Mahalagang sandata ito noong ika-17 hanggang ika-19 na siglo dahil kapag naubusan ng bala o mabagal mag-reload ang lumang baril, nagagamit pa rin ito ng sundalo bilang espada o sibat.
+ * Bellwether
+   * Definition: Isang tao, bagay, o pangyayari na nagsisilbing palatandaan o nangungunang senyales kung saan papunta ang isang mas malaking trend o sitwasyon.
+   * Paliwanag: Galing ito sa lumang kaugalian ng paglalagay ng kampanilya (bell) sa leeg ng nangungunang tupa (wether) para malaman ng pastol kung nasaan ang buong kawan. Sa eleksyon o stock market, ang isang bellwether province o stock ay madalas tumatama sa kung ano ang magiging resulta ng buong bansa o merkado.
+ * Byline
+   * Definition: Maikling linya sa isang artikulo sa dyaryo, magasin, o website na nagpapakita ng pangalan ng manunulat (at minsan ay petsa o posisyon nito).
+   * Paliwanag: Ito ang "credit" o pirma ng journalist para malaman ng mambabasa kung sino ang may-akda at responsable sa impormasyong nakasulat.
+Economics & Law
+ * Balance of Trade
+   * Definition: Ang pagkakaiba sa pagitan ng kabuuang halaga ng mga produktong ibinebenta ng isang bansa sa labas (exports) at ng mga binibili nito mula sa labas (imports).
+   * Paliwanag: Kapag mas malaki ang export kaysa import, may trade surplus (kumikita ang bansa). Kapag mas malaki naman ang import kaysa export, may trade deficit (mas maraming perang lumalabas sa bansa kaysa pumapasok).
+ * Bylaw? Already done. Use: Bailout
+   * Definition: Malaking pinansyal na tulong (madalas mula sa gobyerno o central bank) na ibinibigay sa isang malaking kompanya o bangko na malapit nang bumagsak upang hindi nito madamay ang buong ekonomiya.
+   * Paliwanag: Sikat dito ang pariralang "too big to fail"—kung bumagsak kasi ang isang napakalaking bangko, mawawalan ng ipon ang milyon-milyong tao at babagsak din ang ibang negosyo, kaya minsan napipilitan ang gobyerno na saluhin ito gamit ang pondo ng bayan.
+
+Narito ang ika-labintatlong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Bandpass Filter
+   * Definition: Elektronikong circuit o signal processor na nagpapadaan ng mga signal na nasa loob lang ng isang partikular na saklaw ng frequency at hinaharang ang mga masyadong mababa o masyadong mataas.
+   * Paliwanag: Parang "guard" sa concert na pinapapasok lang ang nasa eksaktong ticket tier. Ginagamit ito sa mga radyo, speaker, at audio equalizer para malinaw mong marinig ang eksaktong boses o station na gusto mo nang walang static o ingay.
+ * Bioengineering
+   * Definition: Larangan na pinagsasama ang engineering at biology/medicine upang makagawa ng mga bagong kasangkapan, gamot, o solusyon para sa kalusugan at kalikasan.
+   * Paliwanag: Kabilang dito ang paggawa ng artificial limbs (prosthetics), pacemakers para sa puso, at pag-engineer ng mga halamang mas matibay sa bagyo o peste.
+ * Bistable Multivibrator
+   * Definition: Sa electronics, isang circuit na may dalawang matatag na estado (ON o OFF, 0 o 1) at nananatili sa huling estado nito hanggang sa bigyan ng bagong trigger signal.
+   * Paliwanag: Mas kilala ito sa tawag na Flip-Flop. Ito ang pinaka-simpleng "memory cell" sa mga computer—parang switch ng ilaw sa pader na nananatiling naka-ON hanggang sa pindutin mo ulit para maging OFF.
+ * Boron
+   * Definition: Isang metalloid chemical element (atomic number 5) na hindi madalas makita nang puro sa kalikasan at mahalaga sa paggawa ng matibay na salamin at semiconductors.
+   * Paliwanag: Ginagamit ito sa paggawa ng borosilicate glass (tulad ng Pyrex na hindi nababasag sa biglaang init) at bilang sangkap sa doping ng silicon para makagawa ng mga microchip.
+ * Brine
+   * Definition: Tubig na may napakataas na konsentrasyon ng asin (mas maalat kaysa sa karaniwang tubig-dagat).
+   * Paliwanag: Ginagamit ito sa pagpreserba ng pagkain (tulad ng atsara, bagoong, at itlog na maalat) dahil hindi kayang mabuhay ng maraming bacteria sa sobrang alat na tubig. Ginagamit din ito sa desalination (ang sobrang alat na natitira kapag ginawang tubig-inumin ang tubig-dagat).
+ * Bytecode
+   * Definition: Intermediate na uri ng code na mas madaling basahin ng computer kaysa sa source code ng programmer, na idinisenyo upang patakbuhin ng isang virtual machine.
+   * Paliwanag: Ito ang dahilan kung bakit pwedeng tumakbo ang isang program (tulad ng Java o Python) sa Windows, Mac, at Linux nang hindi na kailangang isulat ulit mula sa simula—dahil bytecode ang binabasa ng interpreter sa bawat device.
+Society, History & Culture
+ * Balladry? Skip—already have Ballad. Use: Bards
+   * Definition: Sa sinaunang kultura (lalo na sa Europa at Celtic tribes), mga propesyonal na makata, mang-aawit, at tagakuwento na nag-iikot upang ibahagi ang kasaysayan at alamat sa pamamagitan ng tula at kanta.
+   * Paliwanag: Bago pa naimbento ang mga libro at dyaryo, sila ang "buhay na library" at balita ng bayan—kung gusto mong malaman ang tungkol sa mga bayani at digmaan, makikinig ka sa isang bard.
+ * Benevolent Sexism
+   * Definition: Uri ng pagtingin sa kasarian na mukhang mabait, magalang, o maprotekta sa ibabaw, pero sa ilalim ay naglalagay pa rin ng stereotype na mas mahina o limitado ang isang kasarian (kadalasang babae).
+   * Paliwanag: Halimbawa, ang pagsasabing "Kailangan laging protektahan ng lalaki ang babae dahil mas marupok at emosyonal sila." Maganda ang intensyon pakinggan, pero nililimitahan pa rin nito ang kakayahan ng babae bilang malayang indibidwal.
+ * Bibliophile
+   * Definition: Isang tao na labis na nagmamahal, nagbabasa, at nangongolekta ng mga libro.
+   * Paliwanag: Hindi lang ito simpleng "mahilig magbasa"—pinapahalagahan din ng bibliophile ang amoy, papel, disenyo ng pabalat, at kasaysayan ng mga lumang aklat.
+ * Blason (Blazon)
+   * Definition: Ang pormal at espesyal na paglalarawan (at sining ng pagguhit) ng mga simbolo, kulay, at disenyo sa isang coat of arms (eskudo ng pamilya, bayan, o kaharian).
+   * Paliwanag: Sa sinaunang Europa, ginagamit ito sa mga kalasag at bandila para malaman agad sa malayo kung aling pamilya o kaharian ang paparating sa labanan.
+Economics & Law
+ * Beneficiary
+   * Definition: Ang tao o organisasyon na legal na itinakdang tatanggap ng pera, ari-arian, o benepisyo mula sa isang insurance policy, mana (will), o trust.
+   * Paliwanag: Kapag kumuha ka ng life insurance, tinatanong ka kung sino ang iyong beneficiary (halimbawa, asawa, anak, o magulang)—sila ang makakatanggap ng pera kapag may nangyari sa'yo.
+ * Bilateral Trade
+   * Definition: Direktang palitan ng mga produkto at serbisyo sa pagitan lamang ng dalawang bansa, na karaniwang ginagabayan ng isang pormal na kasunduan.
+   * Paliwanag: Madalas itong gamitin para mabawasan ang tariff (buwis sa pagpasok ng produkto) sa pagitan ng dalawang magkaibigang bansa para mas mura nilang maibenta ang kani-kanilang kalakal sa isa't isa.
+
+Narito ang ika-labing-apat na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backplane
+   * Definition: Isang malaking circuit board na naglalaman ng maraming connector at slot upang pagdugtungin nang sabay-sabay ang iba't ibang computer card o module nang hindi na kailangan ng maraming magulong wire.
+   * Paliwanag: Parang isang power strip pero para sa data at kuryente sa loob ng malalaking server, telecom rack, o industrial computer—pinapadali nito ang pagpalit o pag-upgrade ng sirang card nang mabilis.
+ * Barium? Already done. Use: Beta Decay
+   * Definition: Uri ng radioactive decay kung saan nagbabago ang isang neutron sa loob ng atom patungong proton (o kabaligtaran) habang naglalabas ng mabilis na electron (beta particle).
+   * Paliwanag: Dahil nagpapalit ang bilang ng protons sa gitna ng atom, nagbabago rin ang mismong element—halimbawa, sa Carbon-14 dating, unti-unting nagiging Nitrogen ang Carbon-14 sa pamamagitan ng beta decay kaya nalalaman ng mga siyentipiko kung gaano katanda ang isang fossil.
+ * Bioavailability
+   * Definition: Sa medisina at nutrisyon, ang porsyento o dami ng isang gamot o bitamina na talagang nakakapasok sa daluyan ng dugo at nagagamit ng katawan matapos inumin o kainin.
+   * Paliwanag: Halimbawa, ang gamot na itinuturok nang direkta sa ugat (IV) ay may 100% bioavailability. Ang tabletang iniinom naman ay madalas mas mababa ang porsyento dahil bahagi nito ay nasisira muna ng acid sa tiyan o sinasala ng atay.
+ * Blastocyst
+   * Definition: Maagang yugto ng pag-unlad ng isang embryo (mga 5 hanggang 6 na araw pagkatapos ng fertilization sa tao) na binubuo ng bilog na grupo ng mga cell na may likido sa gitna.
+   * Paliwanag: Ito ang yugto kung kailan kumakapit (implant) ang bagong buhay sa pader ng matris (uterus) ng ina upang magsimula nang lumaki bilang sanggol.
+ * Broadcast
+   * Definition: Pagpapadala ng signal, tunog, video, o data mula sa isang pinagmulan papunta sa lahat ng nakikinig o nakakonekta sa isang network nang sabay-sabay.
+   * Paliwanag: Sa TV at radyo, iisang tower ang nagpapadala para mapanood o mapakinggan ng lahat ng may antenna. Sa Wi-Fi at LAN, nagpapadala rin ng broadcast packet ang router kapag gusto nitong magtanong o magbigay ng mensahe sa lahat ng device sa bahay.
+ * Buck Converter
+   * Definition: Isang switching voltage regulator circuit na nagpapababa (step-down) ng DC voltage mula sa mas mataas na boltahe papunta sa mas mababang boltahe nang may mataas na efficiency.
+   * Paliwanag: Kumpara sa lumang linear regulator (tulad ng 7805 na sobrang umiinit at sinasayang ang sobrang kuryente), ang buck converter (tulad ng sikat na LM2596 module) ay halos hindi umiinit—napakahusay gamitin kapag gusto mong gawing 5V ang 12V baterya para sa Arduino o cellphone charger.
+Society, History & Culture
+ * Backlash
+   * Definition: Matindi, biglaan, at negatibong reaksyon ng publiko o ng isang grupo laban sa isang bagong patakaran, desisyon, ideya, o kontrobersyal na pahayag.
+   * Paliwanag: Madalas itong nangyayari sa social media o politika—halimbawa, kapag nagtaas ng presyo nang walang pasabi ang isang sikat na app o brand, at agad silang binatikos at ni-boycott ng mga user.
+ * Benevolent? Already done. Use: Bigotry
+   * Definition: Matigas at hindi makatwirang pagtanggi o galit laban sa mga taong may ibang paniniwala, lahi, relihiyon, o pinanggalingan.
+   * Paliwanag: Higit pa ito sa simpleng bias—ang bigot ay taong ayaw talagang makinig sa paliwanag o ebidensya at itinuturing nang mas mababa ang iba dahil lang sa pagkakaiba nila.
+ * Bountiful? Already done. Use: Bravery
+   * Definition: Ang lakas ng loob at determinasyon na harapin ang takot, panganib, sakit, o mahihirap na sitwasyon.
+   * Paliwanag: Ang katapangan ay hindi ang kawalan ng takot, kundi ang pagpiling gawin ang tama o kailangan kahit natatakot ka pa.
+ * Bygone
+   * Definition: Tumutukoy sa isang panahon, pangyayari, o bagay na matagal nang lumipas at hindi na babalik pa.
+   * Paliwanag: Pamilyar ito sa kasabihang "Let bygones be bygones"—ibig sabihin, kalimutan at patawarin na ang mga lumipas na samaan ng loob o away.
+Economics & Law
+ * Backlog
+   * Definition: Naipong listahan ng mga trabaho, order, o kaso sa korte na hindi pa natatapos o naipoproseso dahil mas mabilis ang pagpasok ng bago kaysa sa bilis ng pagtapos.
+   * Paliwanag: Halimbawa, kapag sinabing may backlog sa paglabas ng passport o lisensya, ibig sabihin ay maraming nakapilang aplikante na naghihintay pang maproseso.
+ * Bounty
+   * Definition: Pabuya o gantimpalang pera na iniaalok ng gobyerno, kompanya, o organisasyon para sa sinumang makakahuli ng kriminal, makakahanap ng nawawala, o makakadiskubre ng malaking bug.
+   * Paliwanag: Sa mundo ng teknolohiya at cybersecurity, sikat ang Bug Bounty programs—binabayaran ng malalaking kompanya (tulad ng Google o Meta) ang mga ethical hacker na makakahanap at magrereport ng security flaw sa kanilang app bago pa ito magamit ng masasamang hacker.
+
+Narito ang ika-labinlimang batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Boost Converter
+   * Definition: Isang switching voltage regulator circuit na nagpapataas (step-up) ng DC voltage mula sa mababang boltahe papunta sa mas mataas na boltahe.
+   * Paliwanag: Kabaligtaran ito ng buck converter. Halimbawa, kung mayroon ka lang 3.7V na lithium battery pero kailangan mong paandarin ang 5V o 12V na device (gaya ng sa loob ng power bank), boost converter ang nagpapataas ng boltahe habang bumababa naman nang kaunti ang maximum current.
+ * Branching
+   * Definition: Sa programming at version control (tulad ng Git), ang paggawa ng hiwalay na kopya o linya ng pag-develop ng code upang makapagdagdag ng bagong feature o mag-ayos ng bug nang hindi ginugulo ang main version.
+   * Paliwanag: Parang pagsasanga ng kalsada: maaari kang mag-eksperimento sa bagong branch para subukan ang bagong ideya. Kapag gumana nang maayos at walang sira, tsaka mo lang ito isasama (merge) pabalik sa main app.
+ * Bronchioles
+   * Definition: Ang napakaliit at manipis na sanga ng mga daluyan ng hangin sa loob ng baga na nagdadala ng oxygen direkta papunta sa mga alveoli (air sacs).
+   * Paliwanag: Kung ibabaligtad mo ang isang puno, ang trunk ay ang trachea (lalamunan), ang malalaking sanga ay bronchi, at ang pinakamaliliit na sanga na dulo ay ang bronchioles. Dito nagkakaroon ng paninikip kapag inaatake ng hika (asthma) ang isang tao.
+ * Bus (Computing)
+   * Definition: Isang sistema ng mga wire, track sa motherboard, o communication protocol na naglilipat ng data at kuryente sa pagitan ng CPU, memory (RAM), at iba pang bahagi ng computer.
+   * Paliwanag: Parang literal na pampublikong kalsada o bus na dinadaanan ng mga pasahero (data). Halimbawa nito ang USB (Universal Serial Bus), I2C, at SPI na ginagamit para makipag-usap ang mga sensor at screen sa Arduino.
+ * Bypass Capacitor
+   * Definition: Capacitor na ikinakabit malapit sa power pin ng isang chip o IC upang ilihis (shunt) ang high-frequency noise papunta sa ground at panatilihing malinis at steady ang boltahe.
+   * Paliwanag: Kapag biglang humila ng kuryente ang isang microcontroller, parang mini-reservoir ito na nagbibigay agad ng dagdag na charge para hindi mag-reset o magloko ang chip dahil sa biglaang pagbaba ng boltahe.
+ * Bacterium? Skip—already have Bacteria. Use: Bromine
+   * Definition: Isang nakakalasong halogen chemical element (atomic number 35) na isa sa dalawang element lamang sa periodic table na nasa likidong anyo sa room temperature (ang isa ay mercury).
+   * Paliwanag: Maitim na mapula-pula ang kulay nito at napakasangsang ng amoy. Ginagamit ang mga compound nito sa paggawa ng flame retardants (para hindi madaling magliyab ang plastic at tela sa electronics) at pangkontrol ng lumot sa swimming pool.
+Society, History & Culture
+ * Ballot Box
+   * Definition: Isang selyado at ligtas na kahon kung saan inihuhulog ng mga botante ang kanilang napunan na balota tuwing eleksyon.
+   * Paliwanag: Nilalagyan ito ng selyo at binabantayan ng mga poll watcher upang matiyak na walang makakabukas, makakabawas, o makakapagdagdag ng pekeng boto bago ang opisyal na bilangan.
+ * Bicameral? Already done. Use: Bestseller
+   * Definition: Isang libro, album, o produkto na kabilang sa pinakamabilis at pinakamaraming naibenta sa loob ng isang takdang panahon.
+   * Paliwanag: Karaniwan itong sinusukat ng mga kilalang listahan tulad ng New York Times Best Sellers. Ang pagiging bestseller ay nagpapakita ng popularidad sa merkado, bagaman hindi ito palaging garantiya na ito ang pinakamaganda ang kalidad.
+ * Bicultural
+   * Definition: Tumutukoy sa isang tao, pamilya, o lipunan na namumuhay at kumikilala sa dalawang magkaibang kultura nang sabay.
+   * Paliwanag: Halimbawa, ang isang batang ipinanganak sa abroad pero may mga magulang na Pilipino—nakasanayan niya ang kultura ng bansang kinalakihan niya habang pinapanatili rin ang pagpapahalaga, wika, at tradisyon ng pamilyang Pilipino.
+ * Brinkmanship
+   * Definition: Estratehiya sa politika o diplomasya kung saan sadyang itinutulak ng isang bansa ang isang mapanganib na sitwasyon hanggang sa "bingit ng digmaan" upang pilitin ang kalaban na umatras o pumayag sa gusto nito.
+   * Paliwanag: Parang larong "chicken" kung saan dalawang kotse ang diretso sa isa't isa—ang unang mag-swerve o matakot ang talo. Sikat na halimbawa nito ang Cuban Missile Crisis noong Cold War.
+Economics & Law
+ * Bill of Lading
+   * Definition: Napakahalagang legal na dokumento na inilalabas ng carrier (barko o eroplano) sa nagpadala (shipper) na nagsisilbing resibo ng kargamento, kontrata ng pagbiyahe, at katibayan ng pagmamay-ari.
+   * Paliwanag: Kapag nag-import ka ng paninda mula sa ibang bansa sa pamamagitan ng barko, hindi mo makukuha ang container sa port kung wala kang maipapakitang Bill of Lading.
+ * Burden
+   * Definition: Mabigat na responsibilidad, gastusin, o tungkulin na kailangang dalhin o bayaran ng isang tao, kompanya, o gobyerno.
+   * Paliwanag: Sa ekonomiks, madalas marinig ang tax burden—ito ang bigat ng buwis na nararamdaman ng mga mamamayan o negosyo kapag mataas ang sinisingil ng estado.
+
+Narito ang ika-labing-anim na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backscatter
+   * Definition: Ang pagbabalik o pagtalbog ng mga alon, partikulo, o signal (tulad ng liwanag, radar, o X-ray) pabalik sa direksyon kung saan ito nanggaling.
+   * Paliwanag: Ito ang dahilan kung bakit nakakabulag kapag nag-high beam ka ng kotse sa makapal na hamog (fog)—tumatalbog pabalik sa mata mo ang liwanag sa maliliit na patak ng tubig. Ginagamit din ito sa RFID tags at airport scanners.
+ * Biomarker
+   * Definition: Isang nasusukat na indikasyon sa katawan (tulad ng protina sa dugo, gene, o presyon ng dugo) na nagpapakita ng normal na proseso, sakit, o reaksyon ng katawan sa gamot.
+   * Paliwanag: Parang "check engine light" ng katawan. Halimbawa, ang mataas na blood sugar ay biomarker para sa diabetes, at ang mataas na cholesterol ay biomarker para sa panganib sa puso.
+ * Black Box
+   * Definition: Sa science at engineering, isang device o sistema na tinitingnan lang mula sa input at output nito nang hindi alam o nakikita ang eksaktong nangyayari sa loob.
+   * Paliwanag: Madalas itong gamitin sa AI (dahil minsan kahit ang developer ay hindi eksaktong maipaliwanag kung bakit iyon ang sagot ng neural network). Sa eroplano naman, ang black box ay ang kulay kahel na flight recorder na nagtatala ng data at usapan ng piloto para masuri kung may aksidente.
+ * Boltzmann Constant
+   * Definition: Pangunahing constant sa physics (kB) na nag-uugnay sa karaniwang kinetic energy (galaw) ng mga molekula sa loob ng gas sa temperatura nito.
+   * Paliwanag: Ito ang tulay na nagpapaliwanag sa matematika kung bakit kapag tumaas ang temperatura ng hangin o tubig, mas mabilis ding gumalaw at magbanggaan ang mga atom sa loob nito.
+ * Bridge Rectifier
+   * Definition: Isang circuit na gumagamit ng apat na diode na nakaayos sa hugis diamante upang gawing Direct Current (DC) ang Alternating Current (AC).
+   * Paliwanag: Ito ang mahalagang bahagi sa loob ng halos lahat ng cellphone charger at laptop adapter—dinadala nito ang pabago-bagong AC na kuryente mula sa saksakan at ginagawang diretso at ligtas na DC na kayang tanggapin ng baterya mo.
+ * Burette
+   * Definition: Mahaba, manipis, at may sukat (graduated) na salaming tubo na may gripo (stopcock) sa ibaba na ginagamit sa chemistry lab upang magpatak ng eksaktong dami ng likido.
+   * Paliwanag: Ginagamit ito sa eksperimentong tinatawag na titration, kung saan isang patak lang ng acid o base ang pwedeng magpabago sa kulay ng solusyon para malaman ang eksaktong konsentrasyon nito.
+Society, History & Culture
+ * Banal
+   * Definition: Masyadong karaniwan, paulit-ulit, at walang orihinalidad kaya nagiging nakakabagot o walang dating.
+   * Paliwanag: Halimbawa, ang isang movie review na puno ng mga linyang "Ang ganda, nakakaiyak, sulit panoorin" nang walang bagong paliwanag ay matatawag na banal.
+ * Barbarism
+   * Definition: Kawalan ng sibilisasyon, kultura, o respeto sa batas; o labis na kalupitan at karahasan sa kapwa.
+   * Paliwanag: Noong sinaunang Greece, ginagamit lang nila ang salitang barbarian sa sinumang hindi nagsasalita ng Greek. Sa modernong panahon, tumutukoy na ito sa mararahas at hindi makataong gawain.
+ * Baton
+   * Definition: Maikling patpat o pamalo na ginagamit ng konduktor ng orkestra, pulis, o ng mga runner sa relay race.
+   * Paliwanag: Sa relay race, ipinapasa ng tumatakbong atleta ang baton sa kasunod niyang kakampi—kaya nagmula rin dito ang idyomang "passing the baton" (pagpapasa ng responsibilidad o pamumuno sa susunod na henerasyon).
+ * Bilingual Education
+   * Definition: Sistema ng pagtuturo sa eskwelahan kung saan gumagamit ng dalawang wika sa pagtuturo ng mga akademikong subject (tulad ng Math at Science).
+   * Paliwanag: Pamilyar ito sa Pilipinas kung saan ginagamit pareho ang English at Filipino (o lokal na wika) upang mas madaling maintindihan ng mga bata ang aralin habang nasasanay rin sa wikang pandaigdig.
+Economics & Law
+ * Back-of-the-Envelope Calculation
+   * Definition: Mabilis at tinatayang kuwenta (rough estimate) na kayang gawin nang mabilisan gamit lang ang simpleng matematika o likod ng sobre.
+   * Paliwanag: Hindi ito 100% eksakto, pero sapat na ito para makita agad kung posible ba o may sense ang isang ideya sa negosyo bago ka gumastos ng maraming oras sa detalyadong spreadsheet.
+ * Balance of Payments
+   * Definition: Komprehensibong talaan ng lahat ng pinansyal na transaksyon sa pagitan ng mga residente, negosyo, at gobyerno ng isang bansa at ng buong mundo sa loob ng isang taon.
+   * Paliwanag: Mas malawak ito kaysa sa Balance of Trade: kasama na rito hindi lang ang mga ibinebenta at binibiling produkto, kundi pati ang mga OFW remittances, turismo, utang sa ibang bansa, at mga foreign investment.
+
+Narito ang ika-labimpitong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Barium? Skip—done. Use: Bandgap Voltage Reference
+   * Definition: Isang espesyal na electronic circuit na gumagawa ng napaka-stable na boltahe (karaniwang malapit sa 1.25V) na halos hindi nagbabago kahit uminit o lumamig ang paligid.
+   * Paliwanag: Ginagamit ito sa loob ng mga multimeter, power supply, at Arduino ADC bilang "tumpak na panukat" para manatiling tama ang reading ng boltahe kahit umiinit na ang chip o humihina ang baterya.
+ * Benzene Ring? Skip—already have Benzene. Use: Biolistics
+   * Definition: Pamamaraan sa genetic engineering kung saan "binabaril" ang napakaliliit na metal particle (tulad ng ginto) na nababalutan ng DNA direkta papasok sa mga cell ng halaman.
+   * Paliwanag: Tinatawag din itong gene gun. Ginagamit ito ng mga siyentipiko para makagawa ng mga pananim (tulad ng mais o palay) na mas matibay sa peste at tagtuyot.
+ * Bimodal Distribution
+   * Definition: Sa statistics, isang graph o dataset na may dalawang magkaibang "tuktok" (peaks) o pinakamaraming halaga.
+   * Paliwanag: Halimbawa, kung titingnan mo ang oras ng dami ng customer sa isang restaurant, may isang tuktok sa tanghalian (12 PM) at isa pang tuktok sa hapunan (7 PM)—hindi ito iisang bunton lang sa gitna.
+ * Bionics
+   * Definition: Pagbuo ng mga mekanikal o elektronikong bahagi na pumapalit o nagpapalakas sa mga bahagi ng katawan ng tao o hayop.
+   * Paliwanag: Halimbawa nito ang mga bionic arm o kamay na nakakagalaw sa pamamagitan ng signal mula sa mga kalamnan, at cochlear implant na tumutulong makarinig ang mga taong bingi.
+ * Blue Screen of Death (BSOD)
+   * Definition: Kilalang error screen sa Microsoft Windows operating system na lumalabas kapag may malubhang sira sa hardware, driver, o system file kaya napipilitang huminto at mag-restart ang computer.
+   * Paliwanag: Hindi ito basta crash ng isang app—proteksyon ito ng computer para hindi masira ang mga file sa hard drive mo kapag may malaking error na nangyari sa pinakamalalim na bahagi ng sistema.
+ * Boyle's Law
+   * Definition: Batas sa physics at chemistry na nagsasabing kapag hindi nagbabago ang temperatura, ang presyon (pressure) ng gas ay baligtad ang ugnayan sa dami ng espasyo (volume) nito.
+   * Paliwanag: Subukan mong takpan ang dulo ng hiringgilya (syringe) at itulak ang plunger: habang lumiliit ang espasyo ng hangin sa loob, tumataas naman ang pressure kaya bumibigat itong itulak.
+Society, History & Culture
+ * Backstory
+   * Definition: Ang mga pangyayari o kasaysayan ng isang karakter, lugar, o kompanya na naganap bago magsimula ang pangunahing kuwento.
+   * Paliwanag: Sa mga pelikula at nobela, ito ang nagpapaliwanag kung bakit ganoon ang ugali ng bida o kontrabida—gaya ng pagkakaroon ng mahirap na kabataan o nawalang pamilya.
+ * Bailiwick
+   * Definition: Ang partikular na larangan ng kadalubhasaan, responsibilidad, o teritoryo ng isang tao o awtoridad.
+   * Paliwanag: Noong unang panahon, ito ang lupang sakop ng isang bailiff. Ngayon, ginagamit ito sa pangungusap tulad ng: "Huwag mo akong tanungin sa tax law, hindi ko iyan bailiwick" (ibig sabihin, hindi iyan ang sakop o espesyalidad ko).
+ * Bespoke
+   * Definition: Ginawa, tinahi, o idinisenyo nang pasadya para sa iisang partikular na customer o pangangailangan.
+   * Paliwanag: Kabaligtaran ito ng ready-to-wear o mass-produced. Halimbawa, ang bespoke suit ay eksaktong sinukat at tinahi para lang sa katawan mo, at ang bespoke software ay ginawa para lang sa proseso ng isang partikular na kompanya.
+ * Blight
+   * Definition: Isang sakit ng halaman na mabilis nagpapalanta, nagpapatuyo, o pumapatay sa dahon at ani; sa mga lungsod, tumutukoy sa mga napabayaan at sira-sirang gusali o lugar.
+   * Paliwanag: Sikat sa kasaysayan ang potato blight sa Ireland noong 1840s na sumira sa pananim na patatas at nagdulot ng matinding taggutom.
+Economics & Law
+ * Backdating
+   * Definition: Ang paglalagay ng mas naunang petsa sa isang dokumento, kontrata, o tseke kaysa sa totoong araw na ginawa o pinirmahan ito.
+   * Paliwanag: Minsan ay legal ito kung malinaw na napagkasunduan ng parehong panig upang isalamin ang totoong petsa ng umpisa ng kasunduan—pero nagiging ilegal at pandaraya (fraud) ito kung ginagamit para dayain ang buwis o itago ang pagkakamali.
+ * Barring
+   * Definition: Legal o opisyal na pagbabawal o paghadlang sa isang tao o kompanya na gawin ang isang bagay o sumali sa isang aktibidad.
+   * Paliwanag: Ginagamit din ito sa simula ng pangungusap bilang ibig sabihin ng "maliban kung"—halimbawa: "Barring any unexpected weather, tuloy ang flight natin bukas."
+
+Narito ang ika-labingwalong batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Backlighting? Skip—already done. Use: Baffle
+   * Definition: Isang harang, panel, o board na ginagamit upang kontrolin o baguhin ang direksyon ng daloy ng tunog, hangin, o likido.
+   * Paliwanag: Sa speaker box, ito ang kahoy sa harap kung saan nakakabit ang speaker upang hindi maghalo ang tunog sa harap at likod (na nakakapagpahina ng bass). Ginagamit din ito sa computer case at tangke para gabayan ang hangin o tubig.
+ * Big-O Notation
+   * Definition: Sa computer science, isang mathematical na paraan para ilarawan kung gaano kabilis bumagal o lumaki ang oras at memory na kailangan ng isang algorithm habang dumarami ang data (input size).
+   * Paliwanag: Kung naghahanap ka ng pangalan sa listahan ng 10 tao, mabilis lang ang kahit anong paraan; pero kung 1 milyon na tao na, ipinapakita ng Big-O kung aling algorithm ang mananatiling mabilis (O(log n)) at alin ang sobrang babagal (O(n²)).
+ * Binary Fission
+   * Definition: Uri ng asexual reproduction kung saan nahahati sa dalawang magkaparehong bagong organismo ang isang iisang-cell na organismo (tulad ng bacteria o amoeba).
+   * Paliwanag: Hindi nito kailangan ng kapareha—kinokopya lang ng bacteria ang sarili nitong DNA at hinahati ang katawan nito sa gitna para maging dalawa. Kaya napakabilis dumami ng bacteria sa loob lang ng ilang oras.
+ * Bioaccumulation
+   * Definition: Ang unti-unting pag-iipon ng mga nakakalasong kemikal (tulad ng mercury o pesticides) sa loob ng katawan ng isang buhay na organismo sa paglipas ng panahon.
+   * Paliwanag: Nangyayari ito kapag mas mabilis ang pagpasok ng lason (mula sa kinakain o tubig) kaysa sa bilis ng paglabas nito sa katawan. Kaya madalas pinag-iingat ang mga buntis sa pagkain ng malalaking isda tulad ng tuna o pating dahil mas maraming mercury ang naipon sa kanila.
+ * Bluetooth Low Energy (BLE)
+   * Definition: Espesyal na bersyon ng Bluetooth na idinisenyo para gumamit ng napakaliit na kuryente, perpekto para sa maliliit na gadget na laging naka-on.
+   * Paliwanag: Ito ang gamit ng mga smartwatch, fitness tracker, at wireless sensor na tumatagal ng ilang linggo o buwan sa maliit na baterya lang—kumpara sa classic Bluetooth na para sa tuloy-tuloy na audio o musika.
+ * Braking Resistor
+   * Definition: Malaking power resistor na ginagamit sa mga electric motor at industrial drive upang gawing init ang sobrang enerhiyang nabubuo kapag mabilis na pinapahinto ang umiikot na motor.
+   * Paliwanag: Kapag bigla mong pinahinto ang isang mabigat na motor, nagiging generator ito na naglalabas ng pabaligtad na kuryente. "Sinusunog" ng braking resistor ang sobrang enerhiyang iyon bilang init para hindi pumutok ang controller o inverter.
+Society, History & Culture
+ * Barometer? Already done. Use: Barracks
+   * Definition: Grupo ng mga gusali o tirahan na sadyang itinayo para tuluyan at pahingahan ng mga sundalo o pulis.
+   * Paliwanag: Makikita ito sa loob ng mga kampo militar—dito natutulog, kumakain, at naghahanda ang mga tropa habang naka-duty o nagte-training.
+ * Bicameral? Already done. Use: Bipartisanship
+   * Definition: Ang estado o kasanayan ng pagtutulungan at pagkakaisa ng dalawang magkatunggaling partidong politikal para sa iisang layunin.
+   * Paliwanag: Kahit magkaiba sila ng ideolohiya sa maraming isyu, mahalaga ang bipartisanship kapag may krisis (tulad ng sakuna o digmaan) para mabilis makapasa ng tulong at batas.
+ * Blot
+   * Definition: Isang mantsa o dumi (karaniwang tinta); sa talinghaga, isang batik o kahihiyan sa magandang pangalan o reputasyon ng isang tao.
+   * Paliwanag: Halimbawa, kung ang isang sikat na atleta ay mahuling nandaya, sinasabing isa itong "blot on his record" o mantsa sa kanyang kasaysayan.
+ * Bravo
+   * Definition: Sigaw ng paghanga at pagpalakpak na ibinibigay sa isang magaling na pagtatanghal (lalo na sa opera, teatro, o konsyerto).
+   * Paliwanag: Galing ito sa salitang Italyano na nangangahulugang "mahusay" o "matapang." Sa international radio alphabet (NATO phonetic alphabet), Bravo rin ang code word para sa letrang B.
+Economics & Law
+ * Back-Office
+   * Definition: Ang bahagi ng isang kompanya o negosyo na humahawak sa mga internal na trabaho (tulad ng accounting, HR, IT, at records) at hindi direktang nakikipag-usap sa mga customer.
+   * Paliwanag: Kung ang front-office ay ang sales team o cashier na humaharap sa tao, ang back-office naman ang sumisiguro na maayos ang sweldo, database, at papeles sa likod ng eksena para tumakbo nang maayos ang negosyo.
+ * Bilateral Monopoly
+   * Definition: Sitwasyon sa merkado kung saan may iisang nagbebenta (monopoly) at iisang bumibili (monopsony) lamang para sa isang partikular na produkto o serbisyo.
+   * Paliwanag: Halimbawa nito ang isang malaking union ng mga manggagawa (iisang tagabenta ng trabaho) na nakikipag-negosasyon sa iisang dambuhalang kompanya (iisang tagabili ng trabaho) sa isang bayan—ang presyo o sahod ay nakadepende kung sino ang mas magaling makipagtawaran.
+
+Narito ang ika-labinsiyam na batch ng mga Wikipedia terminology sa letrang B (nasa orihinal na anyo) na may hiwalay na Definition at Paliwanag:
+Science, Electronics & Computing
+ * Barometric Pressure
+   * Definition: Ang eksaktong puwersa ng hangin sa ibabaw ng isang lugar na sinusukat gamit ang barometer (karaniwan sa millibars, hPa, o mmHg).
+   * Paliwanag: Ginagamit ito ng mga meteorologist para alamin ang galaw ng panahon—kapag bumababa ang barometric pressure, umaakyat ang hangin at nabubuo ang ulap at ulan; kapag mataas naman, kalmado at maaraw karaniwan ang panahon.
+ * Baseband
+   * Definition: Ang orihinal na saklaw ng frequency ng isang signal (tulad ng boses o raw digital data) bago ito i-modulate o ilagay sa mas mataas na radio carrier frequency.
+   * Paliwanag: Sa cellphone mo, may baseband processor—ito ang nakahiwalay na chip na humahawak sa lahat ng koneksyon sa cellular tower (4G/5G, tawag, at SMS) para makapag-focus ang main processor sa mga app mo.
+ * Biaxial
+   * Definition: Tumutukoy sa isang bagay, kristal, o mekanikal na sistema na may dalawang axis (direksyon ng galaw o simetriya).
+   * Paliwanag: Halimbawa nito ang isang joystick na gumagalaw sa dalawang direksyon (X-axis: kaliwa/kanan, at Y-axis: taas/baba), o mga plastik na pelikula (biaxially oriented) na hinihila sa dalawang direksyon para maging mas matibay.
+ * Biofilm
+   * Definition: Isang manipis at madulas na layer ng mga mikrobyo (tulad ng bacteria) na nagdidikit-dikit sa isang ibabaw at nababalutan ng sarili nilang malagkit na proteksyon.
+   * Paliwanag: Ang pinakapamilyar na halimbawa ng biofilm ay ang plaque sa ngipin mo paggising sa umaga—pati na rin ang madulas na lumot sa bato sa ilog o sa loob ng hose ng tubig.
+ * Boot Sector
+   * Definition: Ang pinakaunang maliit na bahagi ng isang storage device (hard drive, SSD, o USB flash drive) na naglalaman ng code para simulan ang operating system.
+   * Paliwanag: Ito ang unang "binabasa" ng computer kapag binuksan mo ito. Kung masira o tamaan ng virus ang boot sector, hindi magbubukas ang Windows o Linux kahit nandoon pa lahat ng personal mong files.
+ * Brittleness
+   * Definition: Katangian ng isang materyal na mababasag o mapuputol nang biglaan kapag binigyan ng puwersa, nang hindi muna nababaluktot o nauunat.
+   * Paliwanag: Kabaligtaran ito ng ductility o flexibility. Halimbawa ng brittle na materyales ang salamin, ceramic, at cast iron—matigas sila, pero kapag nabagsak o sobrang dinaganan ay biglang nabibiyak.
+Society, History & Culture
+ * Ballast
+   * Definition: Mabigat na materyal (tulad ng bato, buhangin, o tubig) na inilalagay sa ilalim ng barko o lobo (hot air balloon) upang mapanatili itong balanse at matatag.
+   * Paliwanag: Sa malalaking barkong pangkargamento, nagpupuno sila ng ballast water sa mga tangke kapag wala silang karga para hindi sila tumaob sa malalaking alon. Ginagamit din ang terminong ballast sa lumang fluorescent lamps (ang pampalakas/limit ng kuryente).
+ * Behemoth
+   * Definition: Isang bagay, nilalang, o organisasyon na napakalaki at napakalakas kaya mahirap tapatan o kontrolin.
+   * Paliwanag: Galing ang salitang ito sa isang dambuhalang nilalang na nabanggit sa Bibliya. Ngayon, ginagamit ito para ilarawan ang mga dambuhalang kompanya (tulad ng "tech behemoths" na Google at Amazon) o napakalalaking sasakyan at estruktura.
+ * Bicameral? Skip—done. Use: Bountiful? Skip. Use: Bravado
+   * Definition: Pagpapakita ng pekeng tapang o sobrang kumpiyansa sa sarili upang mapahanga o takutin ang iba, kahit sa loob-loob ay kinakabahan o walang basehan.
+   * Paliwanag: Halimbawa, ang isang manlalaban na puro yabang at sigaw sa press conference para sindakin ang kalaban bago ang laban—iyon ay bravado.
+ * Burlesque
+   * Definition: Uri ng palabas sa entablado o sining na gumagamit ng exaggerated na komedya, satira, musika, at sayaw upang gayahin o pagtawanan ang mga seryosong paksa o uso.
+   * Paliwanag: Nagsimula ito noong ika-19 na siglo bilang komedya at parodiya ng mga sikat na dula at opera, at kalaunan ay naging tanyag na theatrical variety show.
+Economics & Law
+ * Bank Run
+   * Definition: Sitwasyon kung saan sabay-sabay na nagpa-panic ang napakaraming depositor upang bawiin ang lahat ng kanilang pera sa isang bangko sa takot na malugi o magsara ito.
+   * Paliwanag: Dahil pinapautang ng bangko ang malaking bahagi ng deposito ng mga tao, hindi nito kayang ibigay lahat ng cash sa iisang araw—kaya ang bank run mismo ang madalas na nagiging dahilan para tuluyang bumagsak ang isang bangko.
+ * Base Rate
+   * Definition: Ang pangunahing interest rate na itinatakda ng central bank ng isang bansa (tulad ng Bangko Sentral ng Pilipinas) na nagiging basehan ng interes sa mga utang at ipon ng mga pribadong bangko.
+   * Paliwanag: Kapag itinaas ng central bank ang base rate, mas nagiging mahal mangutang ng bahay o kotse (para mapabagal ang inflation); kapag ibinaba naman, mas bumababa ang interes para sumigla ang paggastos at negosyo.

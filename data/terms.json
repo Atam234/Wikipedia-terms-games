@@ -2074,5 +2074,2891 @@
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Fire_inside_an_abandoned_convent_in_Massueville,_Quebec,_Canada.jpg"
   }
+ },
+ {
+  "term": "Bacteria",
+  "cat": "s",
+  "def": "Napakaliliit at iisang-cell (single-celled) na mga mikrobyo na matatagpuan halos saanman sa Earth, mula sa lupa at tubig hanggang sa loob ng katawan ng tao.",
+  "pal": "Hindi lahat ng bacteria ay masama. May mga \"bad bacteria\" na nagdudulot ng sakit (tulad ng UTI o tuberculosis), pero marami ring \"good bacteria\" sa tiyan natin na tumutulong sa pagtunaw ng pagkain at sa paggawa ng yogurt at keso.",
+  "img": {
+   "pic": "bacteria.jpg",
+   "file": "File:E. coli Bacteria (7316101966).jpg",
+   "author": "NIAID",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(7316101966).jpg"
+  }
+ },
+ {
+  "term": "Bandwidth",
+  "cat": "s",
+  "def": "Ang pinakamataas na dami ng data na kayang maipadala sa isang koneksyon sa internet o network sa loob ng isang takdang oras (madalas sinusukat sa Mbps o Gbps).",
+  "pal": "Isipin mong isang kalsada ang internet mo: ang bandwidth ay kung gaano kalapad ang kalsada. Kung malapad ang kalsada, mas maraming kotse (data tulad ng HD video o laro) ang sabay-sabay na makakadaan nang hindi nagta-traffic o nagba-buffering.",
+  "img": {
+   "pic": "bandwidth.jpg",
+   "file": "File:Fibreoptic.jpg",
+   "author": "BigRiz",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg"
+  }
+ },
+ {
+  "term": "Barometer",
+  "cat": "s",
+  "def": "Instrumentong siyentipiko na ginagamit upang sukatin ang presyon ng hangin (atmospheric pressure) sa paligid.",
+  "pal": "Mahalaga ito sa paghula ng panahon. Kapag biglang bumaba ang reading ng barometer, madalas itong senyales na may parating na bagyo o malakas na ulan; kapag mataas naman, karaniwang maaliwalas at maganda ang panahon.",
+  "img": {
+   "pic": "barometer.jpg",
+   "file": "File:Dosen-barometer.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dosen-barometer.jpg"
+  }
+ },
+ {
+  "term": "Battery",
+  "cat": "s",
+  "def": "Device na nag-iimbak ng chemical energy at ginagawa itong electrical energy kapag ikinabit sa isang circuit.",
+  "pal": "Parang portable na \"tangke ng kuryente\" na nagbibigay ng Direct Current (DC) sa cellphone, flashlight, at mga DIY project. Ang mga alkaline na baterya ay isang beses lang ginagamit, habang ang lithium-ion ay pwedeng i-recharge nang paulit-ulit.",
+  "img": {
+   "pic": "battery.jpg",
+   "file": "File:Alkali battery 5.jpg",
+   "author": "Aney",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alkali_battery_5.jpg"
+  }
+ },
+ {
+  "term": "Big Bang Theory",
+  "cat": "s",
+  "def": "Ang nangungunang siyentipikong teorya na nagsasabing nagsimula ang ating uniberso mula sa isang napakaliit, napakainit, at napakasiksik na punto mga 13.8 bilyong taon na ang nakalipas at patuloy na lumalawak hanggang ngayon.",
+  "pal": "Hindi ito parang pagsabog ng bomba sa isang bakanteng kwarto, kundi ang mabilis na paglawak ng mismong espasyo at oras. Hanggang ngayon, napapansin pa rin ng mga astronomo na patuloy na lumalayo ang mga galaxy sa isa't isa dahil sa pangyayaring ito.",
+  "img": {
+   "pic": "big-bang-theory.jpg",
+   "file": "File:CMB Timeline300 no WMAP.jpg",
+   "author": "NASA/WMAP Science Team",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg"
+  }
+ },
+ {
+  "term": "Binary",
+  "cat": "s",
+  "def": "Sistema ng pagbilang na gumagamit lamang ng dalawang simbolo—0 at 1—upang kumatawan sa lahat ng numero, letra, at impormasyon.",
+  "pal": "Ito ang \"katutubong wika\" ng lahat ng computer, cellphone, at microcontroller. Madali itong gamitin sa electronics dahil katumbas lang ito ng dalawang simpleng kalagayan: 0 = OFF (walang kuryente) at 1 = ON (may kuryente).",
+  "img": {
+   "pic": "binary.jpg",
+   "file": "File:PaperTapes-5and8Hole.jpg",
+   "author": "TedColes",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PaperTapes-5and8Hole.jpg"
+  }
+ },
+ {
+  "term": "Biography",
+  "cat": "c",
+  "def": "Detalyadong kuwento ng totoong buhay ng isang tao na isinulat ng ibang tao.",
+  "pal": "Kung ang autobiography ay ikaw mismo ang nagsulat ng sarili mong talambuhay, ang biography naman ay sinulat ng ibang may-akda o researcher tungkol sa kabataan, tagumpay, at mga pinagdaanan ng isang kilalang tao.",
+  "img": {
+   "pic": "biography.jpg",
+   "file": "File:Plutarchs Lives Vol the Third 1727.jpg",
+   "author": "Plutarch, M. Dacier, Jacob Tonson, et al.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Plutarchs_Lives_Vol_the_Third_1727.jpg"
+  }
+ },
+ {
+  "term": "Biome",
+  "cat": "c",
+  "def": "Malawak na rehiyon ng mundo na may partikular na klima, uri ng lupa, at magkatulad na komunidad ng mga halaman at hayop.",
+  "pal": "Parang malalaking \"neighborhood ng kalikasan.\" Halimbawa ng mga biome ang tropical rainforest (tulad ng kagubatan sa Pilipinas at Amazon), desert (disyerto), grassland (damuhan), at tundra (napakalamig na lugar na walang matataas na puno).",
+  "img": {
+   "pic": "biome.jpg",
+   "file": "File:Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1271.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg"
+  }
+ },
+ {
+  "term": "Buddhism",
+  "cat": "c",
+  "def": "Isa sa mga pangunahing relihiyon at pilosopiya sa mundo na nagmula sa sinaunang India at itinatag mula sa mga turo ni Siddhartha Gautama (the Buddha).",
+  "pal": "Nakatuon ito sa pagkamit ng kapayapaan ng isip, kabutihan, at kalayaan mula sa pagdurusa (Nirvana) sa pamamagitan ng meditation, disiplina sa sarili, at pag-unawa na ang lahat ng bagay sa mundo ay pansamantala lang.",
+  "img": {
+   "pic": "buddhism.jpg",
+   "file": "File:Kamakura Budda Daibutsu front 1885.jpg",
+   "author": "Dirk Beyer",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg"
+  }
+ },
+ {
+  "term": "Bureaucracy",
+  "cat": "c",
+  "def": "Sistema ng pamamahala sa gobyerno o malalaking kompanya kung saan maraming layer ng opisina, patakaran, dokumento, at opisyal na sinusunod bago maaprubahan ang isang bagay.",
+  "pal": "Ginawa ito para maging organisado at patas ang proseso, pero kapag sumobra (red tape), nagiging mabagal at nakakainis ito—tulad ng kailangang pumila sa limang magkakaibang bintana at kumuha ng maraming pirma para lang sa isang simpleng ID o permit.",
+  "img": {
+   "pic": "bureaucracy.jpg",
+   "file": "File:IRS, Phila, Pa.jpg",
+   "author": "Trikosko, Marion S.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:IRS,_Phila,_Pa.jpg"
+  }
+ },
+ {
+  "term": "Bankruptcy",
+  "cat": "p",
+  "def": "Legal na kalagayan kung saan ang isang tao o kompanya ay hindi na kayang magbayad ng kanyang mga naipong utang.",
+  "pal": "Hindi lang ito basta \"walang pera\"—isang pormal na proseso ito sa korte para ayusin ang pagbebenta ng mga natitirang ari-arian ng umutang upang mabayaran nang patas (kahit bahagya) ang mga pinagkakautangan at makapagsimula muli.",
+  "img": {
+   "pic": "bankruptcy.jpg",
+   "file": "File:No Bailout for Drug Fair? (3390579592).jpg",
+   "author": "Shawn Collins from Austin, TX, United States",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:No_Bailout_for_Drug_Fair%3F_(3390579592).jpg"
+  }
+ },
+ {
+  "term": "Budget Deficit",
+  "cat": "p",
+  "def": "Sitwasyon sa pananalapi (madalas sa gobyerno) kung saan mas malaki ang gastos kaysa sa kinita (tulad ng buwis) sa loob ng isang takdang panahon.",
+  "pal": "Kung ang gobyerno ay kumita lang ng ₱3 trilyon sa buwis ngayong taon pero gumastos ng ₱4 trilyon para sa kalsada, sahod, at proyekto, mayroon itong ₱1 trilyon na budget deficit—na kailangang punan sa pamamagitan ng pangungutang.",
+  "img": {
+   "pic": "budget-deficit.jpg",
+   "file": "File:Government-Vedder-Highsmith-detail-1.jpeg",
+   "author": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–), who explicitly pla",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg"
+  }
+ },
+ {
+  "term": "Biodegradable",
+  "cat": "s",
+  "def": "Katangian ng isang materyal o basura na kayang natural na mabulok at matunaw ng mga mikrobyo tulad ng bacteria at fungi sa paglipas ng panahon.",
+  "pal": "Ang mga balat ng prutas, papel, at kahoy ay biodegradable dahil bumabalik sila sa lupa nang hindi nag-iiwan ng lason. Ang ordinaryong plastic naman ay non-biodegradable dahil inaabot ito ng daan-daang taon bago madurog.",
+  "img": {
+   "pic": "biodegradable.jpg",
+   "file": "File:Slime.mold.jpg",
+   "author": "Red58bill",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slime.mold.jpg"
+  }
+ },
+ {
+  "term": "Biodiversity",
+  "cat": "s",
+  "def": "Ang kabuuang pagkakaiba-iba at yaman ng lahat ng buhay na organismo—halaman, hayop, at mikrobyo—sa isang lugar o sa buong mundo.",
+  "pal": "Mas mataas ang biodiversity sa isang kagubatan o coral reef kapag maraming iba't ibang uri ng species ang naninirahan doon. Mahalaga ito dahil kapag namatay ang isang uri, may iba pang species na pumupuno sa papel nito sa kalikasan.",
+  "img": {
+   "pic": "biodiversity.jpg",
+   "file": "File:Blue Linckia Starfish.JPG",
+   "author": "Richard Ling &lt;wikipedia@rling.com&gt;",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG"
+  }
+ },
+ {
+  "term": "Black Hole",
+  "cat": "s",
+  "def": "Isang rehiyon sa kalawakan kung saan napakalakas ng gravity kaya wala nang kahit ano—kahit ang liwanag—ang nakakawala kapag lumampas na ito sa hangganan (event horizon).",
+  "pal": "Nabubuo ito kapag bumagsak sa sarili ang isang napakalaking bituin sa dulo ng buhay nito. Hindi mo ito makikita nang direkta dahil itim ito, pero nalalaman ng mga siyentipiko na nandoon ito dahil nakikita nilang hinihila nito ang mga kalapit na bituin.",
+  "img": {
+   "pic": "black-hole.jpg",
+   "file": "File:Black hole - Messier 87 crop max res.jpg",
+   "author": "Event Horizon Telescope, uploader cropped and converted TIF to JPG",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+  }
+ },
+ {
+  "term": "Bluetooth",
+  "cat": "s",
+  "def": "Wireless na teknolohiya na gumagamit ng maikling-distansyang radio waves para magkonekta at magpalitan ng data ang mga device nang walang wire.",
+  "pal": "Ito ang ginagamit ng wireless earphones, smartwatches, at portable speakers kapag nakakonekta sa cellphone mo sa loob ng humigit-kumulang 10 metro. Tipid ito sa baterya kumpara sa Wi-Fi pero mas maikli rin ang abot na distansya.",
+  "img": {
+   "pic": "bluetooth.jpg",
+   "file": "File:Plantronics Voyager Legend.JPG",
+   "author": "CIA MAN275",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Plantronics_Voyager_Legend.JPG"
+  }
+ },
+ {
+  "term": "Buoyancy",
+  "cat": "s",
+  "def": "Ang paitaas na puwersa na ibinibigay ng isang likido (tulad ng tubig) o gas sa isang bagay na nakalubog dito.",
+  "pal": "Ito ang dahilan kung bakit lumulutang ang salbabida, kahoy, at barko, at kung bakit pakiramdam mong mas magaan ka kapag nasa loob ng swimming pool. Kung mas mabigat ang bagay kaysa sa tubig na itinutulak nito, lulubog ito; kung mas magaan, lulutang ito.",
+  "img": {
+   "pic": "buoyancy.jpg",
+   "file": "File:Buoyancy.svg",
+   "author": "Original: Yupi666 Vector: Pbrks",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buoyancy.svg"
+  }
+ },
+ {
+  "term": "Byte",
+  "cat": "s",
+  "def": "Pangunahing yunit ng sukat ng digital data sa computing, na karaniwang binubuo ng 8 bits (8 na 0 at 1).",
+  "pal": "Halimbawa, ang isang simpleng letra (gaya ng letrang A) na nakasulat sa text file ay sumasakop ng 1 byte. Kapag sinabing megabyte (MB) o gigabyte (GB), milyon-milyon o bilyon-bilyong byte na iyon ng litrato, kanta, o video.",
+  "img": {
+   "pic": "byte.jpg",
+   "file": "File:Floppy disk 2009 G1.jpg",
+   "author": "George Chernilevsky",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg"
+  }
+ },
+ {
+  "term": "Ballot",
+  "cat": "c",
+  "def": "Ang opisyal na papel o digital na sistema na ginagamit ng isang botante upang itala nang palihim ang kanyang boto sa isang eleksyon.",
+  "pal": "Sa secret ballot, walang ibang nakakaalam kung sino ang ibinoto mo para hindi ka matakot, mapilit, o mabayaran ng iba.",
+  "img": {
+   "pic": "ballot.jpg",
+   "file": "File:Ballot paper Latvia-Riga 2022.jpg",
+   "author": "Minnekon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballot_paper_Latvia-Riga_2022.jpg"
+  }
+ },
+ {
+  "term": "Bilingualism",
+  "cat": "c",
+  "def": "Ang kakayahan ng isang tao o lipunan na makaintindi, makapagsalita, at gumamit ng dalawang magkaibang wika nang mahusay.",
+  "pal": "Karaniwan ito sa Pilipinas—maraming Pilipino ang bilingual dahil sanay silang gumamit pareho ng Tagalog (o lokal na wika) at English sa araw-araw na buhay.",
+  "img": {
+   "pic": "bilingualism.jpg",
+   "file": "File:Constitutional Court South Africa.jpg",
+   "author": "Ashraf Hendricks",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg"
+  }
+ },
+ {
+  "term": "Boycott",
+  "cat": "c",
+  "def": "Sinasadya at organisadong pagtanggi na bumili ng produkto, gumamit ng serbisyo, o sumuporta sa isang kompanya o bansa bilang protesta.",
+  "pal": "Ginagamit ito ng mga tao para pilitin ang isang malaking kompanya o gobyerno na baguhin ang hindi patas na patakaran nito—dahil kapag nawalan sila ng benta o suporta, napipilitan silang makinig.",
+  "img": {
+   "pic": "boycott.jpg",
+   "file": "File:Boycott KFC.jpg",
+   "author": "Dave Hogg from Royal Oak, MI, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boycott_KFC.jpg"
+  }
+ },
+ {
+  "term": "Bronze Age",
+  "cat": "c",
+  "def": "Sinaunang yugto sa kasaysayan ng tao (humigit-kumulang 3300 BCE hanggang 1200 BCE) kung kailan natutong gumamit ng bronze (halong copper at tin) sa paggawa ng kasangkapan at sandata.",
+  "pal": "Bago ito, bato lang ang gamit ng mga tao (Stone Age). Nang matuklasan ang bronze, naging mas matibay ang mga araro, espada, at kagamitan kaya bumilis ang pag-unlad ng agrikultura at kalakalan.",
+  "img": {
+   "pic": "bronze-age.jpg",
+   "file": "File:Bull's head ornament for a lyre MET DP260070.jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bull%27s_head_ornament_for_a_lyre_MET_DP260070.jpg"
+  }
+ },
+ {
+  "term": "Bail",
+  "cat": "p",
+  "def": "Perang deposito o garantiya na ibinabayad sa korte upang pansamantalang makalaya ang isang inaakusahang tao habang hinihintay pa ang kanyang paglilitis.",
+  "pal": "Kilala ito sa Tagalog bilang piyansa. Hindi nito pinapawalang-sala ang tao—sinisiguro lang nito sa korte na babalik siya sa mga susunod na hearing, at kung hindi siya sisipot, hindi na ibabalik ang pera at aarestuhin siya ulit.",
+  "img": {
+   "pic": "bail.jpg",
+   "file": "File:Person handcuffed behind back.jpg",
+   "author": "NATO Training Mission-Afghanistan",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_handcuffed_behind_back.jpg"
+  }
+ },
+ {
+  "term": "Barter",
+  "cat": "p",
+  "def": "Sinaunang sistema ng kalakalan kung saan direktang nagpapalitan ng produkto o serbisyo ang dalawang panig nang hindi gumagamit ng pera.",
+  "pal": "Halimbawa, kung may sobra kang bigas at ang kapitbahay mo ay may sobrang isda, magpapalitan na lang kayo nang walang binabayarang piso. Ito ang ginagamit ng mga tao bago pa naimbento ang mga barya at papel na pera.",
+  "img": {
+   "pic": "barter.jpg",
+   "file": "File:Barter-Chickens for Subscription.jpg",
+   "author": "F.S. Church, published in Harper's Weekly, January 17, 1874, p. 61.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Barter-Chickens_for_Subscription.jpg"
+  }
+ },
+ {
+  "term": "Backend",
+  "cat": "s",
+  "def": "Sa software development, ang bahagi ng website o app na nasa likod ng eksena (server, database, at logic) na hindi direktang nakikita ng user.",
+  "pal": "Kung ang frontend ay ang dining area at menu ng isang restaurant, ang backend naman ang kusina kung saan niluluto ang pagkain at itinatago ang mga sangkap. Dito nangyayari ang pag-check ng password, pag-save ng order, at pag-proseso ng data.",
+  "img": {
+   "pic": "backend.jpg",
+   "file": "File:Utah Data Center Panorama (cropped).jpg",
+   "author": "Swilsonmc",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Blood Pressure",
+  "cat": "s",
+  "def": "Ang puwersang itinutulak ng dugo laban sa pader ng mga ugat (arteries) habang bumobomba ang puso.",
+  "pal": "Sinusukat ito sa dalawang numero (halimbawa, 120/80 mmHg): ang una (systolic) ay ang presyon kapag tumitibok ang puso, at ang pangalawa (diastolic) ay kapag nagpapahinga ito sa pagitan ng tibok.",
+  "img": {
+   "pic": "blood-pressure.jpg",
+   "file": "File:Blood pressure monitoring.jpg",
+   "author": "rawpixel.com",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg"
+  }
+ },
+ {
+  "term": "Boiling Point",
+  "cat": "s",
+  "def": "Ang eksaktong temperatura kung kailan nagsisimulang maging gas (singaw) ang isang likido sa ilalim ng normal na air pressure.",
+  "pal": "Para sa purong tubig sa sea level, ito ay 100 °C (212 °F). Kapag mas mataas ang lugar (tulad sa tuktok ng bundok), bumababa ang air pressure kaya kumukulo ang tubig sa mas mababang temperatura.",
+  "img": {
+   "pic": "boiling-point.jpg",
+   "file": "File:Boilingkettle.jpg",
+   "author": "Plorpy2",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boilingkettle.jpg"
+  }
+ },
+ {
+  "term": "Breadboard",
+  "cat": "s",
+  "def": "Muling magagamit na plastic board na may maliliit na butas at koneksyong metal sa loob na ginagamit sa pagbuo at pagsubok ng mga electronic circuit nang hindi kailangang maghinang (solder).",
+  "pal": "Ito ang paboritong kasangkapan ng mga nag-aaral ng electronics at Arduino. Itinutusok mo lang ang mga jumper wire, resistor, at LED sa mga butas para mabilis mong mabago o ma-test ang circuit bago gawing permanente.",
+  "img": {
+   "pic": "breadboard.jpg",
+   "file": "File:Breadboard.png",
+   "author": "Guhuru",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Breadboard.png"
+  }
+ },
+ {
+  "term": "Bronchitis",
+  "cat": "s",
+  "def": "Pamamaga ng lining ng mga bronchial tubes (mga daluyan ng hangin papunta sa baga) na madalas nagdudulot ng matagalang ubo at plema.",
+  "pal": "Karaniwan itong sanhi ng virus (tulad ng sipon o trangkaso) o matagalang paglanghap ng usok ng sigarilyo at polusyon.",
+  "img": {
+   "pic": "bronchitis.jpg",
+   "file": "File:Bronchitis.jpg",
+   "author": "National Heart Lung and Blood Institute",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bronchitis.jpg"
+  }
+ },
+ {
+  "term": "Browser",
+  "cat": "s",
+  "def": "Software application (tulad ng Chrome, Safari, Firefox, o Edge) na ginagamit upang magbukas, magbasa, at makipag-ugnayan sa mga website sa internet.",
+  "pal": "Hindi ito ang mismong internet—ito ang \"bintana\" o \"sasakyan\" mo para mapuntahan at makita ang iba't ibang pahina sa World Wide Web.",
+  "img": {
+   "pic": "browser.jpg",
+   "file": "File:Safari 15.png",
+   "author": "Wikipedia home page: Wikimedia Foundation Safari: Apple Inc.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Safari_15.png"
+  }
+ },
+ {
+  "term": "Bias",
+  "cat": "c",
+  "def": "Hindi patas o hindi balanseng pagkiling pabor o laban sa isang tao, grupo, ideya, o bagay.",
+  "pal": "Halimbawa ng confirmation bias: kapag naniniwala ka na sa isang bagay, mas pinapansin mo lang ang mga balitang sumasang-ayon sa'yo at binabalewala ang mga ebidensyang kumokontra.",
+  "img": {
+   "pic": "bias.jpg",
+   "file": "File:Müller-Lyer Illusion - MathWorld version.svg",
+   "author": "Franz Müller-Lyer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCller-Lyer_Illusion_-_MathWorld_version.svg"
+  }
+ },
+ {
+  "term": "Bicameralism",
+  "cat": "c",
+  "def": "Sistema ng pamahalaan kung saan nahahati sa dalawang magkaibang kapulungan (chambers) ang tagagawa ng batas (legislature).",
+  "pal": "Sa Pilipinas at Estados Unidos, bicameral ang Kongreso: may Senate (Mataas na Kapulungan) at House of Representatives (Mababang Kapulungan). Ginawa ito para may check and balance at masuri nang dalawang beses ang bawat panukalang batas.",
+  "img": {
+   "pic": "bicameralism.jpg",
+   "file": "File:Philippine Senate composition.svg",
+   "author": "Howard the Duck",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Philippine_Senate_composition.svg"
+  }
+ },
+ {
+  "term": "Boundary",
+  "cat": "c",
+  "def": "Pisikal, legal, o emosyonal na linya o hangganan na nagtatakda kung saan nagtatapos ang isang bagay at nagsisimula ang isa pa.",
+  "pal": "Bukod sa hangganan sa mapa ng dalawang bansa o lupa, ginagamit din ito sa sikolohiya—halimbawa, ang pagtatakda ng personal boundaries sa trabaho (hindi sumasagot ng work chat kapag oras na ng pahinga).",
+  "img": {
+   "pic": "boundary.jpg",
+   "file": "File:D-NW-Bad Salzuflen-Wüsten - Grenzstein (klein) in Pehlen.jpg",
+   "author": "ANKAWÜ",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:D-NW-Bad_Salzuflen-W%C3%BCsten_-_Grenzstein_(klein)_in_Pehlen.jpg"
+  }
+ },
+ {
+  "term": "Bystander Effect",
+  "cat": "c",
+  "def": "Sikolohikal na pangyayari kung saan mas maliit ang tsansang tumulong ang isang tao sa nasa emergency kapag maraming ibang taong nanonood sa paligid.",
+  "pal": "Dahil maraming nakakakita, iniisip ng bawat isa na \"May iba namang tutulong diyan\" o \"Baka may tumawag na ng ambulansya.\" Kaya kapag may emergency, mas epektibo na ituro ang isang partikular na tao (hal. \"Kuya naka-asul, tumawag ka ng ambulansya!\").",
+  "img": {
+   "pic": "bystander-effect.jpg",
+   "file": "File:Crowd in street.jpg",
+   "author": "Unknown",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Crowd_in_street.jpg"
+  }
+ },
+ {
+  "term": "Balance Sheet",
+  "cat": "p",
+  "def": "Pangunahing financial statement na nagpapakita ng Assets (pag-aari), Liabilities (utang), at Equity (natitirang halaga) ng isang negosyo sa isang eksaktong petsa.",
+  "pal": "Parang \"litrato\" ito ng kalusugang pinansyal ng kompanya. Laging sinusunod nito ang simpleng formula: Assets = Liabilities + Equity.",
+  "img": {
+   "pic": "balance-sheet.jpg",
+   "file": "File:LibreOffice Calc 6.4.png",
+   "author": "Jasozh",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LibreOffice_Calc_6.4.png"
+  }
+ },
+ {
+  "term": "Bull Market",
+  "cat": "p",
+  "def": "Panahon sa stock market o crypto market kung saan patuloy na tumataas ang presyo ng mga investment at positibo ang tiwala ng mga investor.",
+  "pal": "Kabaligtaran ito ng Bear Market (bumabagsak ang presyo). Tinawag itong bull (toro) dahil sumusuwag ito pataas gamit ang kanyang sungay, habang ang bear (oso) naman ay sumasampal pababa gamit ang kanyang kuko.",
+  "img": {
+   "pic": "bull-market.jpg",
+   "file": "File:Wall Street (55314253740).jpg",
+   "author": "Ajay Suresh",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall_Street_(55314253740).jpg"
+  }
+ },
+ {
+  "term": "Backup",
+  "cat": "s",
+  "def": "Kopya ng mga digital na file, litrato, o database na itinatago sa hiwalay na lugar (tulad ng external drive o cloud) bilang proteksyon laban sa pagkawala ng data.",
+  "pal": "Kung masira, manakaw, o magka-virus ang cellphone o laptop mo, ang backup ang sasagip sa'yo para maibalik mo pa rin ang mga importanteng files at alaala.",
+  "img": {
+   "pic": "backup.jpg",
+   "file": "File:IBM Ultrium LTO 2.jpg",
+   "author": "Robert",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IBM_Ultrium_LTO_2.jpg"
+  }
+ },
+ {
+  "term": "Ballistics",
+  "cat": "s",
+  "def": "Sangay ng physics at engineering na nag-aaral sa paglipad, paggalaw, at epekto ng mga projectile (tulad ng bala, rocket, o artilerya) sa hangin.",
+  "pal": "Ginagamit ito ng mga eksperto sa forensic science para malaman kung saang distansya at anggulo binaril ang isang sandata, at kung aling baril ang ginamit base sa mga gasgas sa bala.",
+  "img": {
+   "pic": "ballistics.jpg",
+   "file": "File:GP11 coupe.JPG",
+   "author": "Bouterolle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GP11_coupe.JPG"
+  }
+ },
+ {
+  "term": "Baryon",
+  "cat": "s",
+  "def": "Uri ng subatomic particle na binubuo ng tatlong mas maliliit na particle na tinatawag na quarks.",
+  "pal": "Ang mga pamilyar na protons at neutrons sa gitna ng bawat atom ay mga baryon. Dahil sila ang bumubuo sa halos lahat ng bigat ng katawan natin, mga planeta, at bituin, tinatawag na baryonic matter ang normal na matter sa uniberso.",
+  "img": {
+   "pic": "baryon.jpg",
+   "file": "File:Standard Model of Elementary Particles.svg",
+   "author": "Cush",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg"
+  }
+ },
+ {
+  "term": "Biometrics",
+  "cat": "s",
+  "def": "Paggamit ng mga natatangi at nasusukat na katangian ng katawan o kilos ng tao upang kumpirmahin ang kanyang pagkakakilanlan.",
+  "pal": "Halimbawa nito ang fingerprint unlock, Face ID, at iris scan sa smartphone o sa airport. Mas ligtas ito kaysa sa simpleng password dahil mahirap gayahin o kalimutan.",
+  "img": {
+   "pic": "biometrics.jpg",
+   "file": "File:Fingerprintforcriminologystubs.jpg",
+   "author": "Cyrillic at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fingerprintforcriminologystubs.jpg"
+  }
+ },
+ {
+  "term": "Biosphere",
+  "cat": "s",
+  "def": "Ang kabuuang bahagi ng Earth—mula sa pinakamalalim na karagatan hanggang sa ilang kilometro sa himpapawid—kung saan mayroong nabubuhay na organismo.",
+  "pal": "Kung iisipin mong mansanas ang Earth, ang biosphere ay parang manipis na balat lang nito—pero dito nakatira ang lahat ng halaman, hayop, at tao na kilala natin.",
+  "img": {
+   "pic": "biosphere.jpg",
+   "file": "File:The Blue Marble, AS17-148-22727.jpg",
+   "author": "Harrison Schmitt / Apollo 17",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+  }
+ },
+ {
+  "term": "Blockchain",
+  "cat": "s",
+  "def": "Disentralisadong digital ledger (listahan ng mga transaksyon) na naka-imbak sa maraming computer nang sabay-sabay at protektado ng cryptography kaya napakahirap baguhin o dayain.",
+  "pal": "Ito ang teknolohiya sa likod ng mga cryptocurrency tulad ng Bitcoin. Dahil nakakalat ang kopya ng \"record book\" sa libo-libong computer sa buong mundo, walang iisang tao o bangko na kayang basta magbura o mandaya sa transaksyon.",
+  "img": {
+   "pic": "blockchain.jpg",
+   "file": "File:Bitcoin.svg",
+   "author": "Grayliptrot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg"
+  }
+ },
+ {
+  "term": "Ballad",
+  "cat": "c",
+  "def": "Isang tula o kanta na nagkukuwento, na kadalasang may mabagal at madamdaming himig tungkol sa pag-ibig, trahedya, o kasaysayan.",
+  "pal": "Noong unang panahon, ipinapasa ang mga kuwento at alamat sa pamamagitan ng pagkanta ng ballad. Sa modernong musika, madalas itong tumutukoy sa mga emosyonal at slow love songs.",
+  "img": {
+   "pic": "ballad.jpg",
+   "file": "File:Maria Wiik - Ballad.jpg",
+   "author": "Maria Wiik",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Maria_Wiik_-_Ballad.jpg"
+  }
+ },
+ {
+  "term": "Basin",
+  "cat": "c",
+  "def": "Sa heograpiya, isang malawak at mababang bahagi ng lupa (parang mangkok) na mas mababa kaysa sa nakapalibot na burol o bundok.",
+  "pal": "Kapag umuulan, lahat ng tubig mula sa matataas na lugar ay dumadaloy pababa sa isang river basin. Dito rin madalas naiipon ang tubig kaya kadalasang mataba ang lupa at may malalaking ilog o lawa.",
+  "img": {
+   "pic": "basin.jpg",
+   "file": "File:Major River Systems within the Mississippi River Basin.svg",
+   "author": "Environmental Protection Agency",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Major_River_Systems_within_the_Mississippi_River_Basin.svg"
+  }
+ },
+ {
+  "term": "Benevolence",
+  "cat": "c",
+  "def": "Ang katangian ng pagiging mabait, mapagbigay, at may sinserong kagustuhang tumulong sa kapwa nang hindi naghihintay ng kapalit.",
+  "pal": "Mas pormal itong salita para sa kabutihang-loob—gaya ng isang lider o organisasyon na gumagawa ng proyekto para sa kapakanan ng mahihirap.",
+  "img": {
+   "pic": "benevolence.jpg",
+   "file": "File:Charity to Street Arab.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Charity_to_Street_Arab.jpg"
+  }
+ },
+ {
+  "term": "Bourgeoisie",
+  "cat": "c",
+  "def": "Salitang Pranses na tumutukoy sa gitnang uri (middle class) o sa mga may-ari ng negosyo, pabrika, at kapital sa isang kapitalistang lipunan.",
+  "pal": "Sa kasaysayan at sosyolohiya (lalo na sa mga akda ni Karl Marx), sila ang grupong nagmamay-ari ng means of production, kabaligtaran ng proletariat (mga manggagawa na sumasahod).",
+  "img": {
+   "pic": "bourgeoisie.jpg",
+   "file": "File:Jean Béraud - La Sortie du Bourgeois.jpg",
+   "author": "Jean Béraud",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean_B%C3%A9raud_-_La_Sortie_du_Bourgeois.jpg"
+  }
+ },
+ {
+  "term": "Bear Market",
+  "cat": "p",
+  "def": "Panahon sa stock market o iba pang merkado kung saan patuloy na bumababa ang presyo ng mga asset (karaniwang 20% o higit pa mula sa pinakamataas) at takot o negatibo ang mga investor.",
+  "pal": "Kabaligtaran ito ng Bull Market. Madalas itong sinasabayan ng pagbagal ng ekonomiya at maraming tao ang nagbebenta ng kanilang shares para hindi na lalong malugi.",
+  "img": {
+   "pic": "bear-market.jpg",
+   "file": "File:01 Schwarzbär.jpg",
+   "author": "Diginatur",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:01_Schwarzb%C3%A4r.jpg"
+  }
+ },
+ {
+  "term": "Bilateral",
+  "cat": "p",
+  "def": "Tumutukoy sa isang kasunduan, relasyon, o kontrata na kinasasangkutan ng dalawang panig o dalawang bansa.",
+  "pal": "Kapag gumawa ng bilateral trade agreement ang Pilipinas at Japan, silang dalawa lang ang magkasundong magbabawas ng buwis o magpapalitan ng produkto (kumpara sa multilateral na tatlo o higit pang bansa).",
+  "img": {
+   "pic": "bilateral.jpg",
+   "file": "File:UN Headquarters 2.jpg",
+   "author": "You may select the license of your choice.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:UN_Headquarters_2.jpg"
+  }
+ },
+ {
+  "term": "Base",
+  "cat": "s",
+  "def": "Sa chemistry, isang sangkap na may pH level na mas mataas sa 7, kayang tumanggap ng hydrogen ions, at nagpapawalang-bisa (neutralize) sa acid.",
+  "pal": "Kabaligtaran ito ng acid—karaniwang madulas sa kamay at mapait ang lasa (gaya ng sabon, baking soda, at ammonia). Ginagamit ito sa mga gamot sa pangangasim ng sikmura.",
+  "img": {
+   "pic": "base.jpg",
+   "file": "File:SodiumBicarbonate.svg",
+   "author": "Nicolás Lichtmaier",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:SodiumBicarbonate.svg"
+  }
+ },
+ {
+  "term": "Big Data",
+  "cat": "s",
+  "def": "Napakalaki at napakakumplikadong koleksyon ng impormasyon na hindi kayang iproseso ng ordinaryong software o database tools nang mabilisan.",
+  "pal": "Isipin mo ang bilyon-bilyong post, search, GPS location, at online purchase na nangyayari bawat segundo. Sinusuri ito ng mga supercomputer at AI para makahanap ng mga pattern—gaya ng paghula sa traffic, trend sa shopping, o pagkalat ng sakit.",
+  "img": {
+   "pic": "big-data.jpg",
+   "file": "File:IBM Blue Gene P supercomputer.jpg",
+   "author": "Argonne National Laboratory's Flickr page",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg"
+  }
+ },
+ {
+  "term": "Bit",
+  "cat": "s",
+  "def": "Ang pinakamaliit na yunit ng data sa computing (mula sa salitang binary digit) na maaari lamang magkaroon ng halagang 0 o 1.",
+  "pal": "Kung ang byte ay isang letra (binubuo ng 8 bits), ang isang bit ay parang iisang switch ng ilaw lang: pwedeng nakapatay (0) o nakabukas (1). Lahat ng video, kanta, at app na gamit mo ay gawa sa bilyon-bilyong bit.",
+  "img": {
+   "pic": "bit.jpg",
+   "file": "File:Opened light switch.JPG",
+   "author": "Oleg Alexandrov",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Opened_light_switch.JPG"
+  }
+ },
+ {
+  "term": "Bootloader",
+  "cat": "s",
+  "def": "Maliit at espesyal na program na unang tumatakbo kapag binuksan mo ang isang computer, smartphone, o microcontroller upang ihanda at i-load ang pangunahing operating system.",
+  "pal": "Parang \"alarm clock\" at \"check-up crew\" ng device mo: tinitingnan muna nito kung maayos ang hardware bago nito gisingin ang Windows, Android, o ang sketch na na-upload mo sa Arduino.",
+  "img": {
+   "pic": "bootloader.jpg",
+   "file": "File:GRUB v2.12 screenshot, Fedora 41.png",
+   "author": "Paowee",
+   "license": "GPL",
+   "source": "https://commons.wikimedia.org/wiki/File:GRUB_v2.12_screenshot,_Fedora_41.png"
+  }
+ },
+ {
+  "term": "Botany",
+  "cat": "s",
+  "def": "Sangay ng biology na nakatuon sa siyentipikong pag-aaral ng mga halaman, kabilang ang kanilang estruktura, paglaki, pagpaparami, at sakit.",
+  "pal": "Mula sa pinakamaliit na lumot hanggang sa pinakamataas na puno sa kagubatan, pinag-aaralan ng mga botanist kung paano gumagana ang mga halaman at kung paano sila mapapakinabangan sa pagkain, gamot, at kapaligiran.",
+  "img": {
+   "pic": "botany.jpg",
+   "file": "File:Myris fragr Fr 080112-3294 ltn.jpg",
+   "author": "W.A. Djatmiko (Wie146)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Myris_fragr_Fr_080112-3294_ltn.jpg"
+  }
+ },
+ {
+  "term": "Bug",
+  "cat": "s",
+  "def": "Sa computer science, isang pagkakamali, sira, o hindi inaasahang problema sa code ng isang software o hardware na nagiging sanhi upang mali ang resulta o mag-crash ang programa.",
+  "pal": "Nagmula raw ang sikat na tawag na ito noong 1947 nang may totoong gamugamo (moth) na naipit sa loob ng isang lumang computer at nagpasira sa takbo nito. Ang pag-aayos naman nito ay tinatawag na debugging.",
+  "img": {
+   "pic": "bug.jpg",
+   "file": "File:Codebeispiel - Syntax error.png",
+   "author": "Rherschke",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Codebeispiel_-_Syntax_error.png"
+  }
+ },
+ {
+  "term": "Bay",
+  "cat": "c",
+  "def": "Bahagi ng dagat o lawa na medyo napapalibutan ng lupa sa tatlong gilid, na karaniwang may mas kalmadong tubig kaysa sa bukas na karagatan.",
+  "pal": "Dahil protektado ito sa malalakas na alon at hangin, magandang gawing daungan (port) ng mga barko at pangingisdaan—tulad ng Manila Bay at Subic Bay.",
+  "img": {
+   "pic": "bay.jpg",
+   "file": "File:Aerial photograph of Langness and the bay at Castletown 13 February 2014 - geograph.org.uk - 3847162.jpg",
+   "author": "Richard Hoare",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Langness_and_the_bay_at_Castletown_13_February_2014_-_geograph.org.uk_-_3847162.jpg"
+  }
+ },
+ {
+  "term": "Blasphemy",
+  "cat": "c",
+  "def": "Ang pagsasalita, pagsulat, o paggawa ng bagay na itinuturing na walang galang, panlalait, o pang-iinsulto sa Diyos o sa mga sagradong bagay ng isang relihiyon.",
+  "pal": "Magkaiba ang turing dito sa iba't ibang bansa: sa mga sekular na bansa ay protektado ng freedom of speech ang kritisismo sa relihiyon, habang sa ilang bansa naman ay mabigat na krimen ang blasphemy.",
+  "img": {
+   "pic": "blasphemy.jpg",
+   "file": "File:Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg",
+   "author": "NYC Wanderer (Kevin Eng)",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg"
+  }
+ },
+ {
+  "term": "Blitzkrieg",
+  "cat": "c",
+  "def": "Salitang Aleman na nangangahulugang \"lightning war\"; isang estratehiya sa digmaan na gumagamit ng napakabilis, sabay-sabay, at biglaang pag-atake ng eroplano, tangke, at sundalo.",
+  "pal": "Ginamit ito noong World War II upang gulatin at talunin agad ang kalaban bago pa sila makapaghanda o makapagtayo ng matibay na depensa.",
+  "img": {
+   "pic": "blitzkrieg.jpg",
+   "file": "File:Bundesarchiv Bild 101I-218-0504-36, Russland-Süd, Panzer III, Schützenpanzer, 24.Pz.Div. (cropped).jpg",
+   "author": "Dieck",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0504-36,_Russland-S%C3%BCd,_Panzer_III,_Sch%C3%BCtzenpanzer,_24.Pz.Div._(cropped).jpg"
+  }
+ },
+ {
+  "term": "Byzantine",
+  "cat": "c",
+  "def": "Tumutukoy sa Byzantine Empire (Eastern Roman Empire), o sa modernong gamit ay isang sistema o proseso na sobrang kumplikado, magulo, at puno ng lihim o red tape.",
+  "pal": "Kung sinabing \"byzantine ang mga rules nila,\" ibig sabihin ay napakahirap sundin at sobrang paligoy-ligoy ang patakaran kaya nakakalito.",
+  "img": {
+   "pic": "byzantine.jpg",
+   "file": "File:Hagia Sophia (228968325).jpeg",
+   "author": "Adli Wahid",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+  }
+ },
+ {
+  "term": "Benchmark",
+  "cat": "p",
+  "def": "Isang pamantayan, sukat, o basehan kung saan ikinukumpara ang kalidad, bilis, o performance ng isang produkto, tao, o kompanya.",
+  "pal": "Halimbawa, sa cellphone at laptop reviews, gumagamit sila ng benchmark tests para sukatin at ikumpara nang patas kung aling processor ang mas mabilis.",
+  "img": {
+   "pic": "benchmark.jpg",
+   "file": "File:Benchmark in Edinburgh.jpg",
+   "author": "No machine-readable author provided. JeremyA assumed (based on copyright claims).",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Benchmark_in_Edinburgh.jpg"
+  }
+ },
+ {
+  "term": "Bond",
+  "cat": "p",
+  "def": "Instrumento sa pananalapi kung saan nagpapautang ang isang investor ng pera sa gobyerno o kompanya kapalit ng regular na interes at pagbabalik ng prinsipal sa takdang petsa (maturity).",
+  "pal": "Mas ligtas ito karaniwan kaysa sa stocks dahil hindi ka nakikipagsapalaran bilang may-ari ng kompanya—nagpapahiram ka lang nang may malinaw na pangakong babayaran ka na may tubo (tulad ng Retail Treasury Bonds sa Pilipinas).",
+  "img": {
+   "pic": "bond.jpg",
+   "file": "File:Vereinigte Ostindische Compagnie bond - Middelburg - Amsterdam - 1622.jpg",
+   "author": "Jacob Cornelisz. van Neck (Necq)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg"
+  }
+ },
+ {
+  "term": "Backdoor",
+  "cat": "s",
+  "def": "Sa cybersecurity, isang nakatago o lihim na paraan ng pagpasok sa isang computer system, software, o network na lumalampas sa normal na password o security check.",
+  "pal": "Minsan sinasadya ito ng mga developer para madaling ayusin ang sistema, pero madalas itong ginagawa o inaabuso ng mga hacker para makabalik at makapagnakaw ng data kahit napalitan na ang password.",
+  "img": {
+   "pic": "backdoor.jpg",
+   "file": "File:Padlock klódka ubt.JPG",
+   "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG"
+  }
+ },
+ {
+  "term": "Bacteriophage",
+  "cat": "s",
+  "def": "Isang uri ng virus na bacteria lamang ang sinisira at pinapapasok, hindi ang mga cell ng tao o hayop.",
+  "pal": "Parang \"tiny alien robot\" ang hitsura nito sa ilalim ng microscope. Pinag-aaralan ito ng mga siyentipiko bilang posibleng alternatibo sa antibiotics kapag nagiging resistant na ang mga bacteria sa gamot.",
+  "img": {
+   "pic": "bacteriophage.jpg",
+   "file": "File:T4 Bacteriophage.gif",
+   "author": "Dr. Victor Padilla-Sanchez, PhD https://www.drvictorpadillasanchez.com",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:T4_Bacteriophage.gif"
+  }
+ },
+ {
+  "term": "Baud Rate",
+  "cat": "s",
+  "def": "Sukat ng bilis ng komunikasyon sa isang serial data channel—kung ilang signal changes o simbolo ang naipapadala bawat segundo.",
+  "pal": "Pamilyar ito sa Arduino at electronics kapag nakikita mo ang Serial.begin(9600). Kailangang pareho ang baud rate ng magkausap na device (halimbawa, parehong 9600) para magkaintindihan sila; kung magkaiba, puro magulo o gibberish na karakter lang ang lalabas.",
+  "img": {
+   "pic": "baud-rate.jpg",
+   "file": "File:Analogue modem - acoustic coupler.jpg",
+   "author": "secretlondon123",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Analogue_modem_-_acoustic_coupler.jpg"
+  }
+ },
+ {
+  "term": "Biofuel",
+  "cat": "s",
+  "def": "Gasolina o panggatong na gawa mula sa nabubuhay o kamakailang nabuhay na materyal (biomass) tulad ng halaman, mais, tubo, o mantika ng hayop.",
+  "pal": "Halimbawa nito ang biodiesel (mula sa langis ng niyog o gulay) at bioethanol (mula sa tubo). Mas renewable ito kaysa sa petrolyo dahil pwedeng magtanim ulit ng mga halaman para gawing panggatong.",
+  "img": {
+   "pic": "biofuel.jpg",
+   "file": "File:Biodiesel.JPG",
+   "author": "Shizhao拍摄",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biodiesel.JPG"
+  }
+ },
+ {
+  "term": "BIOS (Basic Input/Output System)",
+  "cat": "s",
+  "def": "Pangunahing firmware na nakatago sa isang chip sa motherboard ng computer na unang gumagana para suriin ang hardware (RAM, keyboard, storage) bago simulan ang operating system.",
+  "pal": "Kung ang Windows ay ang \"trabahador\" sa opisina, ang BIOS naman ang \"security guard\" na nagbubukas ng pinto, nagsisindi ng ilaw, at tinitiyak na gumagana ang lahat ng gamit bago papasukin ang mga empleyado.",
+  "img": {
+   "pic": "bios.jpg",
+   "file": "File:Pair of BIOS chips.jpg",
+   "author": "Jud McCranie",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pair_of_BIOS_chips.jpg"
+  }
+ },
+ {
+  "term": "Buffer",
+  "cat": "s",
+  "def": "Pansamantalang lugar sa memory (RAM) kung saan iniimbak ang data habang inililipat ito mula sa isang device o program papunta sa iba.",
+  "pal": "Ito ang dahilan kung bakit may \"buffering...\" kapag nanonood ka ng YouTube o Netflix na mabagal ang internet—nag-iipon muna ang device mo ng ilang segundong video sa buffer para maging tuloy-tuloy at hindi putol-putol ang panonood mo.",
+  "img": {
+   "pic": "buffer.jpg",
+   "file": "File:Ajax loader metal 512.gif",
+   "author": "Krishprakash24gmail",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ajax_loader_metal_512.gif"
+  }
+ },
+ {
+  "term": "Baroque",
+  "cat": "c",
+  "def": "Estilo sa sining, arkitektura, at musika na nagsimula sa Europa noong ika-17 siglo na kilala sa pagiging sobrang detalyado, madrama, engrande, at puno ng palamuti.",
+  "pal": "Makikita ito sa mga lumang simbahan sa Pilipinas na may makakapal at magagarbong ukit sa altar at kisame, pati na rin sa mga klasikong musika nina Bach at Vivaldi.",
+  "img": {
+   "pic": "baroque.jpg",
+   "file": "File:Lazio Roma SIgnazio tango7174.jpg",
+   "author": "Tango7174",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lazio_Roma_SIgnazio_tango7174.jpg"
+  }
+ },
+ {
+  "term": "Bipartisan",
+  "cat": "c",
+  "def": "Tumutukoy sa isang kasunduan, batas, o pagkilos sa politika na suportado ng dalawang magkatunggaling partido.",
+  "pal": "Kahit madalas nag-aaway ang dalawang malaking partido sa gobyerno, kapag sinabing bipartisan effort, ibig sabihin ay nagkaisa silang ipasa ang isang mahalagang batas para sa ikabubuti ng bansa.",
+  "img": {
+   "pic": "bipartisan.jpg",
+   "file": "File:US Capitol east side.JPG",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
+  }
+ },
+ {
+  "term": "Blitz",
+  "cat": "c",
+  "def": "Biglaan, matindi, at nakatuong pag-atake o pagsisikap na gawin ang isang bagay sa napakaikling panahon.",
+  "pal": "Galing ito sa terminong militar, pero ginagamit din ito sa sports (tulad ng blitz chess na napakabilis ang timer) at sa negosyo (marketing blitz kung saan sunod-sunod ang ads sa lahat ng platform).",
+  "img": {
+   "pic": "blitz.jpg",
+   "file": "File:Union Square chess with spectators.jpg",
+   "author": "Yanping Nora Soong",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Union_Square_chess_with_spectators.jpg"
+  }
+ },
+ {
+  "term": "Bona Fide",
+  "cat": "c",
+  "def": "Pariralang Latin na nangangahulugang \"in good faith\"—totoo, lehitimo, sinsero, at walang halong panloloko.",
+  "pal": "Kapag sinabing bona fide student o bona fide member, ibig sabihin ay totoong naka-enroll o lehitimong miyembro ka talaga at hindi peke.",
+  "img": {
+   "pic": "bona-fide.jpg",
+   "file": "File:Sec of State Kissinger.png",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sec_of_State_Kissinger.png"
+  }
+ },
+ {
+  "term": "Bribery",
+  "cat": "p",
+  "def": "Ilegal na pagbibigay, pag-aalok, o pagtanggap ng pera, regalo, o pabor upang impluwensyahan ang desisyon o kilos ng isang tao na nasa posisyon o awtoridad.",
+  "pal": "Kilala ito sa tawag na suhol o lagay—gaya ng pagbibigay ng pera sa opisyal para makalusot sa traffic violation o para mapabilis ang permit na hindi dumadaan sa tamang proseso.",
+  "img": {
+   "pic": "bribery.jpg",
+   "file": "File:10 - hands shaking with euro bank notes inside handshake - royalty free, without copyright, public domain photo image 01.JPG",
+   "author": "Kiwiev",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:10_-_hands_shaking_with_euro_bank_notes_inside_handshake_-_royalty_free,_without_copyright,_public_domain_photo_image_01.JPG"
+  }
+ },
+ {
+  "term": "Bubble (Economic Bubble)",
+  "cat": "p",
+  "def": "Sitwasyon sa merkado kung saan mabilis na lumolobo ang presyo ng isang asset (tulad ng lupa, stocks, o crypto) nang sobrang taas kaysa sa tunay nitong halaga dahil sa hype, bago ito biglang pumutok at bumagsak.",
+  "pal": "Parang totoong bula ng sabon—palaki nang palaki habang marami ang bumibili dahil sa takot maiwanan (FOMO), pero kapag naubos na ang bagong bibili at nagbenta ang lahat, bigla itong pumuputok at maraming nalulugi.",
+  "img": {
+   "pic": "bubble.jpg",
+   "file": "File:Jan Brueghel the Younger, Satire on Tulip Mania, c. 1640.jpg",
+   "author": "Jan Brueghel the Younger",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Younger,_Satire_on_Tulip_Mania,_c._1640.jpg"
+  }
+ },
+ {
+  "term": "Bandgap",
+  "cat": "s",
+  "def": "Sa solid-state physics, ang minimum na halaga ng enerhiya na kailangan upang mapalipat ang isang electron mula sa valence band patungo sa conduction band upang makadaloy ang kuryente sa isang materyal.",
+  "pal": "Ito ang nagdidikta kung conductor (tulad ng tanso, halos walang bandgap), insulator (tulad ng goma, napakalaki ng bandgap), o semiconductor (tulad ng silicon sa mga microchip at solar panel, sakto lang ang bandgap) ang isang materyal.",
+  "img": {
+   "pic": "bandgap.jpg",
+   "file": "File:Solar cell.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Solar_cell.png"
+  }
+ },
+ {
+  "term": "Bioluminescent",
+  "cat": "s",
+  "def": "Kakayahan ng ilang buhay na organismo na gumawa at maglabas ng sarili nilang liwanag sa pamamagitan ng kemikal na reaksyon sa katawan.",
+  "pal": "Halimbawa nito ang mga alitaptap (fireflies), ilang uri ng kabute, at maraming hayop sa napakalalim na bahagi ng karagatan (anglerfish, ilang dikya at plankton). Hindi ito umiinit tulad ng bumbilya, kaya tinatawag itong \"cold light.\"",
+  "img": {
+   "pic": "bioluminescent.jpg",
+   "file": "File:Photinus pyralis Firefly glowing.jpg",
+   "author": "art farmer from evansville indiana, usa",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Photinus_pyralis_Firefly_glowing.jpg"
+  }
+ },
+ {
+  "term": "Blackbody Radiation",
+  "cat": "s",
+  "def": "Ang thermal electromagnetic radiation (init at liwanag) na inilalabas ng isang bagay dahil lamang sa kanyang temperatura.",
+  "pal": "Kahit hindi salamin ang isang bagay, naglalabas ito ng liwanag kapag pinainit nang husto—gaya ng bakal sa panday na nagiging pula, tapos kahel, at kapag sobrang init ay puti. Ganito rin nalalaman ng mga astronomo ang temperatura ng isang bituin base sa kulay nito.",
+  "img": {
+   "pic": "blackbody-radiation.jpg",
+   "file": "File:A blacksmith at work.jpg",
+   "author": "Moose Jaw Times Herald",
+   "license": "CC BY-SA 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_blacksmith_at_work.jpg"
+  }
+ },
+ {
+  "term": "Bitrate",
+  "cat": "s",
+  "def": "Ang dami ng bits (data) na pinoproseso o ipinapadala bawat segundo sa isang audio o video file (karaniwang sinusukat sa kbps o Mbps).",
+  "pal": "Mas mataas ang bitrate ng isang kanta o video, mas malinaw at detalyado ang tunog o larawan—pero mas malaki rin ang kinakain nitong storage at internet data.",
+  "img": {
+   "pic": "bitrate.jpg",
+   "file": "File:Compact Disc wordmark.svg",
+   "author": "Sony and Phillips",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Compact_Disc_wordmark.svg"
+  }
+ },
+ {
+  "term": "Blood-Brain Barrier",
+  "cat": "s",
+  "def": "Isang napakasikip at piling layer ng mga cell sa paligid ng mga ugat sa utak na nagsisilbing \"filter\" upang hadlangan ang nakakasamang kemikal at mikrobyo mula sa dugo.",
+  "pal": "Parang VIP security gate ito ng utak: pinapapasok lang nito ang mahahalagang bagay tulad ng oxygen at glucose, pero hinaharang ang karamihan ng lason, bacteria, at kahit ilang gamot.",
+  "img": {
+   "pic": "blood-brain-barrier.jpg",
+   "file": "File:Brain autopsy lateral view.jpg",
+   "author": "Jensflorian",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg"
+  }
+ },
+ {
+  "term": "Brute Force Attack",
+  "cat": "s",
+  "def": "Paraan ng pag-hack kung saan gumagamit ng automated program na sinusubukan ang bawat posibleng kombinasyon ng password hanggang sa mahulaan ito nang tama.",
+  "pal": "Ito ang dahilan kung bakit sinasabing gumamit ng mahabang password na may halong malaki/maliit na letra, numero, at simbolo—dahil habang humahaba ang password, nagiging libo-libong taon ang kailangan bago ito mahulaan ng brute force.",
+  "img": {
+   "pic": "brute-force-attack.jpg",
+   "file": "File:5-digit Wordlock locked with combination Basin and hardened shackle.jpg",
+   "author": "User:Mysid",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:5-digit_Wordlock_locked_with_combination_Basin_and_hardened_shackle.jpg"
+  }
+ },
+ {
+  "term": "Babylon",
+  "cat": "c",
+  "def": "Sinauna at makapangyarihang lungsod-estado sa Mesopotamia (sa kasalukuyang Iraq) na naging sentro ng agham, batas, arkitektura, at kalakalan libo-libong taon na ang nakalipas.",
+  "pal": "Kilala ito sa Hanging Gardens of Babylon at sa isa sa mga pinakaunang nakasulat na batas sa mundo (Code of Hammurabi).",
+  "img": {
+   "pic": "babylon.jpg",
+   "file": "File:Ishtar Gate.jpg",
+   "author": "David Stanley",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate.jpg"
+  }
+ },
+ {
+  "term": "Banality",
+  "cat": "c",
+  "def": "Ang katangian ng pagiging sobrang karaniwan, paulit-ulit, nakakabagot, o walang bagong kaisipan.",
+  "pal": "Ginagamit ito para ilarawan ang mga pangungusap o palabas na \"cliché\" o gasgas na. Sa pilosopiya naman, sikat ang pariralang \"banality of evil\" na nagsasabing minsan ang malalaking kasamaan ay ginagawa ng mga ordinaryong taong \"sumusunod lang sa utos\" nang hindi nag-iisip.",
+  "img": {
+   "pic": "banality.jpg",
+   "file": "File:Yawning koala bear (3589381656) (cropped).jpg",
+   "author": "National Media Museum",
+   "license": "No restrictions",
+   "source": "https://commons.wikimedia.org/wiki/File:Yawning_koala_bear_(3589381656)_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Benevolent Dictatorship",
+  "cat": "c",
+  "def": "Uri ng pamahalaan kung saan hawak ng iisang pinuno ang ganap na kapangyarihan, pero ginagamit niya ito upang paunlarin ang ekonomiya at kapakanan ng mamamayan imbes na para lang sa sarili.",
+  "pal": "Bihira ito sa kasaysayan, pero madalas gamiting halimbawa ng mga political scientist ang pamumuno ni Lee Kuan Yew sa Singapore dahil mabilis nitong pinaunlad ang bansa kahit mahigpit ang kontrol sa politika.",
+  "img": {
+   "pic": "benevolent-dictatorship.jpg",
+   "file": "File:Prime Minister Lee Kuan Yew of Singapore Making a Toast at a State Dinner Held in His Honor, 1975.jpg",
+   "author": "White House Photographic Office. 1974-1977",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor,_1975.jpg"
+  }
+ },
+ {
+  "term": "Bountiful",
+  "cat": "c",
+  "def": "Sagana, masagana, o nagbibigay ng napakaraming dami (karaniwang ginagamit sa ani, pagkain, o likas na yaman).",
+  "pal": "Halimbawa, kung naging maganda ang ulan at sikat ng araw, nagkakaroon ng bountiful harvest ang mga magsasaka.",
+  "img": {
+   "pic": "bountiful.jpg",
+   "file": "File:Agriculture in Volgograd Oblast 002.JPG",
+   "author": "администрация Волгоградской области",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agriculture_in_Volgograd_Oblast_002.JPG"
+  }
+ },
+ {
+  "term": "Bootstrapping",
+  "cat": "p",
+  "def": "Sa negosyo, ang pagsisimula at pagpapalago ng isang kompanya gamit lamang ang sariling ipon at kita mula sa benta, nang hindi kumukuha ng malaking pautang o external investors.",
+  "pal": "Mahirap ito sa simula dahil limitado ang pondo, pero ang malaking bentahe nito ay 100% hawak mo pa rin ang negosyo at walang ibang boss o investor na nagdidikta sa'yo.",
+  "img": {
+   "pic": "bootstrapping.jpg",
+   "file": "File:Cliff Climbers Combat boot Shoes Blast.png",
+   "author": "Cliff Climbers",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Cliff_Climbers_Combat_boot_Shoes_Blast.png"
+  }
+ },
+ {
+  "term": "Breach of Contract",
+  "cat": "p",
+  "def": "Ang paglabag o hindi pagtupad ng isang panig sa isa o higit pang napagkasunduang kondisyon sa loob ng isang legal na kontrata.",
+  "pal": "Halimbawa, kung pumirma ka ng kontrata sa isang contractor na tatapusin ang bahay mo sa loob ng 3 buwan pero iniwan niya itong kalahati lang nang walang sapat na dahilan, iyon ay breach of contract at pwede siyang kasuhan o singilin ng danyos.",
+  "img": {
+   "pic": "breach-of-contract.jpg",
+   "file": "File:CourtGavel.JPG",
+   "author": "Jonathunder",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG"
+  }
+ },
+ {
+  "term": "Backpropagation",
+  "cat": "s",
+  "def": "Sa machine learning at neural networks, isang algorithm na nagwawasto ng mga pagkakamali ng AI sa pamamagitan ng pag-adjust ng mga timbang (weights) nito pabalik mula sa dulo papunta sa simula.",
+  "pal": "Parang estudyanteng nag-aaral para sa exam: kapag mali ang sagot niya, tinitingnan niya kung saang hakbang siya nagkamali at inaayos ang diskarte niya para sa susunod na tanong. Ito ang dahilan kung bakit gumagaling ang mga AI habang sinasanay.",
+  "img": {
+   "pic": "backpropagation.jpg",
+   "file": "File:Colored neural network.svg",
+   "author": "Glosser.ca",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg"
+  }
+ },
+ {
+  "term": "Benzene",
+  "cat": "s",
+  "def": "Isang walang-kulay, madaling magliyab na kemikal na likido na gawa sa anim na carbon atoms na nakaayos sa hugis singsing (hexagon).",
+  "pal": "Isa ito sa pinakamahalagang pundasyon ng organic chemistry at ginagamit sa paggawa ng plastic, goma, at tina—pero mapanganib din ito dahil kilala itong nakakakanser (carcinogen) kapag madalas nalalanghap.",
+  "img": {
+   "pic": "benzene.jpg",
+   "file": "File:Benzol.svg",
+   "author": "NEUROtiker",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Benzol.svg"
+  }
+ },
+ {
+  "term": "Biomimicry",
+  "cat": "s",
+  "def": "Sining at agham ng pagdisenyo ng mga makabagong teknolohiya at solusyon sa pamamagitan ng paggaya sa mga estruktura at sistemang nakikita sa kalikasan.",
+  "pal": "Halimbawa nito ang Velcro (ginaya sa mga buto ng halaman na dumidikit sa balahibo ng aso), o ang matulis na unahan ng bullet train sa Japan (ginaya sa tuka ng ibong kingfisher para mabawasan ang ingay at hangin).",
+  "img": {
+   "pic": "biomimicry.jpg",
+   "file": "File:Bur Macro BlackBg.jpg",
+   "author": "Zephyris",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bur_Macro_BlackBg.jpg"
+  }
+ },
+ {
+  "term": "Boolean",
+  "cat": "s",
+  "def": "Uri ng data o lohika sa computer science at matematika na may dalawang posibleng halaga lamang: TRUE (totoo) o FALSE (mali).",
+  "pal": "Ginagamit ito sa programming (tulad ng if statements sa Arduino o Python) at sa search engines (gamit ang AND, OR, NOT). Halimbawa: \"Kung umuulan (TRUE), dalhin ang payong.\"",
+  "img": {
+   "pic": "boolean.jpg",
+   "file": "File:Four bit adder with carry lookahead.svg",
+   "author": "Trex4321",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Four_bit_adder_with_carry_lookahead.svg"
+  }
+ },
+ {
+  "term": "Braking (Regenerative Braking)",
+  "cat": "s",
+  "def": "Sistema sa mga electric at hybrid na sasakyan na kumukuha ng enerhiya habang pumepreno at ibinabalik ito sa baterya imbes na masayang lang bilang init.",
+  "pal": "Kapag binitawan ng driver ang silinyador, gumagana nang pabaligtad ang electric motor bilang generator—pinapabagal nito ang gulong habang sabay na nagcha-charge sa baterya.",
+  "img": {
+   "pic": "braking.jpg",
+   "file": "File:Disc brake.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Disc_brake.jpg"
+  }
+ },
+ {
+  "term": "Brownian Motion",
+  "cat": "s",
+  "def": "Ang random at patuloy na pagtalbog-talbog o paggalaw ng maliliit na partikulo na nakalutang sa loob ng likido o gas dahil sa pagbangga ng mga hindi nakikitang molekula.",
+  "pal": "Kung makikita mo ang alikabok na sumasayaw sa sinag ng araw sa kwarto, ganun ang hitsura ng Brownian motion. Ito ang isa sa mga unang ebidensya ni Albert Einstein na talagang totoo ang mga atom at molekula.",
+  "img": {
+   "pic": "brownian-motion.jpg",
+   "file": "File:Misc pollen.jpg",
+   "author": "Dartmouth College Electron Microscope Facility",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Misc_pollen.jpg"
+  }
+ },
+ {
+  "term": "Banter",
+  "cat": "c",
+  "def": "Masigla, magaan, at mapaglarong pag-aasaran o palitan ng mga nakakatawang biro sa pagitan ng mga magkakaibigan o katrabaho.",
+  "pal": "Hindi ito totoong away o pambubully; sa banter, parehong natatawa ang magkausap at paraan ito ng pagpapakita ng pagiging komportable sa isa't isa.",
+  "img": {
+   "pic": "banter.jpg",
+   "file": "File:Two young people demonstrating a lively conversation.jpg",
+   "author": "Ananian",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg"
+  }
+ },
+ {
+  "term": "Bastion",
+  "cat": "c",
+  "def": "Isang nakausling bahagi ng pader ng sinaunang kuta (fort) na nagbibigay ng magandang pwesto para bantayan at ipagtanggol ang paligid; sa talinghaga, matibay na tagapagtanggol ng isang ideya o tradisyon.",
+  "pal": "Makikita ito sa lumang pader ng Intramuros sa Manila (gaya ng Bastion de San Diego). Ginagamit din ito sa pangungusap tulad ng: \"Ang unibersidad na ito ay bastion ng malayang pag-iisip.\"",
+  "img": {
+   "pic": "bastion.jpg",
+   "file": "File:Baluartillo de San José, Manila, Filipinas, 2023-08-26, DD 41.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baluartillo_de_San_Jos%C3%A9,_Manila,_Filipinas,_2023-08-26,_DD_41.jpg"
+  }
+ },
+ {
+  "term": "Belated",
+  "cat": "c",
+  "def": "Dumating, nangyari, o ginawa nang mas huli kaysa sa inaasahan o tamang oras.",
+  "pal": "Pinakapamilyar ito sa bating \"Belated Happy Birthday!\"—pagbati ng maligayang kaarawan na naibigay lang matapos na lumipas ang mismong araw.",
+  "img": {
+   "pic": "belated.jpg",
+   "file": "File:Delicious Birthday Cake (14346969741).jpg",
+   "author": "Jonathan Rolande from Worthing, England",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Delicious_Birthday_Cake_(14346969741).jpg"
+  }
+ },
+ {
+  "term": "Burden of Proof",
+  "cat": "c",
+  "def": "Sa batas at debate, ang obligasyon ng isang panig na magbigay ng sapat na ebidensya upang patunayan na totoo ang kanyang paratang o pahayag.",
+  "pal": "Sa korte, \"innocent until proven guilty\"—ibig sabihin, ang burden of proof ay nasa tagausig (prosecutor), hindi sa akusado. Hindi kailangang patunayan ng akusado na inosente siya kung walang ebidensya ang nagbibintang.",
+  "img": {
+   "pic": "burden-of-proof.jpg",
+   "file": "File:European Court of Human Rights, courtroom, 2014 (cropped).JPG",
+   "author": "Adrian Grycuk",
+   "license": "CC BY-SA 3.0 pl",
+   "source": "https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG"
+  }
+ },
+ {
+  "term": "Barriers to Entry",
+  "cat": "p",
+  "def": "Mga balakid (tulad ng malaking puhunan, mahigpit na batas, o patent) na nagpapahirap sa mga bagong kompanya na pumasok at makipagkumpetensya sa isang industriya.",
+  "pal": "Halimbawa, napakataas ng barriers to entry sa pagtatayo ng sariling telecom company o airline dahil bilyon-bilyon ang kailangan para sa towers at eroplano—kumpara sa pagbubukas ng simpleng online shop na mababa lang ang puhunan.",
+  "img": {
+   "pic": "barriers-to-entry.jpg",
+   "file": "File:Cell tower aerial.jpg",
+   "author": "Wikideas1",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cell_tower_aerial.jpg"
+  }
+ },
+ {
+  "term": "Break-Even Point",
+  "cat": "p",
+  "def": "Ang eksaktong punto sa negosyo kung saan ang kabuuang kita ay pantay na sa kabuuang gastos—walang tubo pero wala ring lugi.",
+  "pal": "Kung gumastos ka ng ₱10,000 para magtayo ng food cart at ₱10,000 na rin ang kabuuang benta mo, naabot mo na ang break-even point (bawi puhunan). Lahat ng ibebenta mo pagkatapos noon ay magiging kita na.",
+  "img": {
+   "pic": "break-even-point.jpg",
+   "file": "File:CVP-TC-Sales-PL-BEP.svg",
+   "author": "Nils R. Barth",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:CVP-TC-Sales-PL-BEP.svg"
+  }
+ },
+ {
+  "term": "Barium",
+  "cat": "s",
+  "def": "Isang malambot at kulay-pilak na alkaline earth metal (atomic number 56) na hindi matatagpuan nang puro sa kalikasan dahil mabilis itong mag-react sa hangin at tubig.",
+  "pal": "Ginagamit ito sa medisina bilang barium meal (isang likidong iniinom bago mag-X-ray ng tiyan o bituka para mas malinaw makita ang loob) at sa paggawa ng kulay berdeng paputok (fireworks).",
+  "img": {
+   "pic": "barium.jpg",
+   "file": "File:Barium dome.jpg",
+   "author": "范皓程",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Barium_dome.jpg"
+  }
+ },
+ {
+  "term": "Binary Search",
+  "cat": "s",
+  "def": "Napakabilis na algorithm sa paghahanap ng isang bagay sa isang nakaayos (sorted) na listahan sa pamamagitan ng paulit-ulit na paghahati nito sa gitna.",
+  "pal": "Parang paghahanap ng salita sa makapal na diksyunaryo: hindi mo binabasa mula pahina 1. Binubuksan mo ito sa gitna—kung lampas na, sa kaliwang kalahati ka titingin; kung kulang pa, sa kanang kalahati—hanggang makuha mo agad sa loob lang ng ilang hakbang.",
+  "img": {
+   "pic": "binary-search.jpg",
+   "file": "File:Woerterbuchstapel Langenscheidt.jpg",
+   "author": "Langenscheidt",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Woerterbuchstapel_Langenscheidt.jpg"
+  }
+ },
+ {
+  "term": "Biopsy",
+  "cat": "s",
+  "def": "Medikal na pamamaraan kung saan kumukuha ang doktor ng maliit na piraso ng tissue o cell mula sa katawan upang suriin ito sa ilalim ng microscope.",
+  "pal": "Ito ang pinaka-tiyak na paraan para malaman kung ang isang bukol o sugat ay benign (hindi delikado) o malignant (kanser).",
+  "img": {
+   "pic": "biopsy.jpg",
+   "file": "File:Brain biopsy under stereotaxy.jpg",
+   "author": "Unknown",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Brain_biopsy_under_stereotaxy.jpg"
+  }
+ },
+ {
+  "term": "Bitumen",
+  "cat": "s",
+  "def": "Napakalapot, itim, at madikit na anyo ng petrolyo na natural na matatagpuan o nakukuha mula sa pagpino ng krudo (crude oil).",
+  "pal": "Ito ang pangunahing sangkap na pandikit sa bato at buhangin kapag gumagawa ng aspalto (asphalt) para sa mga kalsada, at ginagamit din sa mga waterproofing na pintura para sa bubong.",
+  "img": {
+   "pic": "bitumen.jpg",
+   "file": "File:Bitumen.jpg",
+   "author": "Daniel Tzvi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bitumen.jpg"
+  }
+ },
+ {
+  "term": "Boiler",
+  "cat": "s",
+  "def": "Isang saradong tangke o sisidlan kung saan pinapainit ang tubig upang maging steam (mainit na singaw) na ginagamit sa pagpapainit o pagpapatakbo ng makina.",
+  "pal": "Sa mga power plant (coal, geothermal, o nuclear), ang steam mula sa malalaking boiler ang umiikot sa mga turbine para makalikha ng kuryenteng dumadaloy sa mga bahay natin.",
+  "img": {
+   "pic": "boiler.jpg",
+   "file": "File:Kociol parowy lokomobilowy typ Ln2 skansen kopalniatg 20070627.jpg",
+   "author": "Paweł Michalik",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kociol_parowy_lokomobilowy_typ_Ln2_skansen_kopalniatg_20070627.jpg"
+  }
+ },
+ {
+  "term": "Bridge (Network Bridge)",
+  "cat": "s",
+  "def": "Device o software sa computer networking na nagdudugtong sa dalawang magkaibang local area network (LAN) upang kumilos sila bilang iisang malaking network.",
+  "pal": "Parang tulay na nagkokonekta sa dalawang magkatabing subdivision—tinitingnan nito ang mga dumadaang data (MAC address) at pinapadaan lang ang mga kailangan talagang pumunta sa kabilang side para hindi bumagal ang koneksyon.",
+  "img": {
+   "pic": "bridge.jpg",
+   "file": "File:4 port netgear ethernet hub.jpg",
+   "author": "The original uploader was Plugwash at Wikimedia Commons.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:4_port_netgear_ethernet_hub.jpg"
+  }
+ },
+ {
+  "term": "Balkans",
+  "cat": "c",
+  "def": "Malawak na heograpikal at kultural na rehiyon sa Timog-Silangang Europa (tulad ng Greece, Croatia, Serbia, at Bulgaria).",
+  "pal": "Kilala ito sa napakayaman pero kumplikadong kasaysayan dahil nagsilbi itong tulay at tagpuan ng iba't ibang imperyo, relihiyon, at kultura sa Europa at Asya.",
+  "img": {
+   "pic": "balkans.jpg",
+   "file": "File:Geographic map of Balkan Peninsula.svg",
+   "author": "Ikonact",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Geographic_map_of_Balkan_Peninsula.svg"
+  }
+ },
+ {
+  "term": "Belligerent",
+  "cat": "c",
+  "def": "Isang bansa, grupo, o tao na nasa kalagayan ng pakikipagdigma, o kumikilos nang agresibo at palaban.",
+  "pal": "Sa balitang pandaigdig, ang mga bansang kasali sa digmaan ay tinatawag na belligerent nations. Sa pang-araw-araw na usapan naman, kung sinabing belligerent ang lasing sa kanto, ibig sabihin ay naghahamon na ito ng away.",
+  "img": {
+   "pic": "belligerent.jpg",
+   "file": "File:Taliban Fighters in Kabul, August 17 2021 (cropped).png",
+   "author": "VOA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Taliban_Fighters_in_Kabul,_August_17_2021_(cropped).png"
+  }
+ },
+ {
+  "term": "Bohemian",
+  "cat": "c",
+  "def": "Tumutukoy sa isang tao (madalas artista, musikero, o manunulat) na namumuhay nang malaya, simple, hindi sumusunod sa karaniwang uso o patakaran ng lipunan, at nakatuon sa sining.",
+  "pal": "Dito galing ang sikat na Boho (bohemian) fashion at home decor style—makulay, komportable, may halong etniko, at malikhain imbes na pormal o mahigpit.",
+  "img": {
+   "pic": "bohemian.jpg",
+   "file": "File:View from Notre-Dame de Paris, 24 June 2014 004.jpg",
+   "author": "Navin75",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_from_Notre-Dame_de_Paris,_24_June_2014_004.jpg"
+  }
+ },
+ {
+  "term": "Bully",
+  "cat": "c",
+  "def": "Tao na paulit-ulit na gumagamit ng lakas, posisyon, o salita upang manakot, manakit, o mamahiya ng mas mahinang tao.",
+  "pal": "Bukod sa pisikal na pambubully sa eskwelahan, nangyayari rin ito online (cyberbullying) sa pamamagitan ng masasakit na komento, pagkalat ng tsismis, o pamamahiya sa social media.",
+  "img": {
+   "pic": "bully.jpg",
+   "file": "File:HHH stares down Punk.jpg",
+   "author": "Chamber of Fear",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HHH_stares_down_Punk.jpg"
+  }
+ },
+ {
+  "term": "Brokerage",
+  "cat": "p",
+  "def": "Negosyo o serbisyo ng isang broker (tulad ng stockbroker o real estate broker) na nagsisilbing tulay sa pagitan ng bumibili at nagbebenta kapalit ng maliit na bayad o komisyon.",
+  "pal": "Halimbawa, hindi ka basta makakabili ng shares ng Jollibee o SM nang direkta sa kompanya; kailangan mong dumaan sa isang licensed stock brokerage app o opisina para sila ang magproseso ng pagbili mo.",
+  "img": {
+   "pic": "brokerage.jpg",
+   "file": "File:Stockexchange.jpg",
+   "author": "Helen D Van Eaton, published in Leslie's Monthly Magazine",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Stockexchange.jpg"
+  }
+ },
+ {
+  "term": "Bylaw",
+  "cat": "p",
+  "def": "Mga panloob na patakaran o batas na ginawa ng isang organisasyon, kompanya, homeowner's association (HOA), o lokal na pamahalaan upang pamahalaan ang sarili nitong mga miyembro.",
+  "pal": "Hindi ito pambansang batas na ginawa ng Kongreso—sariling \"house rules\" ito ng isang grupo o subdivision (halimbawa: bawal mag-park sa gitna ng kalsada o kailangan magbayad ng buwanang association dues).",
+  "img": {
+   "pic": "bylaw.jpg",
+   "file": "File:Paradisevillagegatedcommunity.jpg",
+   "author": "Coolcaesar at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paradisevillagegatedcommunity.jpg"
+  }
+ },
+ {
+  "term": "Backlighting",
+  "cat": "s",
+  "def": "Teknolohiya sa mga display (tulad ng LCD TV, monitor, at laptop keyboard) na nagbibigay ng liwanag mula sa likod ng screen o keys para madaling makita.",
+  "pal": "Hindi katulad ng OLED screen na ang bawat pixel ay gumagawa ng sariling ilaw, ang ordinaryong LCD screen ay kailangan ng backlight sa likod—kaya kapag madilim ang eksena, minsan mukhang dark gray pa rin ito imbes na purong itim.",
+  "img": {
+   "pic": "backlighting.jpg",
+   "file": "File:LCD Clock Grey.jpg",
+   "author": "Ozguy89 at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:LCD_Clock_Grey.jpg"
+  }
+ },
+ {
+  "term": "Basalt",
+  "cat": "s",
+  "def": "Maitim, pino, at matigas na igneous rock na nabuo mula sa mabilis na paglamig ng lava sa ibabaw ng lupa o sa ilalim ng karagatan.",
+  "pal": "Ito ang pinakakaraniwang bato sa sahig ng karagatan sa buong mundo. Dahil matigas ito at hindi madaling madurog, madalas itong dinudurog para gawing graba sa mga kalsada at semento.",
+  "img": {
+   "pic": "basalt.jpg",
+   "file": "File:Basalt 12 (48674276333).jpg",
+   "author": "James St. John",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Basalt_12_(48674276333).jpg"
+  }
+ },
+ {
+  "term": "Benzodiazepine",
+  "cat": "s",
+  "def": "Grupo ng mga gamot na nagpapakalma sa central nervous system upang gamutin ang matinding anxiety, hindi makatulog (insomnia), o kombulsyon (seizures).",
+  "pal": "Pinapabagal nito ang sobrang bilis na aktibidad ng utak para kumalma ang pasyente. Mahigpit itong binabantayan ng doktor at kailangan ng reseta dahil nakakaadik ito kapag ginamit nang matagal o walang gabay.",
+  "img": {
+   "pic": "benzodiazepine.jpg",
+   "file": "File:Diazepam structure.svg",
+   "author": "Mysid",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Diazepam_structure.svg"
+  }
+ },
+ {
+  "term": "Binary Tree",
+  "cat": "s",
+  "def": "Sa computer science, isang uri ng data structure na parang nakabaligtad na puno kung saan ang bawat punto (node) ay maaaring magkaroon ng pinakamaraming dalawang sanga (left at right child).",
+  "pal": "Parang tournament bracket o family tree na may maximum 2 anak bawat magulang. Ginagamit ito ng mga programmer para ayusin ang data nang mabilis mahanap, tulad ng sa database indexes at file systems.",
+  "img": {
+   "pic": "binary-tree.jpg",
+   "file": "File:Binary tree v2.svg",
+   "author": "Radke7CB",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Binary_tree_v2.svg"
+  }
+ },
+ {
+  "term": "Biohazard",
+  "cat": "s",
+  "def": "Anumang biyolohikal na sangkap (tulad ng virus, bacteria, dugo, o dumi ng ospital) na may panganib sa kalusugan ng tao, hayop, o kalikasan.",
+  "pal": "Makikita mo ang sikat na dilaw o pulang biohazard symbol sa mga dilaw na trash bin ng ospital, laboratoryo, at mga ginamit na karayom (sharps container) para magbigay ng babala na hindi ito dapat hawakan nang basta-basta.",
+  "img": {
+   "pic": "biohazard.jpg",
+   "file": "File:Biohazard symbol.svg",
+   "author": "Silsor",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Biohazard_symbol.svg"
+  }
+ },
+ {
+  "term": "Blackout",
+  "cat": "s",
+  "def": "Ganap na pagkawala ng kuryente sa isang lugar o lungsod (power outage); sa medisina, pansamantalang pagkawala ng malay o alaala.",
+  "pal": "Sa kuryente, nangyayari ito kapag bumagsak ang power grid dahil sa bagyo o sobrang taas ng demand. Sa tao naman, maaari itong mangyari dahil sa sobrang pag-inom ng alak o matinding pagod at stress sa utak.",
+  "img": {
+   "pic": "blackout.jpg",
+   "file": "File:Calle Larga at night during power cut.jpg",
+   "author": "Jen",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calle_Larga_at_night_during_power_cut.jpg"
+  }
+ },
+ {
+  "term": "Babushka",
+  "cat": "c",
+  "def": "Salitang Ruso na nangangahulugang \"lola\" o matandang babae, at tumutukoy rin sa tradisyonal na headscarf (batal o panyo sa ulo) na nakatali sa ilalim ng baba.",
+  "pal": "Madalas din itong iugnay sa mga Matryoshka dolls (yung mga wooden Russian nesting dolls na may mas maliliit na manika sa loob ng isa't isa).",
+  "img": {
+   "pic": "babushka.jpg",
+   "file": "File:Russian-Matroshka.jpg",
+   "author": "No machine-readable author provided. Fanghong assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg"
+  }
+ },
+ {
+  "term": "Boisterous",
+  "cat": "c",
+  "def": "Maingay, masigla, at punong-puno ng enerhiya—madalas mahirap patahimikin o pigilan.",
+  "pal": "Magandang salita ito para ilarawan ang masayang party, mga batang naglalaro sa playground, o malalakas na alon sa dagat kapag mahangin.",
+  "img": {
+   "pic": "boisterous.jpg",
+   "file": "File:Argos playground.jpg",
+   "author": "NikosLikomitros",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Argos_playground.jpg"
+  }
+ },
+ {
+  "term": "Bucolic",
+  "cat": "c",
+  "def": "Tumutukoy sa tahimik, maganda, at payak na buhay sa probinsya o bukirin.",
+  "pal": "Kung pumunta ka sa isang lugar na puno ng berdeng palayan, malinis na hangin, kubo, at malayo sa ingay at traffic ng siyudad, matatawag mong bucolic ang paligid doon.",
+  "img": {
+   "pic": "bucolic.jpg",
+   "file": "File:Banaue-terrace.JPG",
+   "author": "User: (WT-shared) Roundtheworld at wts wikivoyage",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Banaue-terrace.JPG"
+  }
+ },
+ {
+  "term": "Bootleg",
+  "cat": "p",
+  "def": "Produktong ilegal na ginawa, kinopya, o ibinebenta nang walang pahintulot ng orihinal na may-ari (pirated o peke).",
+  "pal": "Nagsimula ang salitang ito sa ilegal na pagbebenta ng alak noon (itinatago sa bota o boot). Ngayon, tumutukoy ito sa mga pirated na DVD, pekeng sapatos, o ilegal na kopya ng software at kanta.",
+  "img": {
+   "pic": "bootleg.jpg",
+   "file": "File:Counterfeit designer shirts.jpg",
+   "author": "David Shankbone",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Counterfeit_designer_shirts.jpg"
+  }
+ },
+ {
+  "term": "Bottom Line",
+  "cat": "p",
+  "def": "Sa accounting at negosyo, ang pinakahuling numero sa dulo ng income statement na nagpapakita ng net income (kabuuang tubo o lugi matapos ibawas ang lahat ng gastos at buwis).",
+  "pal": "Dahil ito ang nasa pinakababa ng papel, ginagamit na rin ang pariralang \"the bottom line is...\" sa araw-araw na usapan para sabihing \"ang pinakapunto o pinakamahalaga ay...\"",
+  "img": {
+   "pic": "bottom-line.jpg",
+   "file": "File:Casio calculator JS-20WK in 201901 002.jpg",
+   "author": "Mc681",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg"
+  }
+ },
+ {
+  "term": "Bandwidth Throttling",
+  "cat": "s",
+  "def": "Sinasadyang pagbagal ng bilis ng internet connection ng isang Internet Service Provider (ISP) o administrator ng network.",
+  "pal": "Ginagawa ito kapag naabot mo na ang data cap mo sa plan (halimbawa, biglang bumabagal ang net sa 256 kbps), o kapag may malalaking pag-download para hindi maubos ang bandwidth ng ibang gumagamit sa parehong network.",
+  "img": {
+   "pic": "bandwidth-throttling.jpg",
+   "file": "File:World Class Traffic Jam 2 (7454479488).jpg",
+   "author": "joiseyshowaa from Freehold, NJ, USA",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World_Class_Traffic_Jam_2_(7454479488).jpg"
+  }
+ },
+ {
+  "term": "Bessel Function",
+  "cat": "s",
+  "def": "Espesyal na pamilya ng mga mathematical functions na ginagamit sa physics at engineering upang ilarawan ang mga alon at vibration sa mga bilog o cylinder na bagay.",
+  "pal": "Halimbawa, kung ang simpleng alon ng gitara (isang tuwid na linya) ay inilalarawan ng sine wave, ang pag-alog naman ng balat ng drum, pagkulo ng tubig sa bilog na kaldero, o ang pagkalat ng Wi-Fi signal sa antenna ay ginagamitan ng Bessel function.",
+  "img": {
+   "pic": "bessel-function.jpg",
+   "file": "File:Caisse claire.jpg",
+   "author": "Chocho at French Wikipedia",
+   "license": "FAL",
+   "source": "https://commons.wikimedia.org/wiki/File:Caisse_claire.jpg"
+  }
+ },
+ {
+  "term": "Biogas",
+  "cat": "s",
+  "def": "Pinaghalong gas (pangunahing methane at carbon dioxide) na nabubuo mula sa natural na pagkabulok ng organikong bagay tulad ng dumi ng hayop, tira-tirang pagkain, at halaman sa isang lugar na walang oxygen.",
+  "pal": "Magandang halimbawa ito ng renewable energy sa mga farm—ang dumi ng baboy o manok sa loob ng digester tank ay gumagawa ng biogas na pwedeng ipampaluto sa kalan o pang-andar ng generator.",
+  "img": {
+   "pic": "biogas.jpg",
+   "file": "File:Biogas plant.svg",
+   "author": "Tkarcher",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Biogas_plant.svg"
+  }
+ },
+ {
+  "term": "BJT (Bipolar Junction Transistor)",
+  "cat": "s",
+  "def": "Isang uri ng transistor na gumagamit ng parehong electrons at holes upang palakasin (amplify) ang signal o gumana bilang electronic switch.",
+  "pal": "Sa mga basic Arduino at electronics project, ito ang ginagamit (tulad ng sikat na 2N2222 o BC547) kapag gusto mong patakbuhin ang mas malakas na motor o buzzer gamit ang maliit na kuryente mula sa Arduino pin.",
+  "img": {
+   "pic": "bjt.jpg",
+   "file": "File:Transistorer (cropped).jpg",
+   "author": "Mister rf at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Transistorer_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Blizzard",
+  "cat": "s",
+  "def": "Matindi at mapanganib na bagyo ng niyebe (snowstorm) na may napakalakas na hangin (karaniwang 56 km/h o higit pa) at halos zero na visibility na tumatagal nang hindi bababa sa tatlong oras.",
+  "pal": "Hindi ito simpleng pag-ulan ng snow. Dahil sa sobrang lakas ng hangin na nagpapalipad ng niyebe, halos puti na lang ang makikita mo (whiteout) at napakabilis bumaba ng temperatura kaya delikadong lumabas.",
+  "img": {
+   "pic": "blizzard.jpg",
+   "file": "File:Blizzard3 - NOAA.jpg",
+   "author": "NOAA Photo Library",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blizzard3_-_NOAA.jpg"
+  }
+ },
+ {
+  "term": "Botnet",
+  "cat": "s",
+  "def": "Malaking network ng mga computer, cellphone, o smart device na nahack at lihim na kinokontrol ng isang attacker nang hindi alam ng mga may-ari.",
+  "pal": "Parang \"hukbo ng mga zombie computer.\" Ginagamit ito ng mga hacker para sabay-sabay na atakehin at pabagsakin ang isang website (DDoS attack) o magpadala ng milyon-milyong spam email.",
+  "img": {
+   "pic": "botnet.jpg",
+   "file": "File:Stachledraht DDos Attack.svg",
+   "author": "Everaldo Coelho and YellowIcon",
+   "license": "LGPL",
+   "source": "https://commons.wikimedia.org/wiki/File:Stachledraht_DDos_Attack.svg"
+  }
+ },
+ {
+  "term": "Bazaar",
+  "cat": "c",
+  "def": "Tradisyonal at bukas na pamilihan na puno ng maliliit na tindahan at stall, na orihinal na nagmula sa Middle East at Asya.",
+  "pal": "Sa Pilipinas, pamilyar ito tuwing Pasko o pista (Christmas bazaar), kung saan maraming maliliit na negosyante ang sama-samang nagbebenta ng damit, pagkain, at handmade na gamit sa isang lugar.",
+  "img": {
+   "pic": "bazaar.jpg",
+   "file": "File:Turkey (68742801).jpeg",
+   "author": "Antonio Cristofaro",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Turkey_(68742801).jpeg"
+  }
+ },
+ {
+  "term": "Benevolent Assimilation",
+  "cat": "c",
+  "def": "Ang opisyal na patakaran ni US President William McKinley noong 1898 na nag-aangkin sa Pilipinas matapos bilhin ito mula sa Espanya, sa dahilang \"turuan at paunlarin\" daw ang mga Pilipino.",
+  "pal": "Mahalagang bahagi ito ng kasaysayan ng Pilipinas. Kahit maganda pakinggan ang salitang \"benevolent\" (mabait), ito ang naging mitsa ng Philippine-American War dahil gusto na ng mga Pilipinong maging malaya matapos ang rebolusyon laban sa Espanya.",
+  "img": {
+   "pic": "benevolent-assimilation.jpg",
+   "file": "File:McKinley (cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:McKinley_(cropped).jpg"
+  }
+ },
+ {
+  "term": "Blues",
+  "cat": "c",
+  "def": "Genre ng musika na nilikha ng mga African American sa Timog ng Estados Unidos noong dulo ng ika-19 na siglo, na kilala sa malungkot at madamdaming himig, gitara, at 12-bar chord structure.",
+  "pal": "Ito ang \"ninuno\" ng napakaraming modernong musika ngayon—mula sa jazz, rock and roll, R&B, hanggang sa hip-hop.",
+  "img": {
+   "pic": "blues.jpg",
+   "file": "File:Bbking.jpg",
+   "author": "Marco Tambara / Lightversus",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bbking.jpg"
+  }
+ },
+ {
+  "term": "Burial Mound",
+  "cat": "c",
+  "def": "Artipisyal na bunton o burol ng lupa at bato na itinayo sa ibabaw ng libingan noong sinaunang panahon.",
+  "pal": "Bago pa naimbento ang mga sementadong nitso at pyramid, maraming sinaunang kultura sa Europa, Asya, at Amerika ang gumagawa ng malalaking burol ng lupa para parangalan at ingatan ang mga labi ng kanilang mga pinuno.",
+  "img": {
+   "pic": "burial-mound.jpg",
+   "file": "File:Bin Tepe, large tumulus.jpg",
+   "author": "Jona Lendering",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bin_Tepe,_large_tumulus.jpg"
+  }
+ },
+ {
+  "term": "Black Market",
+  "cat": "p",
+  "def": "Ang ilegal o tagong sistema ng pagbili at pagbebenta ng mga produkto at serbisyo na lumalabag sa batas o umiiwas sa regulasyon at buwis ng gobyerno.",
+  "pal": "Dito madalas ibinebenta ang mga ipinagbabawal na bagay, mga smuggled na produkto, o kahit legal na ticket na sobrang mahal ang patong (scalping).",
+  "img": {
+   "pic": "black-market.jpg",
+   "file": "File:Black market in Shinbashi.JPG",
+   "author": "US military Photograph",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_market_in_Shinbashi.JPG"
+  }
+ },
+ {
+  "term": "Blue-Chip Stock",
+  "cat": "p",
+  "def": "Shares ng isang napakalaki, matatag, at respetadong kompanya na may mahabang kasaysayan ng matibay na kita at regular na pagbibigay ng dibidendo (dividends).",
+  "pal": "Galing ang tawag sa blue chips sa poker (na siyang pinakamataas ang halaga). Sa Pilipinas, halimbawa nito ang mga dambuhalang kompanya tulad ng SM, Ayala, BDO, o Jollibee—mas mababa ang risk kumpara sa maliliit at bagong kompanya.",
+  "img": {
+   "pic": "blue-chip-stock.jpg",
+   "file": "File:IsthmusCityChips.jpg",
+   "author": "Podknox, User:AlanM1",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IsthmusCityChips.jpg"
+  }
+ },
+ {
+  "term": "Back-EMF (Back Electromotive Force)",
+  "cat": "s",
+  "def": "Boltaheng nabubuo nang pabaligtad sa isang electric motor o coil (tulad ng relay) kapag biglang pinutol ang kuryente dito o habang umiikot ito.",
+  "pal": "Ito ang dahilan kung bakit kailangan ng flyback diode kapag nagkokonekta ng motor o relay sa Arduino o microcontroller—kung wala ito, ang biglaang \"sipa\" ng pabaligtad na boltahe ay pwedeng sumira sa transistor o sa mismong Arduino board.",
+  "img": {
+   "pic": "back-emf.jpg",
+   "file": "File:VEM motor Wernigerode.png",
+   "author": "VEM motors GmbH",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:VEM_motor_Wernigerode.png"
+  }
+ },
+ {
+  "term": "Bactericide",
+  "cat": "s",
+  "def": "Anumang sangkap o kemikal na direktang pumapatay ng bacteria (kumpara sa bacteriostatic na pumipigil lang sa pagdami nito).",
+  "pal": "Kabilang dito ang ilang malalakas na antibiotics, rubbing alcohol, at bleach (chlorox) na ginagamit sa paglilinis at pag-disinfect ng sugat o sahig.",
+  "img": {
+   "pic": "bactericide.jpg",
+   "file": "File:Disinfection with mop.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Disinfection_with_mop.jpg"
+  }
+ },
+ {
+  "term": "Beryllium",
+  "cat": "s",
+  "def": "Magaan, matigas, at kulay-abong chemical element (atomic number 4) na ginagamit sa mga aerospace part, X-ray window, at espesyal na alloy.",
+  "pal": "Napakahalaga nito sa paggawa ng malalaking space telescope (tulad ng mga salamin ng James Webb Space Telescope) dahil sobrang gaan ito pero hindi madaling mabali o magbago ng hugis kahit sa sobrang lamig ng kalawakan.",
+  "img": {
+   "pic": "beryllium.jpg",
+   "file": "File:Be-140g.jpg",
+   "author": "Alchemist-hp = Alchemist-hp (pse-mendelejew.de)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Be-140g.jpg"
+  }
+ },
+ {
+  "term": "Booting",
+  "cat": "s",
+  "def": "Ang proseso ng pagpapaandar ng computer o smartphone mula sa pagkapatay hanggang sa maging handa na itong gamitin ng tao.",
+  "pal": "May dalawang uri ito: cold boot (pagbukas mula sa totally off) at warm boot (simpleng pag-restart). Galing ang salita sa pariralang \"pull oneself up by one's bootstraps\" dahil parang \"binubuhat\" ng computer ang sarili nito para magising.",
+  "img": {
+   "pic": "booting.jpg",
+   "file": "File:Golden ratio logo design technique.jpg",
+   "author": "Claireneon",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Golden_ratio_logo_design_technique.jpg"
+  }
+ },
+ {
+  "term": "Bridge (Civil Engineering)",
+  "cat": "s",
+  "def": "Estrukturang itinayo upang malampasan ang isang pisikal na harang—tulad ng ilog, bangin, o kalsada—nang hindi sinasara ang daanan sa ilalim nito.",
+  "pal": "Marami itong disenyo depende sa haba at bigat na dadalhin: beam bridge (pinakasimple, tulad ng tulay sa sapa), arch bridge (kurbadong suporta), at suspension bridge (nakabitin sa malalaking kable, tulad ng San Juanico Bridge o Golden Gate Bridge).",
+  "img": {
+   "pic": "bridge.jpg",
+   "file": "File:Bridge Alcantara.JPG",
+   "author": "Dantla from de.wikipedia",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:Bridge_Alcantara.JPG"
+  }
+ },
+ {
+  "term": "Ballistic Missile",
+  "cat": "c",
+  "def": "Isang rocket-propelled na sandata na inilulunsad pataas sa matataas na bahagi ng atmosphere (o kalawakan) at pagkatapos ay bumabagsak sa target gamit ang gravity.",
+  "pal": "Iba ito sa cruise missile na lumilipad nang mababa at parang maliit na eroplano; ang ballistic missile ay gumagawa ng mataas na arko (trajectory) parang bolang inihagis pataas nang napakalakas.",
+  "img": {
+   "pic": "ballistic-missile.jpg",
+   "file": "File:LGM-30-Minuteman-II.jpg",
+   "author": "US Air Force",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:LGM-30-Minuteman-II.jpg"
+  }
+ },
+ {
+  "term": "Bayonet",
+  "cat": "c",
+  "def": "Matalim na patalim o kutsilyo na idinisenyo upang ikabit sa dulo ng baril (rifle) para magamit bilang sibat sa malapitang labanan.",
+  "pal": "Mahalagang sandata ito noong ika-17 hanggang ika-19 na siglo dahil kapag naubusan ng bala o mabagal mag-reload ang lumang baril, nagagamit pa rin ito ng sundalo bilang espada o sibat.",
+  "img": {
+   "pic": "bayonet.jpg",
+   "file": "File:The British Army in Britain, 1941 H10633.jpg",
+   "author": "Malindine E G (Lt), War Office official photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_Britain,_1941_H10633.jpg"
+  }
+ },
+ {
+  "term": "Bellwether",
+  "cat": "c",
+  "def": "Isang tao, bagay, o pangyayari na nagsisilbing palatandaan o nangungunang senyales kung saan papunta ang isang mas malaking trend o sitwasyon.",
+  "pal": "Galing ito sa lumang kaugalian ng paglalagay ng kampanilya (bell) sa leeg ng nangungunang tupa (wether) para malaman ng pastol kung nasaan ang buong kawan. Sa eleksyon o stock market, ang isang bellwether province o stock ay madalas tumatama sa kung ano ang magiging resulta ng buong bansa o merkado.",
+  "img": {
+   "pic": "bellwether.jpg",
+   "file": "File:Flock of sheep.jpg",
+   "author": "Keith Weller",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg"
+  }
+ },
+ {
+  "term": "Byline",
+  "cat": "c",
+  "def": "Maikling linya sa isang artikulo sa dyaryo, magasin, o website na nagpapakita ng pangalan ng manunulat (at minsan ay petsa o posisyon nito).",
+  "pal": "Ito ang \"credit\" o pirma ng journalist para malaman ng mambabasa kung sino ang may-akda at responsable sa impormasyong nakasulat.",
+  "img": {
+   "pic": "byline.jpg",
+   "file": "File:NYTimes-Page1-11-11-1918.jpg",
+   "author": "Charles Ransom Miller",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg"
+  }
+ },
+ {
+  "term": "Balance of Trade",
+  "cat": "p",
+  "def": "Ang pagkakaiba sa pagitan ng kabuuang halaga ng mga produktong ibinebenta ng isang bansa sa labas (exports) at ng mga binibili nito mula sa labas (imports).",
+  "pal": "Kapag mas malaki ang export kaysa import, may trade surplus (kumikita ang bansa). Kapag mas malaki naman ang import kaysa export, may trade deficit (mas maraming perang lumalabas sa bansa kaysa pumapasok).",
+  "img": {
+   "pic": "balance-of-trade.jpg",
+   "file": "File:MAERSK MC KINNEY MÖLLER & MARSEILLE MAERSK (48694054418).jpg",
+   "author": "kees torn",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg"
+  }
+ },
+ {
+  "term": "Bailout",
+  "cat": "p",
+  "def": "Malaking pinansyal na tulong (madalas mula sa gobyerno o central bank) na ibinibigay sa isang malaking kompanya o bangko na malapit nang bumagsak upang hindi nito madamay ang buong ekonomiya.",
+  "pal": "Sikat dito ang pariralang \"too big to fail\"—kung bumagsak kasi ang isang napakalaking bangko, mawawalan ng ipon ang milyon-milyong tao at babagsak din ang ibang negosyo, kaya minsan napipilitan ang gobyerno na saluhin ito gamit ang pondo ng bayan.",
+  "img": {
+   "pic": "bailout.jpg",
+   "file": "File:Ring buoy with light.jpg",
+   "author": "Workman",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ring_buoy_with_light.jpg"
+  }
+ },
+ {
+  "term": "Bandpass Filter",
+  "cat": "s",
+  "def": "Elektronikong circuit o signal processor na nagpapadaan ng mga signal na nasa loob lang ng isang partikular na saklaw ng frequency at hinaharang ang mga masyadong mababa o masyadong mataas.",
+  "pal": "Parang \"guard\" sa concert na pinapapasok lang ang nasa eksaktong ticket tier. Ginagamit ito sa mga radyo, speaker, at audio equalizer para malinaw mong marinig ang eksaktong boses o station na gusto mo nang walang static o ingay.",
+  "img": {
+   "pic": "bandpass-filter.jpg",
+   "file": "File:Graphic equalizer.jpg",
+   "author": "Rodrigo César",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Graphic_equalizer.jpg"
+  }
+ },
+ {
+  "term": "Bioengineering",
+  "cat": "s",
+  "def": "Larangan na pinagsasama ang engineering at biology/medicine upang makagawa ng mga bagong kasangkapan, gamot, o solusyon para sa kalusugan at kalikasan.",
+  "pal": "Kabilang dito ang paggawa ng artificial limbs (prosthetics), pacemakers para sa puso, at pag-engineer ng mga halamang mas matibay sa bagyo o peste.",
+  "img": {
+   "pic": "bioengineering.jpg",
+   "file": "File:St Jude Medical pacemaker with ruler.jpg",
+   "author": "Steven Fruitsmaak",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Jude_Medical_pacemaker_with_ruler.jpg"
+  }
+ },
+ {
+  "term": "Bistable Multivibrator",
+  "cat": "s",
+  "def": "Sa electronics, isang circuit na may dalawang matatag na estado (ON o OFF, 0 o 1) at nananatili sa huling estado nito hanggang sa bigyan ng bagong trigger signal.",
+  "pal": "Mas kilala ito sa tawag na Flip-Flop. Ito ang pinaka-simpleng \"memory cell\" sa mga computer—parang switch ng ilaw sa pader na nananatiling naka-ON hanggang sa pindutin mo ulit para maging OFF.",
+  "img": {
+   "pic": "bistable-multivibrator.jpg",
+   "file": "File:Transistor Bistable interactive animated-en.svg",
+   "author": "DrJolo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Transistor_Bistable_interactive_animated-en.svg"
+  }
+ },
+ {
+  "term": "Boron",
+  "cat": "s",
+  "def": "Isang metalloid chemical element (atomic number 5) na hindi madalas makita nang puro sa kalikasan at mahalaga sa paggawa ng matibay na salamin at semiconductors.",
+  "pal": "Ginagamit ito sa paggawa ng borosilicate glass (tulad ng Pyrex na hindi nababasag sa biglaang init) at bilang sangkap sa doping ng silicon para makagawa ng mga microchip.",
+  "img": {
+   "pic": "boron.jpg",
+   "file": "File:Boron R105.jpg",
+   "author": "James L Marshall",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boron_R105.jpg"
+  }
+ },
+ {
+  "term": "Brine",
+  "cat": "s",
+  "def": "Tubig na may napakataas na konsentrasyon ng asin (mas maalat kaysa sa karaniwang tubig-dagat).",
+  "pal": "Ginagamit ito sa pagpreserba ng pagkain (tulad ng atsara, bagoong, at itlog na maalat) dahil hindi kayang mabuhay ng maraming bacteria sa sobrang alat na tubig. Ginagamit din ito sa desalination (ang sobrang alat na natitira kapag ginawang tubig-inumin ang tubig-dagat).",
+  "img": {
+   "pic": "brine.jpg",
+   "file": "File:Salt evaporation pond in Manaure.jpg",
+   "author": "Anfecaro",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salt_evaporation_pond_in_Manaure.jpg"
+  }
+ },
+ {
+  "term": "Bytecode",
+  "cat": "s",
+  "def": "Intermediate na uri ng code na mas madaling basahin ng computer kaysa sa source code ng programmer, na idinisenyo upang patakbuhin ng isang virtual machine.",
+  "pal": "Ito ang dahilan kung bakit pwedeng tumakbo ang isang program (tulad ng Java o Python) sa Windows, Mac, at Linux nang hindi na kailangang isulat ulit mula sa simula—dahil bytecode ang binabasa ng interpreter sa bawat device.",
+  "img": {
+   "pic": "bytecode.jpg",
+   "file": "File:JvmSpec7.png",
+   "author": "Michelle Ridomi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:JvmSpec7.png"
+  }
+ },
+ {
+  "term": "Bards",
+  "cat": "c",
+  "def": "Sa sinaunang kultura (lalo na sa Europa at Celtic tribes), mga propesyonal na makata, mang-aawit, at tagakuwento na nag-iikot upang ibahagi ang kasaysayan at alamat sa pamamagitan ng tula at kanta.",
+  "pal": "Bago pa naimbento ang mga libro at dyaryo, sila ang \"buhay na library\" at balita ng bayan—kung gusto mong malaman ang tungkol sa mga bayani at digmaan, makikinig ka sa isang bard.",
+  "img": {
+   "pic": "bards.jpg",
+   "file": "File:Benjamin West - The Bard - Google Art Project.jpg",
+   "author": "Benjamin West",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Benjamin_West_-_The_Bard_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "term": "Benevolent Sexism",
+  "cat": "c",
+  "def": "Uri ng pagtingin sa kasarian na mukhang mabait, magalang, o maprotekta sa ibabaw, pero sa ilalim ay naglalagay pa rin ng stereotype na mas mahina o limitado ang isang kasarian (kadalasang babae).",
+  "pal": "Halimbawa, ang pagsasabing \"Kailangan laging protektahan ng lalaki ang babae dahil mas marupok at emosyonal sila.\" Maganda ang intensyon pakinggan, pero nililimitahan pa rin nito ang kakayahan ng babae bilang malayang indibidwal.",
+  "img": {
+   "pic": "benevolent-sexism.jpg",
+   "file": "File:Fight sexism graffiti in Turin November 2016.jpg",
+   "author": "Prof.lumacorno",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fight_sexism_graffiti_in_Turin_November_2016.jpg"
+  }
+ },
+ {
+  "term": "Bibliophile",
+  "cat": "c",
+  "def": "Isang tao na labis na nagmamahal, nagbabasa, at nangongolekta ng mga libro.",
+  "pal": "Hindi lang ito simpleng \"mahilig magbasa\"—pinapahalagahan din ng bibliophile ang amoy, papel, disenyo ng pabalat, at kasaysayan ng mga lumang aklat.",
+  "img": {
+   "pic": "bibliophile.jpg",
+   "file": "File:Carl Spitzweg - \"The Bookworm\".jpg",
+   "author": "Carl Spitzweg",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg"
+  }
+ },
+ {
+  "term": "Blason (Blazon)",
+  "cat": "c",
+  "def": "Ang pormal at espesyal na paglalarawan (at sining ng pagguhit) ng mga simbolo, kulay, at disenyo sa isang coat of arms (eskudo ng pamilya, bayan, o kaharian).",
+  "pal": "Sa sinaunang Europa, ginagamit ito sa mga kalasag at bandila para malaman agad sa malayo kung aling pamilya o kaharian ang paparating sa labanan.",
+  "img": {
+   "pic": "blason.jpg",
+   "file": "File:Hyghalmen Roll Late 1400s.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hyghalmen_Roll_Late_1400s.jpg"
+  }
+ },
+ {
+  "term": "Beneficiary",
+  "cat": "p",
+  "def": "Ang tao o organisasyon na legal na itinakdang tatanggap ng pera, ari-arian, o benepisyo mula sa isang insurance policy, mana (will), o trust.",
+  "pal": "Kapag kumuha ka ng life insurance, tinatanong ka kung sino ang iyong beneficiary (halimbawa, asawa, anak, o magulang)—sila ang makakatanggap ng pera kapag may nangyari sa'yo.",
+  "img": {
+   "pic": "beneficiary.jpg",
+   "file": "File:Life insurance certificate issued by the Yorkshire Fire & Life Insurance Company to Samuel Holt, Liverpool, England, 1851. On display at the British Museum in London.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Life_insurance_certificate_issued_by_the_Yorkshire_Fire_%26_Life_Insurance_Company_to_Samuel_Holt,_Liverpool,_England,_1851._On_display_at_the_British_Museum_in_London.jpg"
+  }
+ },
+ {
+  "term": "Backplane",
+  "cat": "s",
+  "def": "Isang malaking circuit board na naglalaman ng maraming connector at slot upang pagdugtungin nang sabay-sabay ang iba't ibang computer card o module nang hindi na kailangan ng maraming magulong wire.",
+  "pal": "Parang isang power strip pero para sa data at kuryente sa loob ng malalaking server, telecom rack, o industrial computer—pinapadali nito ang pagpalit o pag-upgrade ng sirang card nang mabilis.",
+  "img": {
+   "pic": "backplane.jpg",
+   "file": "File:PICMG-Backplane-Details.jpg",
+   "author": "Rackmount-guy at en.wikipedia",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PICMG-Backplane-Details.jpg"
+  }
+ },
+ {
+  "term": "Beta Decay",
+  "cat": "s",
+  "def": "Uri ng radioactive decay kung saan nagbabago ang isang neutron sa loob ng atom patungong proton (o kabaligtaran) habang naglalabas ng mabilis na electron (beta particle).",
+  "pal": "Dahil nagpapalit ang bilang ng protons sa gitna ng atom, nagbabago rin ang mismong element—halimbawa, sa Carbon-14 dating, unti-unting nagiging Nitrogen ang Carbon-14 sa pamamagitan ng beta decay kaya nalalaman ng mga siyentipiko kung gaano katanda ang isang fossil.",
+  "img": {
+   "pic": "beta-decay.jpg",
+   "file": "File:Beta-minus Decay.svg",
+   "author": "Inductiveload",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Beta-minus_Decay.svg"
+  }
+ },
+ {
+  "term": "Bioavailability",
+  "cat": "s",
+  "def": "Sa medisina at nutrisyon, ang porsyento o dami ng isang gamot o bitamina na talagang nakakapasok sa daluyan ng dugo at nagagamit ng katawan matapos inumin o kainin.",
+  "pal": "Halimbawa, ang gamot na itinuturok nang direkta sa ugat (IV) ay may 100% bioavailability. Ang tabletang iniinom naman ay madalas mas mababa ang porsyento dahil bahagi nito ay nasisira muna ng acid sa tiyan o sinasala ng atay.",
+  "img": {
+   "pic": "bioavailability.jpg",
+   "file": "File:FlattenedRoundPills.jpg",
+   "author": "David Richfield",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FlattenedRoundPills.jpg"
+  }
+ },
+ {
+  "term": "Blastocyst",
+  "cat": "s",
+  "def": "Maagang yugto ng pag-unlad ng isang embryo (mga 5 hanggang 6 na araw pagkatapos ng fertilization sa tao) na binubuo ng bilog na grupo ng mga cell na may likido sa gitna.",
+  "pal": "Ito ang yugto kung kailan kumakapit (implant) ang bagong buhay sa pader ng matris (uterus) ng ina upang magsimula nang lumaki bilang sanggol.",
+  "img": {
+   "pic": "blastocyst.jpg",
+   "file": "File:Diagram of Blastocyst stage.png",
+   "author": "Zachary Wilson / CK-12 Foundation",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_Blastocyst_stage.png"
+  }
+ },
+ {
+  "term": "Broadcast",
+  "cat": "s",
+  "def": "Pagpapadala ng signal, tunog, video, o data mula sa isang pinagmulan papunta sa lahat ng nakikinig o nakakonekta sa isang network nang sabay-sabay.",
+  "pal": "Sa TV at radyo, iisang tower ang nagpapadala para mapanood o mapakinggan ng lahat ng may antenna. Sa Wi-Fi at LAN, nagpapadala rin ng broadcast packet ang router kapag gusto nitong magtanong o magbigay ng mensahe sa lahat ng device sa bahay.",
+  "img": {
+   "pic": "broadcast.jpg",
+   "file": "File:Broadcasting1.JPG",
+   "author": "creator-bz",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Broadcasting1.JPG"
+  }
+ },
+ {
+  "term": "Buck Converter",
+  "cat": "s",
+  "def": "Isang switching voltage regulator circuit na nagpapababa (step-down) ng DC voltage mula sa mas mataas na boltahe papunta sa mas mababang boltahe nang may mataas na efficiency.",
+  "pal": "Kumpara sa lumang linear regulator (tulad ng 7805 na sobrang umiinit at sinasayang ang sobrang kuryente), ang buck converter (tulad ng sikat na LM2596 module) ay halos hindi umiinit—napakahusay gamitin kapag gusto mong gawing 5V ang 12V baterya para sa Arduino o cellphone charger.",
+  "img": {
+   "pic": "buck-converter.jpg",
+   "file": "File:7812 voltage regulator.jpg",
+   "author": "Mister rf",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:7812_voltage_regulator.jpg"
+  }
+ },
+ {
+  "term": "Backlash",
+  "cat": "c",
+  "def": "Matindi, biglaan, at negatibong reaksyon ng publiko o ng isang grupo laban sa isang bagong patakaran, desisyon, ideya, o kontrobersyal na pahayag.",
+  "pal": "Madalas itong nangyayari sa social media o politika—halimbawa, kapag nagtaas ng presyo nang walang pasabi ang isang sikat na app o brand, at agad silang binatikos at ni-boycott ng mga user.",
+  "img": {
+   "pic": "backlash.jpg",
+   "file": "File:Demonstration against Ahmadinejad in Rio.jpg",
+   "author": "roitberg",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Demonstration_against_Ahmadinejad_in_Rio.jpg"
+  }
+ },
+ {
+  "term": "Bigotry",
+  "cat": "c",
+  "def": "Matigas at hindi makatwirang pagtanggi o galit laban sa mga taong may ibang paniniwala, lahi, relihiyon, o pinanggalingan.",
+  "pal": "Higit pa ito sa simpleng bias—ang bigot ay taong ayaw talagang makinig sa paliwanag o ebidensya at itinuturing nang mas mababa ang iba dahil lang sa pagkakaiba nila.",
+  "img": {
+   "pic": "bigotry.jpg",
+   "file": "File:Mr-prejudice-1943.jpg",
+   "author": "Horace Pippin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mr-prejudice-1943.jpg"
+  }
+ },
+ {
+  "term": "Bravery",
+  "cat": "c",
+  "def": "Ang lakas ng loob at determinasyon na harapin ang takot, panganib, sakit, o mahihirap na sitwasyon.",
+  "pal": "Ang katapangan ay hindi ang kawalan ng takot, kundi ang pagpiling gawin ang tama o kailangan kahit natatakot ka pa.",
+  "img": {
+   "pic": "bravery.jpg",
+   "file": "File:The Twentieth Maine.jpg",
+   "author": "The National Guard",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Twentieth_Maine.jpg"
+  }
+ },
+ {
+  "term": "Bygone",
+  "cat": "c",
+  "def": "Tumutukoy sa isang panahon, pangyayari, o bagay na matagal nang lumipas at hindi na babalik pa.",
+  "pal": "Pamilyar ito sa kasabihang \"Let bygones be bygones\"—ibig sabihin, kalimutan at patawarin na ang mga lumipas na samaan ng loob o away.",
+  "img": {
+   "pic": "bygone.jpg",
+   "file": "File:Pocket Watch (Savonette).jpg",
+   "author": "ElooKoN",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pocket_Watch_(Savonette).jpg"
+  }
+ },
+ {
+  "term": "Backlog",
+  "cat": "p",
+  "def": "Naipong listahan ng mga trabaho, order, o kaso sa korte na hindi pa natatapos o naipoproseso dahil mas mabilis ang pagpasok ng bago kaysa sa bilis ng pagtapos.",
+  "pal": "Halimbawa, kapag sinabing may backlog sa paglabas ng passport o lisensya, ibig sabihin ay maraming nakapilang aplikante na naghihintay pang maproseso.",
+  "img": {
+   "pic": "backlog.jpg",
+   "file": "File:Tai Po Voting queue-20200712.jpg",
+   "author": "Studio Incendo",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tai_Po_Voting_queue-20200712.jpg"
+  }
+ },
+ {
+  "term": "Bounty",
+  "cat": "p",
+  "def": "Pabuya o gantimpalang pera na iniaalok ng gobyerno, kompanya, o organisasyon para sa sinumang makakahuli ng kriminal, makakahanap ng nawawala, o makakadiskubre ng malaking bug.",
+  "pal": "Sa mundo ng teknolohiya at cybersecurity, sikat ang Bug Bounty programs—binabayaran ng malalaking kompanya (tulad ng Google o Meta) ang mga ethical hacker na makakahanap at magrereport ng security flaw sa kanilang app bago pa ito magamit ng masasamang hacker.",
+  "img": {
+   "pic": "bounty.jpg",
+   "file": "File:John Wilkes Booth wanted poster new.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Wilkes_Booth_wanted_poster_new.jpg"
+  }
+ },
+ {
+  "term": "Boost Converter",
+  "cat": "s",
+  "def": "Isang switching voltage regulator circuit na nagpapataas (step-up) ng DC voltage mula sa mababang boltahe papunta sa mas mataas na boltahe.",
+  "pal": "Kabaligtaran ito ng buck converter. Halimbawa, kung mayroon ka lang 3.7V na lithium battery pero kailangan mong paandarin ang 5V o 12V na device (gaya ng sa loob ng power bank), boost converter ang nagpapataas ng boltahe habang bumababa naman nang kaunti ang maximum current.",
+  "img": {
+   "pic": "boost-converter.jpg",
+   "file": "File:LM2596 buck converter module, MP1584 buck converter module, and SDB628 boost converter module.jpg",
+   "author": "Matthew Berardi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LM2596_buck_converter_module,_MP1584_buck_converter_module,_and_SDB628_boost_converter_module.jpg"
+  }
+ },
+ {
+  "term": "Branching",
+  "cat": "s",
+  "def": "Sa programming at version control (tulad ng Git), ang paggawa ng hiwalay na kopya o linya ng pag-develop ng code upang makapagdagdag ng bagong feature o mag-ayos ng bug nang hindi ginugulo ang main version.",
+  "pal": "Parang pagsasanga ng kalsada: maaari kang mag-eksperimento sa bagong branch para subukan ang bagong ideya. Kapag gumana nang maayos at walang sira, tsaka mo lang ito isasama (merge) pabalik sa main app.",
+  "img": {
+   "pic": "branching.jpg",
+   "file": "File:Git-logo.svg",
+   "author": "Jason Long",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Git-logo.svg"
+  }
+ },
+ {
+  "term": "Bronchioles",
+  "cat": "s",
+  "def": "Ang napakaliit at manipis na sanga ng mga daluyan ng hangin sa loob ng baga na nagdadala ng oxygen direkta papunta sa mga alveoli (air sacs).",
+  "pal": "Kung ibabaligtad mo ang isang puno, ang trunk ay ang trachea (lalamunan), ang malalaking sanga ay bronchi, at ang pinakamaliliit na sanga na dulo ay ang bronchioles. Dito nagkakaroon ng paninikip kapag inaatake ng hika (asthma) ang isang tao.",
+  "img": {
+   "pic": "bronchioles.jpg",
+   "file": "File:Alveoli diagram.png",
+   "author": "The original uploader was Pdefer at English Wikipedia.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alveoli_diagram.png"
+  }
+ },
+ {
+  "term": "Bus (Computing)",
+  "cat": "s",
+  "def": "Isang sistema ng mga wire, track sa motherboard, o communication protocol na naglilipat ng data at kuryente sa pagitan ng CPU, memory (RAM), at iba pang bahagi ng computer.",
+  "pal": "Parang literal na pampublikong kalsada o bus na dinadaanan ng mga pasahero (data). Halimbawa nito ang USB (Universal Serial Bus), I2C, at SPI na ginagamit para makipag-usap ang mga sensor at screen sa Arduino.",
+  "img": {
+   "pic": "bus.jpg",
+   "file": "File:Xbox 360E Winchester Top View.png",
+   "author": "jnftech",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xbox_360E_Winchester_Top_View.png"
+  }
+ },
+ {
+  "term": "Bypass Capacitor",
+  "cat": "s",
+  "def": "Capacitor na ikinakabit malapit sa power pin ng isang chip o IC upang ilihis (shunt) ang high-frequency noise papunta sa ground at panatilihing malinis at steady ang boltahe.",
+  "pal": "Kapag biglang humila ng kuryente ang isang microcontroller, parang mini-reservoir ito na nagbibigay agad ng dagdag na charge para hindi mag-reset o magloko ang chip dahil sa biglaang pagbaba ng boltahe.",
+  "img": {
+   "pic": "bypass-capacitor.jpg",
+   "file": "File:Photo-SMDcapacitors.jpg",
+   "author": "No machine-readable author provided. Shaddack assumed (based on copyright claims).",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Photo-SMDcapacitors.jpg"
+  }
+ },
+ {
+  "term": "Bromine",
+  "cat": "s",
+  "def": "Isang nakakalasong halogen chemical element (atomic number 35) na isa sa dalawang element lamang sa periodic table na nasa likidong anyo sa room temperature (ang isa ay mercury).",
+  "pal": "Maitim na mapula-pula ang kulay nito at napakasangsang ng amoy. Ginagamit ang mga compound nito sa paggawa ng flame retardants (para hindi madaling magliyab ang plastic at tela sa electronics) at pangkontrol ng lumot sa swimming pool.",
+  "img": {
+   "pic": "bromine.jpg",
+   "file": "File:Bromine vial in acrylic cube.jpg",
+   "author": "Alchemist-hp (pse-mendelejew.de)",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg"
+  }
+ },
+ {
+  "term": "Ballot Box",
+  "cat": "c",
+  "def": "Isang selyado at ligtas na kahon kung saan inihuhulog ng mga botante ang kanilang napunan na balota tuwing eleksyon.",
+  "pal": "Nilalagyan ito ng selyo at binabantayan ng mga poll watcher upang matiyak na walang makakabukas, makakabawas, o makakapagdagdag ng pekeng boto bago ang opisyal na bilangan.",
+  "img": {
+   "pic": "ballot-box.jpg",
+   "file": "File:Виборчі урни в Україні.jpg",
+   "author": "Tohaomg",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B1%D0%BE%D1%80%D1%87%D1%96_%D1%83%D1%80%D0%BD%D0%B8_%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96.jpg"
+  }
+ },
+ {
+  "term": "Bestseller",
+  "cat": "c",
+  "def": "Isang libro, album, o produkto na kabilang sa pinakamabilis at pinakamaraming naibenta sa loob ng isang takdang panahon.",
+  "pal": "Karaniwan itong sinusukat ng mga kilalang listahan tulad ng New York Times Best Sellers. Ang pagiging bestseller ay nagpapakita ng popularidad sa merkado, bagaman hindi ito palaging garantiya na ito ang pinakamaganda ang kalidad.",
+  "img": {
+   "pic": "bestseller.jpg",
+   "file": "File:Libraria Carturesti Carusel - Interior ziua.jpg",
+   "author": "Mihai Petre",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Libraria_Carturesti_Carusel_-_Interior_ziua.jpg"
+  }
+ },
+ {
+  "term": "Bicultural",
+  "cat": "c",
+  "def": "Tumutukoy sa isang tao, pamilya, o lipunan na namumuhay at kumikilala sa dalawang magkaibang kultura nang sabay.",
+  "pal": "Halimbawa, ang isang batang ipinanganak sa abroad pero may mga magulang na Pilipino—nakasanayan niya ang kultura ng bansang kinalakihan niya habang pinapanatili rin ang pagpapahalaga, wika, at tradisyon ng pamilyang Pilipino.",
+  "img": {
+   "pic": "bicultural.jpg",
+   "file": "File:List of countries ranked by ethnic and cultural diversity level, List based on Fearon's analysis.png",
+   "author": "Jroehl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:List_of_countries_ranked_by_ethnic_and_cultural_diversity_level,_List_based_on_Fearon%27s_analysis.png"
+  }
+ },
+ {
+  "term": "Brinkmanship",
+  "cat": "c",
+  "def": "Estratehiya sa politika o diplomasya kung saan sadyang itinutulak ng isang bansa ang isang mapanganib na sitwasyon hanggang sa \"bingit ng digmaan\" upang pilitin ang kalaban na umatras o pumayag sa gusto nito.",
+  "pal": "Parang larong \"chicken\" kung saan dalawang kotse ang diretso sa isa't isa—ang unang mag-swerve o matakot ang talo. Sikat na halimbawa nito ang Cuban Missile Crisis noong Cold War.",
+  "img": {
+   "pic": "brinkmanship.jpg",
+   "file": "File:PGM-19A Jupiter missile-02.jpg",
+   "author": "USAF",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PGM-19A_Jupiter_missile-02.jpg"
+  }
+ },
+ {
+  "term": "Bill of Lading",
+  "cat": "p",
+  "def": "Napakahalagang legal na dokumento na inilalabas ng carrier (barko o eroplano) sa nagpadala (shipper) na nagsisilbing resibo ng kargamento, kontrata ng pagbiyahe, at katibayan ng pagmamay-ari.",
+  "pal": "Kapag nag-import ka ng paninda mula sa ibang bansa sa pamamagitan ng barko, hindi mo makukuha ang container sa port kung wala kang maipapakitang Bill of Lading.",
+  "img": {
+   "pic": "bill-of-lading.jpg",
+   "file": "File:Connaissement conteneur.JPG",
+   "author": "Jibi44",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Connaissement_conteneur.JPG"
+  }
+ },
+ {
+  "term": "Burden",
+  "cat": "p",
+  "def": "Mabigat na responsibilidad, gastusin, o tungkulin na kailangang dalhin o bayaran ng isang tao, kompanya, o gobyerno.",
+  "pal": "Sa ekonomiks, madalas marinig ang tax burden—ito ang bigat ng buwis na nararamdaman ng mga mamamayan o negosyo kapag mataas ang sinisingil ng estado.",
+  "img": {
+   "pic": "burden.jpg",
+   "file": "File:Men Laden With Tea, Sichuan Sheng, China 1908 Ernest H. Wilson RESTORED.jpg",
+   "author": "ralph repo",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Men_Laden_With_Tea,_Sichuan_Sheng,_China_1908_Ernest_H._Wilson_RESTORED.jpg"
+  }
+ },
+ {
+  "term": "Backscatter",
+  "cat": "s",
+  "def": "Ang pagbabalik o pagtalbog ng mga alon, partikulo, o signal (tulad ng liwanag, radar, o X-ray) pabalik sa direksyon kung saan ito nanggaling.",
+  "pal": "Ito ang dahilan kung bakit nakakabulag kapag nag-high beam ka ng kotse sa makapal na hamog (fog)—tumatalbog pabalik sa mata mo ang liwanag sa maliliit na patak ng tubig. Ginagamit din ito sa RFID tags at airport scanners.",
+  "img": {
+   "pic": "backscatter.jpg",
+   "file": "File:Backscatter on Resciesa Val Gardena.jpg",
+   "author": "Moroder",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Backscatter_on_Resciesa_Val_Gardena.jpg"
+  }
+ },
+ {
+  "term": "Biomarker",
+  "cat": "s",
+  "def": "Isang nasusukat na indikasyon sa katawan (tulad ng protina sa dugo, gene, o presyon ng dugo) na nagpapakita ng normal na proseso, sakit, o reaksyon ng katawan sa gamot.",
+  "pal": "Parang \"check engine light\" ng katawan. Halimbawa, ang mataas na blood sugar ay biomarker para sa diabetes, at ang mataas na cholesterol ay biomarker para sa panganib sa puso.",
+  "img": {
+   "pic": "biomarker.jpg",
+   "file": "File:Hematology .jpg",
+   "author": "Mahmood Jawdat",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hematology_.jpg"
+  }
+ },
+ {
+  "term": "Black Box",
+  "cat": "s",
+  "def": "Sa science at engineering, isang device o sistema na tinitingnan lang mula sa input at output nito nang hindi alam o nakikita ang eksaktong nangyayari sa loob.",
+  "pal": "Madalas itong gamitin sa AI (dahil minsan kahit ang developer ay hindi eksaktong maipaliwanag kung bakit iyon ang sagot ng neural network). Sa eroplano naman, ang black box ay ang kulay kahel na flight recorder na nagtatala ng data at usapan ng piloto para masuri kung may aksidente.",
+  "img": {
+   "pic": "black-box.jpg",
+   "file": "File:Fdr sidefront.jpg",
+   "author": "NTSB",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fdr_sidefront.jpg"
+  }
+ },
+ {
+  "term": "Boltzmann Constant",
+  "cat": "s",
+  "def": "Pangunahing constant sa physics (kB) na nag-uugnay sa karaniwang kinetic energy (galaw) ng mga molekula sa loob ng gas sa temperatura nito.",
+  "pal": "Ito ang tulay na nagpapaliwanag sa matematika kung bakit kapag tumaas ang temperatura ng hangin o tubig, mas mabilis ding gumalaw at magbanggaan ang mga atom sa loob nito.",
+  "img": {
+   "pic": "boltzmann-constant.jpg",
+   "file": "File:Boltzmann2.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Boltzmann2.jpg"
+  }
+ },
+ {
+  "term": "Bridge Rectifier",
+  "cat": "s",
+  "def": "Isang circuit na gumagamit ng apat na diode na nakaayos sa hugis diamante upang gawing Direct Current (DC) ang Alternating Current (AC).",
+  "pal": "Ito ang mahalagang bahagi sa loob ng halos lahat ng cellphone charger at laptop adapter—dinadala nito ang pabago-bagong AC na kuryente mula sa saksakan at ginagawang diretso at ligtas na DC na kayang tanggapin ng baterya mo.",
+  "img": {
+   "pic": "bridge-rectifier.jpg",
+   "file": "File:Brueckengleichrichter IMGP5380.jpg",
+   "author": "Smial at German Wikipedia",
+   "license": "CC BY-SA 2.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Brueckengleichrichter_IMGP5380.jpg"
+  }
+ },
+ {
+  "term": "Burette",
+  "cat": "s",
+  "def": "Mahaba, manipis, at may sukat (graduated) na salaming tubo na may gripo (stopcock) sa ibaba na ginagamit sa chemistry lab upang magpatak ng eksaktong dami ng likido.",
+  "pal": "Ginagamit ito sa eksperimentong tinatawag na titration, kung saan isang patak lang ng acid o base ang pwedeng magpabago sa kulay ng solusyon para malaman ang eksaktong konsentrasyon nito.",
+  "img": {
+   "pic": "burette.jpg",
+   "file": "File:Acid and Base Titration.jpg",
+   "author": "Kengksn",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acid_and_Base_Titration.jpg"
+  }
+ },
+ {
+  "term": "Barbarism",
+  "cat": "c",
+  "def": "Kawalan ng sibilisasyon, kultura, o respeto sa batas; o labis na kalupitan at karahasan sa kapwa.",
+  "pal": "Noong sinaunang Greece, ginagamit lang nila ang salitang barbarian sa sinumang hindi nagsasalita ng Greek. Sa modernong panahon, tumutukoy na ito sa mararahas at hindi makataong gawain.",
+  "img": {
+   "pic": "barbarism.jpg",
+   "file": "File:Visigoths sack Rome.jpg",
+   "author": "Joseph-Noël Sylvestre",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Visigoths_sack_Rome.jpg"
+  }
+ },
+ {
+  "term": "Baton",
+  "cat": "c",
+  "def": "Maikling patpat o pamalo na ginagamit ng konduktor ng orkestra, pulis, o ng mga runner sa relay race.",
+  "pal": "Sa relay race, ipinapasa ng tumatakbong atleta ang baton sa kasunod niyang kakampi—kaya nagmula rin dito ang idyomang \"passing the baton\" (pagpapasa ng responsibilidad o pamumuno sa susunod na henerasyon).",
+  "img": {
+   "pic": "baton.jpg",
+   "file": "File:Gold Relay UK WOC 2008-crop.jpg",
+   "author": "derivative work: Una Smith (talk) Gold_Relay_United_Kingdom_WOC_2008.jpg: Pernak1",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gold_Relay_UK_WOC_2008-crop.jpg"
+  }
+ },
+ {
+  "term": "Bilingual Education",
+  "cat": "c",
+  "def": "Sistema ng pagtuturo sa eskwelahan kung saan gumagamit ng dalawang wika sa pagtuturo ng mga akademikong subject (tulad ng Math at Science).",
+  "pal": "Pamilyar ito sa Pilipinas kung saan ginagamit pareho ang English at Filipino (o lokal na wika) upang mas madaling maintindihan ng mga bata ang aralin habang nasasanay rin sa wikang pandaigdig.",
+  "img": {
+   "pic": "bilingual-education.jpg",
+   "file": "File:Elementary classroom in Alaska.jpg",
+   "author": "Liz",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg"
+  }
+ },
+ {
+  "term": "Back-of-the-Envelope Calculation",
+  "cat": "p",
+  "def": "Mabilis at tinatayang kuwenta (rough estimate) na kayang gawin nang mabilisan gamit lang ang simpleng matematika o likod ng sobre.",
+  "pal": "Hindi ito 100% eksakto, pero sapat na ito para makita agad kung posible ba o may sense ang isang ideya sa negosyo bago ka gumastos ng maraming oras sa detalyadong spreadsheet.",
+  "img": {
+   "pic": "back-of-the-envelope-calculation.jpg",
+   "file": "File:Notes on a napkin.jpg",
+   "author": "Andrew Gray",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Notes_on_a_napkin.jpg"
+  }
+ },
+ {
+  "term": "Balance of Payments",
+  "cat": "p",
+  "def": "Komprehensibong talaan ng lahat ng pinansyal na transaksyon sa pagitan ng mga residente, negosyo, at gobyerno ng isang bansa at ng buong mundo sa loob ng isang taon.",
+  "pal": "Mas malawak ito kaysa sa Balance of Trade: kasama na rito hindi lang ang mga ibinebenta at binibiling produkto, kundi pati ang mga OFW remittances, turismo, utang sa ibang bansa, at mga foreign investment.",
+  "img": {
+   "pic": "balance-of-payments.jpg",
+   "file": "File:Work in Poland ad.jpg",
+   "author": "Simiprof",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Work_in_Poland_ad.jpg"
+  }
+ },
+ {
+  "term": "Bandgap Voltage Reference",
+  "cat": "s",
+  "def": "Isang espesyal na electronic circuit na gumagawa ng napaka-stable na boltahe (karaniwang malapit sa 1.25V) na halos hindi nagbabago kahit uminit o lumamig ang paligid.",
+  "pal": "Ginagamit ito sa loob ng mga multimeter, power supply, at Arduino ADC bilang \"tumpak na panukat\" para manatiling tama ang reading ng boltahe kahit umiinit na ang chip o humihina ang baterya.",
+  "img": {
+   "pic": "bandgap-voltage-reference.jpg",
+   "file": "File:EPROM Microchip SuperMacro.jpg",
+   "author": "Zephyris",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg"
+  }
+ },
+ {
+  "term": "Biolistics",
+  "cat": "s",
+  "def": "Pamamaraan sa genetic engineering kung saan \"binabaril\" ang napakaliliit na metal particle (tulad ng ginto) na nababalutan ng DNA direkta papasok sa mga cell ng halaman.",
+  "pal": "Tinatawag din itong gene gun. Ginagamit ito ng mga siyentipiko para makagawa ng mga pananim (tulad ng mais o palay) na mas matibay sa peste at tagtuyot.",
+  "img": {
+   "pic": "biolistics.jpg",
+   "file": "File:Zea mays - Köhler–s Medizinal-Pflanzen-283.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg"
+  }
+ },
+ {
+  "term": "Bimodal Distribution",
+  "cat": "s",
+  "def": "Sa statistics, isang graph o dataset na may dalawang magkaibang \"tuktok\" (peaks) o pinakamaraming halaga.",
+  "pal": "Halimbawa, kung titingnan mo ang oras ng dami ng customer sa isang restaurant, may isang tuktok sa tanghalian (12 PM) at isa pang tuktok sa hapunan (7 PM)—hindi ito iisang bunton lang sa gitna.",
+  "img": {
+   "pic": "bimodal-distribution.jpg",
+   "file": "File:Bimodal.svg",
+   "author": "Tristanb (original); Plaga_med (AI-assisted vectorization)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bimodal.svg"
+  }
+ },
+ {
+  "term": "Bionics",
+  "cat": "s",
+  "def": "Pagbuo ng mga mekanikal o elektronikong bahagi na pumapalit o nagpapalakas sa mga bahagi ng katawan ng tao o hayop.",
+  "pal": "Halimbawa nito ang mga bionic arm o kamay na nakakagalaw sa pamamagitan ng signal mula sa mga kalamnan, at cochlear implant na tumutulong makarinig ang mga taong bingi.",
+  "img": {
+   "pic": "bionics.jpg",
+   "file": "File:Flickr - The U.S. Army - U.S. Army World Class Athlete Program Paralympic.jpg",
+   "author": "The U.S. Army",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg"
+  }
+ },
+ {
+  "term": "Blue Screen of Death (BSOD)",
+  "cat": "s",
+  "def": "Kilalang error screen sa Microsoft Windows operating system na lumalabas kapag may malubhang sira sa hardware, driver, o system file kaya napipilitang huminto at mag-restart ang computer.",
+  "pal": "Hindi ito basta crash ng isang app—proteksyon ito ng computer para hindi masira ang mga file sa hard drive mo kapag may malaking error na nangyari sa pinakamalalim na bahagi ng sistema.",
+  "img": {
+   "pic": "blue-screen-of-death.jpg",
+   "file": "File:Windows 9X BSOD.png",
+   "author": "The original uploader was Akhristov at English Wikipedia.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Windows_9X_BSOD.png"
+  }
+ },
+ {
+  "term": "Boyle's Law",
+  "cat": "s",
+  "def": "Batas sa physics at chemistry na nagsasabing kapag hindi nagbabago ang temperatura, ang presyon (pressure) ng gas ay baligtad ang ugnayan sa dami ng espasyo (volume) nito.",
+  "pal": "Subukan mong takpan ang dulo ng hiringgilya (syringe) at itulak ang plunger: habang lumiliit ang espasyo ng hangin sa loob, tumataas naman ang pressure kaya bumibigat itong itulak.",
+  "img": {
+   "pic": "boyle-s-law.jpg",
+   "file": "File:Boyles Law animated.gif",
+   "author": "NASA's Glenn Research Center",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Boyles_Law_animated.gif"
+  }
+ },
+ {
+  "term": "Backstory",
+  "cat": "c",
+  "def": "Ang mga pangyayari o kasaysayan ng isang karakter, lugar, o kompanya na naganap bago magsimula ang pangunahing kuwento.",
+  "pal": "Sa mga pelikula at nobela, ito ang nagpapaliwanag kung bakit ganoon ang ugali ng bida o kontrabida—gaya ng pagkakaroon ng mahirap na kabataan o nawalang pamilya.",
+  "img": {
+   "pic": "backstory.jpg",
+   "file": "File:Madame de Pompadour.jpg",
+   "author": "François Boucher",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg"
+  }
+ },
+ {
+  "term": "Bailiwick",
+  "cat": "c",
+  "def": "Ang partikular na larangan ng kadalubhasaan, responsibilidad, o teritoryo ng isang tao o awtoridad.",
+  "pal": "Noong unang panahon, ito ang lupang sakop ng isang bailiff. Ngayon, ginagamit ito sa pangungusap tulad ng: \"Huwag mo akong tanungin sa tax law, hindi ko iyan bailiwick\" (ibig sabihin, hindi iyan ang sakop o espesyalidad ko).",
+  "img": {
+   "pic": "bailiwick.jpg",
+   "file": "File:The Reeve - Ellesmere Chaucer.jpg",
+   "author": "AnonymousUnknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Reeve_-_Ellesmere_Chaucer.jpg"
+  }
+ },
+ {
+  "term": "Bespoke",
+  "cat": "c",
+  "def": "Ginawa, tinahi, o idinisenyo nang pasadya para sa iisang partikular na customer o pangangailangan.",
+  "pal": "Kabaligtaran ito ng ready-to-wear o mass-produced. Halimbawa, ang bespoke suit ay eksaktong sinukat at tinahi para lang sa katawan mo, at ang bespoke software ay ginawa para lang sa proseso ng isang partikular na kompanya.",
+  "img": {
+   "pic": "bespoke.jpg",
+   "file": "File:Bespoke chalkstripe suit sven krolczik.jpg",
+   "author": "Sven Krolczik",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bespoke_chalkstripe_suit_sven_krolczik.jpg"
+  }
+ },
+ {
+  "term": "Blight",
+  "cat": "c",
+  "def": "Isang sakit ng halaman na mabilis nagpapalanta, nagpapatuyo, o pumapatay sa dahon at ani; sa mga lungsod, tumutukoy sa mga napabayaan at sira-sirang gusali o lugar.",
+  "pal": "Sikat sa kasaysayan ang potato blight sa Ireland noong 1840s na sumira sa pananim na patatas at nagdulot ng matinding taggutom.",
+  "img": {
+   "pic": "blight.jpg",
+   "file": "File:Aardappel Phytophthora Fresco.jpg",
+   "author": "Rasbak at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aardappel_Phytophthora_Fresco.jpg"
+  }
+ },
+ {
+  "term": "Backdating",
+  "cat": "p",
+  "def": "Ang paglalagay ng mas naunang petsa sa isang dokumento, kontrata, o tseke kaysa sa totoong araw na ginawa o pinirmahan ito.",
+  "pal": "Minsan ay legal ito kung malinaw na napagkasunduan ng parehong panig upang isalamin ang totoong petsa ng umpisa ng kasunduan—pero nagiging ilegal at pandaraya (fraud) ito kung ginagamit para dayain ang buwis o itago ang pagkakamali.",
+  "img": {
+   "pic": "backdating.jpg",
+   "file": "File:Community Noun project 39956.svg",
+   "author": "Iain Hector",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Community_Noun_project_39956.svg"
+  }
+ },
+ {
+  "term": "Barring",
+  "cat": "p",
+  "def": "Legal o opisyal na pagbabawal o paghadlang sa isang tao o kompanya na gawin ang isang bagay o sumali sa isang aktibidad.",
+  "pal": "Ginagamit din ito sa simula ng pangungusap bilang ibig sabihin ng \"maliban kung\"—halimbawa: \"Barring any unexpected weather, tuloy ang flight natin bukas.\"",
+  "img": {
+   "pic": "barring.jpg",
+   "file": "File:Turnstiles in Alewife station, August 2005.jpg",
+   "author": "User:ArnoldReinhold",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Turnstiles_in_Alewife_station,_August_2005.jpg"
+  }
+ },
+ {
+  "term": "Baffle",
+  "cat": "s",
+  "def": "Isang harang, panel, o board na ginagamit upang kontrolin o baguhin ang direksyon ng daloy ng tunog, hangin, o likido.",
+  "pal": "Sa speaker box, ito ang kahoy sa harap kung saan nakakabit ang speaker upang hindi maghalo ang tunog sa harap at likod (na nakakapagpahina ng bass). Ginagamit din ito sa computer case at tangke para gabayan ang hangin o tubig.",
+  "img": {
+   "pic": "baffle.jpg",
+   "file": "File:Speakers.JPG",
+   "author": "Daniel Christensen (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Speakers.JPG"
+  }
+ },
+ {
+  "term": "Big-O Notation",
+  "cat": "s",
+  "def": "Sa computer science, isang mathematical na paraan para ilarawan kung gaano kabilis bumagal o lumaki ang oras at memory na kailangan ng isang algorithm habang dumarami ang data (input size).",
+  "pal": "Kung naghahanap ka ng pangalan sa listahan ng 10 tao, mabilis lang ang kahit anong paraan; pero kung 1 milyon na tao na, ipinapakita ng Big-O kung aling algorithm ang mananatiling mabilis (O(log n)) at alin ang sobrang babagal (O(n²)).",
+  "img": {
+   "pic": "big-o-notation.jpg",
+   "file": "File:Comparison computational complexity.svg",
+   "author": "Cmglee",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg"
+  }
+ },
+ {
+  "term": "Binary Fission",
+  "cat": "s",
+  "def": "Uri ng asexual reproduction kung saan nahahati sa dalawang magkaparehong bagong organismo ang isang iisang-cell na organismo (tulad ng bacteria o amoeba).",
+  "pal": "Hindi nito kailangan ng kapareha—kinokopya lang ng bacteria ang sarili nitong DNA at hinahati ang katawan nito sa gitna para maging dalawa. Kaya napakabilis dumami ng bacteria sa loob lang ng ilang oras.",
+  "img": {
+   "pic": "binary-fission.jpg",
+   "file": "File:Деления инфузорий Colpidium.webm",
+   "author": "Andrei Savitsky",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%B8%D0%BD%D1%84%D1%83%D0%B7%D0%BE%D1%80%D0%B8%D0%B9_Colpidium.webm"
+  }
+ },
+ {
+  "term": "Bioaccumulation",
+  "cat": "s",
+  "def": "Ang unti-unting pag-iipon ng mga nakakalasong kemikal (tulad ng mercury o pesticides) sa loob ng katawan ng isang buhay na organismo sa paglipas ng panahon.",
+  "pal": "Nangyayari ito kapag mas mabilis ang pagpasok ng lason (mula sa kinakain o tubig) kaysa sa bilis ng paglabas nito sa katawan. Kaya madalas pinag-iingat ang mga buntis sa pagkain ng malalaking isda tulad ng tuna o pating dahil mas maraming mercury ang naipon sa kanila.",
+  "img": {
+   "pic": "bioaccumulation.jpg",
+   "file": "File:Tuna assortment.png",
+   "author": "NOAA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tuna_assortment.png"
+  }
+ },
+ {
+  "term": "Bluetooth Low Energy (BLE)",
+  "cat": "s",
+  "def": "Espesyal na bersyon ng Bluetooth na idinisenyo para gumamit ng napakaliit na kuryente, perpekto para sa maliliit na gadget na laging naka-on.",
+  "pal": "Ito ang gamit ng mga smartwatch, fitness tracker, at wireless sensor na tumatagal ng ilang linggo o buwan sa maliit na baterya lang—kumpara sa classic Bluetooth na para sa tuloy-tuloy na audio o musika.",
+  "img": {
+   "pic": "bluetooth-low-energy.jpg",
+   "file": "File:Samsung Galaxy Watch.jpg",
+   "author": "User natchayapong from Pixabay.com",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg"
+  }
+ },
+ {
+  "term": "Braking Resistor",
+  "cat": "s",
+  "def": "Malaking power resistor na ginagamit sa mga electric motor at industrial drive upang gawing init ang sobrang enerhiyang nabubuo kapag mabilis na pinapahinto ang umiikot na motor.",
+  "pal": "Kapag bigla mong pinahinto ang isang mabigat na motor, nagiging generator ito na naglalabas ng pabaligtad na kuryente. \"Sinusunog\" ng braking resistor ang sobrang enerhiyang iyon bilang init para hindi pumutok ang controller o inverter.",
+  "img": {
+   "pic": "braking-resistor.jpg",
+   "file": "File:Electronic-Axial-Lead-Resistors-Array.png",
+   "author": "User:Evan-Amos",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.png"
+  }
+ },
+ {
+  "term": "Barracks",
+  "cat": "c",
+  "def": "Grupo ng mga gusali o tirahan na sadyang itinayo para tuluyan at pahingahan ng mga sundalo o pulis.",
+  "pal": "Makikita ito sa loob ng mga kampo militar—dito natutulog, kumakain, at naghahanda ang mga tropa habang naka-duty o nagte-training.",
+  "img": {
+   "pic": "barracks.jpg",
+   "file": "File:The New Barracks (18thC), Edinburgh Castle.JPG",
+   "author": "Kim Traynor",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_New_Barracks_(18thC),_Edinburgh_Castle.JPG"
+  }
+ },
+ {
+  "term": "Blot",
+  "cat": "c",
+  "def": "Isang mantsa o dumi (karaniwang tinta); sa talinghaga, isang batik o kahihiyan sa magandang pangalan o reputasyon ng isang tao.",
+  "pal": "Halimbawa, kung ang isang sikat na atleta ay mahuling nandaya, sinasabing isa itong \"blot on his record\" o mantsa sa kanyang kasaysayan.",
+  "img": {
+   "pic": "blot.jpg",
+   "file": "File:Füller-tinte hg.jpg",
+   "author": "Hannes Grobe (talk)",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:F%C3%BCller-tinte_hg.jpg"
+  }
+ },
+ {
+  "term": "Bravo",
+  "cat": "c",
+  "def": "Sigaw ng paghanga at pagpalakpak na ibinibigay sa isang magaling na pagtatanghal (lalo na sa opera, teatro, o konsyerto).",
+  "pal": "Galing ito sa salitang Italyano na nangangahulugang \"mahusay\" o \"matapang.\" Sa international radio alphabet (NATO phonetic alphabet), Bravo rin ang code word para sa letrang B.",
+  "img": {
+   "pic": "bravo.jpg",
+   "file": "File:Arabic arts festival applause.jpg",
+   "author": "Indigo Goat from Liverpool",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arabic_arts_festival_applause.jpg"
+  }
+ },
+ {
+  "term": "Back-Office",
+  "cat": "p",
+  "def": "Ang bahagi ng isang kompanya o negosyo na humahawak sa mga internal na trabaho (tulad ng accounting, HR, IT, at records) at hindi direktang nakikipag-usap sa mga customer.",
+  "pal": "Kung ang front-office ay ang sales team o cashier na humaharap sa tao, ang back-office naman ang sumisiguro na maayos ang sweldo, database, at papeles sa likod ng eksena para tumakbo nang maayos ang negosyo.",
+  "img": {
+   "pic": "back-office.jpg",
+   "file": "File:New office.jpg",
+   "author": "Phil Whitehouse",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:New_office.jpg"
+  }
+ },
+ {
+  "term": "Bilateral Monopoly",
+  "cat": "p",
+  "def": "Sitwasyon sa merkado kung saan may iisang nagbebenta (monopoly) at iisang bumibili (monopsony) lamang para sa isang partikular na produkto o serbisyo.",
+  "pal": "Halimbawa nito ang isang malaking union ng mga manggagawa (iisang tagabenta ng trabaho) na nakikipag-negosasyon sa iisang dambuhalang kompanya (iisang tagabili ng trabaho) sa isang bayan—ang presyo o sahod ay nakadepende kung sino ang mas magaling makipagtawaran.",
+  "img": {
+   "pic": "bilateral-monopoly.jpg",
+   "file": "File:Chicago Tenants Win Rent Strike, Collective Bargaining Agreement (cropped).png",
+   "author": "The Movement, Newspaper",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicago_Tenants_Win_Rent_Strike,_Collective_Bargaining_Agreement_(cropped).png"
+  }
+ },
+ {
+  "term": "Baseband",
+  "cat": "s",
+  "def": "Ang orihinal na saklaw ng frequency ng isang signal (tulad ng boses o raw digital data) bago ito i-modulate o ilagay sa mas mataas na radio carrier frequency.",
+  "pal": "Sa cellphone mo, may baseband processor—ito ang nakahiwalay na chip na humahawak sa lahat ng koneksyon sa cellular tower (4G/5G, tawag, at SMS) para makapag-focus ang main processor sa mga app mo.",
+  "img": {
+   "pic": "baseband.jpg",
+   "file": "File:Wikipedia homepage on a large Android phone, 2015-04-16.jpg",
+   "author": "Sage Ross",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+  }
+ },
+ {
+  "term": "Biaxial",
+  "cat": "s",
+  "def": "Tumutukoy sa isang bagay, kristal, o mekanikal na sistema na may dalawang axis (direksyon ng galaw o simetriya).",
+  "pal": "Halimbawa nito ang isang joystick na gumagalaw sa dalawang direksyon (X-axis: kaliwa/kanan, at Y-axis: taas/baba), o mga plastik na pelikula (biaxially oriented) na hinihila sa dalawang direksyon para maging mas matibay.",
+  "img": {
+   "pic": "biaxial.jpg",
+   "file": "File:Joyopis.svg",
+   "author": "Piotr Michał Jaworski; Poland/Poznań",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Joyopis.svg"
+  }
+ },
+ {
+  "term": "Biofilm",
+  "cat": "s",
+  "def": "Isang manipis at madulas na layer ng mga mikrobyo (tulad ng bacteria) na nagdidikit-dikit sa isang ibabaw at nababalutan ng sarili nilang malagkit na proteksyon.",
+  "pal": "Ang pinakapamilyar na halimbawa ng biofilm ay ang plaque sa ngipin mo paggising sa umaga—pati na rin ang madulas na lumot sa bato sa ilog o sa loob ng hose ng tubig.",
+  "img": {
+   "pic": "biofilm.jpg",
+   "file": "File:Staphylococcus aureus biofilm 01.jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_biofilm_01.jpg"
+  }
+ },
+ {
+  "term": "Boot Sector",
+  "cat": "s",
+  "def": "Ang pinakaunang maliit na bahagi ng isang storage device (hard drive, SSD, o USB flash drive) na naglalaman ng code para simulan ang operating system.",
+  "pal": "Ito ang unang \"binabasa\" ng computer kapag binuksan mo ito. Kung masira o tamaan ng virus ang boot sector, hindi magbubukas ang Windows o Linux kahit nandoon pa lahat ng personal mong files.",
+  "img": {
+   "pic": "boot-sector.jpg",
+   "file": "File:ST3320620AS.jpg",
+   "author": "User5515",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg"
+  }
+ },
+ {
+  "term": "Brittleness",
+  "cat": "s",
+  "def": "Katangian ng isang materyal na mababasag o mapuputol nang biglaan kapag binigyan ng puwersa, nang hindi muna nababaluktot o nauunat.",
+  "pal": "Kabaligtaran ito ng ductility o flexibility. Halimbawa ng brittle na materyales ang salamin, ceramic, at cast iron—matigas sila, pero kapag nabagsak o sobrang dinaganan ay biglang nabibiyak.",
+  "img": {
+   "pic": "brittleness.jpg",
+   "file": "File:Broken glass 1040821 Nevit.jpg",
+   "author": "Nevit Dilmen (talk)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Broken_glass_1040821_Nevit.jpg"
+  }
+ },
+ {
+  "term": "Ballast",
+  "cat": "c",
+  "def": "Mabigat na materyal (tulad ng bato, buhangin, o tubig) na inilalagay sa ilalim ng barko o lobo (hot air balloon) upang mapanatili itong balanse at matatag.",
+  "pal": "Sa malalaking barkong pangkargamento, nagpupuno sila ng ballast water sa mga tangke kapag wala silang karga para hindi sila tumaob sa malalaking alon. Ginagamit din ang terminong ballast sa lumang fluorescent lamps (ang pampalakas/limit ng kuryente).",
+  "img": {
+   "pic": "ballast.jpg",
+   "file": "File:Ballast tank boat cross section.png",
+   "author": "Panscient (talk) (Uploads)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballast_tank_boat_cross_section.png"
+  }
+ },
+ {
+  "term": "Behemoth",
+  "cat": "c",
+  "def": "Isang bagay, nilalang, o organisasyon na napakalaki at napakalakas kaya mahirap tapatan o kontrolin.",
+  "pal": "Galing ang salitang ito sa isang dambuhalang nilalang na nabanggit sa Bibliya. Ngayon, ginagamit ito para ilarawan ang mga dambuhalang kompanya (tulad ng \"tech behemoths\" na Google at Amazon) o napakalalaking sasakyan at estruktura.",
+  "img": {
+   "pic": "behemoth.jpg",
+   "file": "File:Ill dict infernal p0100-86 behemoth.jpg",
+   "author": "Louis Le Breton",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ill_dict_infernal_p0100-86_behemoth.jpg"
+  }
+ },
+ {
+  "term": "Bravado",
+  "cat": "c",
+  "def": "Pagpapakita ng pekeng tapang o sobrang kumpiyansa sa sarili upang mapahanga o takutin ang iba, kahit sa loob-loob ay kinakabahan o walang basehan.",
+  "pal": "Halimbawa, ang isang manlalaban na puro yabang at sigaw sa press conference para sindakin ang kalaban bago ang laban—iyon ay bravado.",
+  "img": {
+   "pic": "bravado.jpg",
+   "file": "File:Boxing Tournament in Aid of King George's Fund For Sailors at the Royal Naval Air Station, Henstridge, Somerset, July 1945 A29806.jpg",
+   "author": "Royal Navy official photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Boxing_Tournament_in_Aid_of_King_George%27s_Fund_For_Sailors_at_the_Royal_Naval_Air_Station,_Henstridge,_Somerset,_July_1945_A29806.jpg"
+  }
+ },
+ {
+  "term": "Burlesque",
+  "cat": "c",
+  "def": "Uri ng palabas sa entablado o sining na gumagamit ng exaggerated na komedya, satira, musika, at sayaw upang gayahin o pagtawanan ang mga seryosong paksa o uso.",
+  "pal": "Nagsimula ito noong ika-19 na siglo bilang komedya at parodiya ng mga sikat na dula at opera, at kalaunan ay naging tanyag na theatrical variety show.",
+  "img": {
+   "pic": "burlesque.jpg",
+   "file": "File:The High Rollers Extravaganza Co. - Bend Her - c.1900.jpg",
+   "author": "Adam Cuerden",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_High_Rollers_Extravaganza_Co._-_Bend_Her_-_c.1900.jpg"
+  }
+ },
+ {
+  "term": "Bank Run",
+  "cat": "p",
+  "def": "Sitwasyon kung saan sabay-sabay na nagpa-panic ang napakaraming depositor upang bawiin ang lahat ng kanilang pera sa isang bangko sa takot na malugi o magsara ito.",
+  "pal": "Dahil pinapautang ng bangko ang malaking bahagi ng deposito ng mga tao, hindi nito kayang ibigay lahat ng cash sa iisang araw—kaya ang bank run mismo ang madalas na nagiging dahilan para tuluyang bumagsak ang isang bangko.",
+  "img": {
+   "pic": "bank-run.jpg",
+   "file": "File:Bank Run on American Union Bank.jpeg",
+   "author": "Wikideas1 Wikideas1 (talk) (Uploads)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg"
+  }
+ },
+ {
+  "term": "Base Rate",
+  "cat": "p",
+  "def": "Ang pangunahing interest rate na itinatakda ng central bank ng isang bansa (tulad ng Bangko Sentral ng Pilipinas) na nagiging basehan ng interes sa mga utang at ipon ng mga pribadong bangko.",
+  "pal": "Kapag itinaas ng central bank ang base rate, mas nagiging mahal mangutang ng bahay o kotse (para mapabagal ang inflation); kapag ibinaba naman, mas bumababa ang interes para sumigla ang paggastos at negosyo.",
+  "img": {
+   "pic": "base-rate.jpg",
+   "file": "File:Bangko Sentral ng Pilipinas 2020 logo.png",
+   "author": "Bangko Sentral ng Pilipinas (Philippine Central Bank)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bangko_Sentral_ng_Pilipinas_2020_logo.png"
+  }
  }
 ]
