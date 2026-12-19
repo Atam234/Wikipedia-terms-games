@@ -1,0 +1,1067 @@
+Letrang D, batch 1–26 (mula sa user). Ang mga linyang "X? Skip... Use: Y" ay pinalitan na ng totoong term (Y).
+
+Batch 1
+Science, Electronics & Computing
+ * Database
+   * Definition: Isang organisadong koleksyon ng digital data na naka-imbak sa computer system upang madaling mahanap, ma-update, at pamahalaan.
+   * Paliwanag: Parang malaking digital na filing cabinet o napakalawak na spreadsheet. Dito itinatago ng mga app tulad ng Facebook, bangko, o Shopee ang mga username, password, order history, at litrato ng milyon-milyong tao.
+ * Debugging
+   * Definition: Ang proseso ng paghahanap, pagsuri, at pag-aayos ng mga error o sira (bugs) sa loob ng computer code o electronic circuit.
+   * Paliwanag: Kapag ayaw umilaw ng LED sa Arduino o biglang nag-crash ang app na ginagawa mo, ang paghahanap sa maling linya ng code o maluwag na wire ay tinatawag na debugging.
+ * Density
+   * Definition: Sukat kung gaano kasiksik ang matter sa loob ng isang bagay—ang timbang (mass) nito sa bawat unit ng espasyo (volume).
+   * Paliwanag: Kaya magkasinglaki ang isang bolang bakal at isang bolang styrofoam pero sobrang bigat ng bakal—mas mataas ang density nito. Ito rin ang nagdidikta kung lulubog o lulutang ang isang bagay sa tubig.
+ * Diode
+   * Definition: Elektronikong component na may dalawang terminal (anode at cathode) na nagpapahintulot sa kuryente na dumaloy sa iisang direksyon lamang.
+   * Paliwanag: Parang one-way valve sa tubo ng tubig. Ginagamit ito para gawing DC ang AC (rectifier), protektahan ang circuit sa baligtad na kabit ng baterya (reverse polarity protection), o pigilan ang back-EMF mula sa motor.
+ * Direct Current (DC)
+   * Definition: Uri ng kuryente na dumadaloy nang tuloy-tuloy sa iisang direksyon lamang mula positive (+) papuntang negative (-).
+   * Paliwanag: Kabaligtaran ito ng AC sa saksakan ng bahay. Ito ang kuryenteng galing sa mga baterya, solar panel, at cellphone charger—siya ring gamit ng Arduino, laptop, at halos lahat ng modernong electronics.
+ * DNA (Deoxyribonucleic Acid)
+   * Definition: Ang molekulang nagdadala ng genetic instructions para sa paglaki, paggana, at pagpaparami ng lahat ng kilalang organismong may buhay.
+   * Paliwanag: Parang "blueprint" o "source code" ng katawan mo—ito ang nagtatakda ng kulay ng balat, taas, hugis ng mata, at iba pang katangiang namana mo mula sa iyong nanay at tatay.
+Society, History & Culture
+ * Democracy
+   * Definition: Sistema ng pamahalaan kung saan ang kapangyarihan ay nagmumula sa taumbayan, na karaniwang ipinapahayag sa pamamagitan ng pagboto ng mga pinuno sa malayang eleksyon.
+   * Paliwanag: Galing ito sa salitang Greek na demos (tao) at kratos (kapangyarihan). Sa isang demokrasya, protektado ang malayang pananalita, may karapatang bumoto ang mamamayan, at pantay-pantay ang lahat sa ilalim ng batas.
+ * Dialect
+   * Definition: Isang partikular na baryasyon ng isang wika na sinasalita sa isang tiyak na rehiyon o grupo, na may kaibahan sa punto (accent), bokabularyo, o gramatika pero nagkakaintindihan pa rin.
+   * Paliwanag: Halimbawa, ang Tagalog-Bulacan, Tagalog-Batangas (may "ala eh"), at Tagalog-Manila ay mga dialect ng wikang Tagalog. (Iba ito sa Cebuano o Ilocano, na mga hiwalay na wika/languages mismo.)
+ * Diaspora
+   * Definition: Ang pagkalat o paninirahan ng isang grupo ng mga tao sa iba't ibang panig ng mundo, malayo sa kanilang orihinal na bayan.
+   * Paliwanag: Magandang halimbawa nito ang Filipino diaspora—ang milyon-milyong OFW at migranteng Pilipino na nagtatrabaho at naninirahan sa Middle East, Amerika, Europa, at iba pang bansa pero dala pa rin ang kultura ng Pilipinas.
+ * Diplomacy
+   * Definition: Ang sining at kasanayan ng pag-uusap, negosasyon, at pagpapanatili ng magandang ugnayan sa pagitan ng mga bansa nang hindi gumagamit ng digmaan.
+   * Paliwanag: Kapag may alitan sa teritoryo o kalakalan, nagpapadala ang mga bansa ng mga ambassador at diplomat para pag-usapan ito nang mahinahon at makahanap ng kasunduan (treaty).
+Economics & Law
+ * Debt
+   * Definition: Pera o obligasyon na hiniram ng isang tao, negosyo, o gobyerno mula sa iba at kailangang bayaran sa hinaharap, kadalasang may kasamang interes.
+   * Paliwanag: May "bad debt" (pangungutang para sa luho o bagay na bumababa ang halaga) at "good debt" (pangungutang para sa negosyo o edukasyon na magpapalaki ng kita mo sa hinaharap).
+ * Deflation
+   * Definition: Ang patuloy na pagbaba ng pangkalahatang presyo ng mga bilihin at serbisyo sa ekonomiya sa paglipas ng panahon (kabaligtaran ng inflation).
+   * Paliwanag: Mukhang maganda pakinggan dahil nagiging mura ang bilihin, pero delikado ito sa ekonomiya dahil ipinagpapaliban ng mga tao ang pagbili ("Baka mas magmura pa bukas"), kaya bumabagsak ang benta ng mga negosyo at dumadami ang nawawalan ng trabaho.
+
+Batch 2
+Science, Electronics & Computing
+ * Dark Matter
+   * Definition: Isang misteryosong uri ng matter sa uniberso na hindi naglalabas, hindi sumisipsip, at hindi nagre-reflect ng liwanag, kaya hindi ito nakikita ng teleskopyo pero nararamdaman ang lakas ng gravity nito.
+   * Paliwanag: Ayon sa mga astronomo, lahat ng nakikita natin—mga bituin, planeta, galaxy, at tao—ay 5% lang ng buong uniberso. Halos 27% ay binubuo ng hindi nakikitang dark matter na parang "pandikit" na pumipigil sa mga galaxy na magkawatak-watak.
+ * Data Structure
+   * Definition: Isang espesyal na paraan ng pag-aayos at pag-iimbak ng data sa memory ng computer upang mabilis itong mabasa, ma-update, at mahanap.
+   * Paliwanag: Parang iba't ibang lalagyan ng gamit: kung naka-pilang parang plato (stack), o parang pila sa cashier (queue), o parang dictionary (hash map). Halimbawa nito sa programming ang arrays, lists, trees, at graphs.
+ * Decibel (dB)
+   * Definition: Yunit ng sukat para sa lakas ng tunog o ng isang signal sa electronics, na gumagamit ng logarithmic scale.
+   * Paliwanag: Dahil logarithmic ito, ang bawat +10 dB ay sampung beses na mas malakas ang tunog. Halimbawa: bulong (~30 dB), normal na usapan (~60 dB), at malakas na concert o motor (~100+ dB—pwede nang makasira ng pandinig kapag matagal).
+ * Diffusion
+   * Definition: Ang natural na paggalaw ng mga molekula mula sa lugar na mataas ang dami (high concentration) patungo sa lugar na mababa ang dami (low concentration) hanggang sa maging pantay.
+   * Paliwanag: Ito ang dahilan kung bakit kumakalat agad ang amoy ng pabango o nilulutong adobo sa buong kwarto kahit walang hangin, at kung bakit kumakalat ang kulay ng tea bag sa mainit na tubig.
+ * Doppler Effect
+   * Definition: Ang pagbabago ng frequency o tono (pitch) ng tunog o liwanag kapag ang pinagmulan nito ay papalapit o papalayo sa tagapakinig.
+   * Paliwanag: Pamilyar ito sa tunog ng ambulansya o sirena ng pulis: habang papalapit ito sa'yo, mas matinis at mataas ang tunog (weee-ooo), pero paglagpas nito at papalayo na, biglang bumababa at lumalalim ang tono.
+ * Duty Cycle
+   * Definition: Sa electronics (lalo na sa PWM), ang porsyento ng oras na naka-ON ang isang signal kumpara sa kabuuang haba ng isang cycle.
+   * Paliwanag: Ito ang sikreto kung paano pinapa-dim ng Arduino (analogWrite) ang LED o pinapabagal ang DC motor. Kung 50% ang duty cycle, kalahating oras itong ON at kalahating oras OFF nang napakabilis—kaya mukhang kalahati lang ang liwanag sa mata natin.
+Society, History & Culture
+ * Decolonization
+   * Definition: Ang makasaysayang proseso kung saan nakakamit ng mga dating sinakop na bansa (colonies) ang kanilang ganap na kalayaan at soberanya mula sa mga dayuhang imperyo.
+   * Paliwanag: Nangyari ito sa maraming bansa sa Asya at Africa pagkatapos ng World War II, kabilang ang paglaya ng Pilipinas mula sa Estados Unidos noong 1946 at ng India mula sa Britain noong 1947.
+ * Demographics
+   * Definition: Estadistikal na datos tungkol sa populasyon ng isang lugar—tulad ng edad, kasarian, kita, edukasyon, relihiyon, at lokasyon.
+   * Paliwanag: Ginagamit ito ng gobyerno sa pagplano ng eskwelahan at ospital, at ng mga negosyo (gaya ng Facebook Ads) para malaman kung sino eksakto ang target customer nila.
+ * Dictatorship
+   * Definition: Uri ng pamahalaan kung saan hawak ng iisang tao o maliit na grupo ang ganap na kapangyarihan nang walang tunay na limitasyon mula sa konstitusyon, korte, o malayang eleksyon.
+   * Paliwanag: Kabaligtaran ito ng demokrasya—madalas dito ipinagbabawal ang pagpuna sa pinuno, kinokontrol ang media, at ginagamit ang militar para manatili sa pwesto.
+ * Dogma
+   * Definition: Isang prinsipyo o set ng mga paniniwala na itinakda ng isang awtoridad (madalas relihiyon o ideolohiya) bilang ganap na totoo at bawal kuwestiyunin.
+   * Paliwanag: Kabaligtaran ito ng siyensya, kung saan hinihikayat ang pagdududa, pagsubok, at pagbabago ng teorya kapag may bagong ebidensya.
+Economics & Law
+ * Default
+   * Definition: Sa pananalapi, ang pagkabigo ng isang umutang (tao, kompanya, o bansa) na bayaran ang kanyang utang o interes sa takdang petsa.
+   * Paliwanag: Kapag nag-default ka sa credit card o bank loan, bumabagsak ang iyong credit score kaya mahihirapan kang mangutang ulit, at maaaring kunin ng bangko ang collateral mo.
+ * Dividend
+   * Definition: Bahagi ng tubo (profit) ng isang kompanya na ipinamamahagi sa mga shareholder (mga taong bumili ng stock nito), karaniwang bawat tatlong buwan o bawat taon.
+   * Paliwanag: Isa itong paraan para kumita ng passive income sa stock market: kahit hindi mo ibenta ang stock mo (tulad ng Meralco, PLDT, o bangko), binabayaran ka nila ng cash dahil isa ka sa mga "partial owners" ng kompanya.
+
+Batch 3
+Science, Electronics & Computing
+ * Dark Energy
+   * Definition: Isang hindi nakikitang puwersa o enerhiya na bumubuo sa halos 68% ng buong uniberso at responsable sa bumibilis na paglawak nito.
+   * Paliwanag: Kung ang gravity ay humihila sa mga bagay palapit sa isa't isa, ang dark energy naman ang tila nagtutulak sa espasyo para lumawak nang palawak at pabilis nang pabilis—isa pa rin ito sa pinakamalaking misteryo ng modernong physics.
+ * Datasheet
+   * Definition: Opisyal at detalyadong dokumento mula sa manufacturer na naglilista ng lahat ng technical specifications, pinout, maximum voltage, at paggamit ng isang electronic component o chip.
+   * Paliwanag: Parang "user manual" ng mga transistor, sensor, at microcontroller (tulad ng ATmega328P sa Arduino Uno)—dito mo tinitingnan kung ilang volts at amps lang ang kaya ng piyesa bago ito masunog.
+ * DDoS (Distributed Denial-of-Service)
+   * Definition: Uri ng cyberattack kung saan sabay-sabay na binobomba ng libo-libong nahack na device (botnet) ang isang website o server ng pekeng traffic hanggang sa bumagsak ito.
+   * Paliwanag: Parang libo-libong taong sabay-sabay na pumasok at humarang sa pinto ng isang maliit na tindahan kahit wala namang bibilhin—dahil puno na, hindi na makapasok ang mga totoong customer.
+ * Dielectric
+   * Definition: Isang electrical insulator na materyal na hindi nagpapadaloy ng kuryente pero kayang ma-polarize sa loob ng electric field.
+   * Paliwanag: Ito ang nasa pagitan ng dalawang metal plate sa loob ng isang capacitor (tulad ng ceramic, hangin, papel, o plastic). Mas magandang dielectric, mas maraming electrical charge ang kayang ipunin ng capacitor.
+ * DNS (Domain Name System)
+   * Definition: Ang "phonebook ng internet" na nagsasalin ng mga pangalan ng website na madaling basahin ng tao (tulad ng google.com) patungo sa numerical IP address (tulad ng 142.250.190.46) na kailangan ng mga computer.
+   * Paliwanag: Dahil mahirap tandaan ang puro numero, DNS ang nag-aasikaso sa likod ng eksena tuwing nagta-type ka ng website sa browser mo.
+ * Dopamine
+   * Definition: Isang neurotransmitter (kemikal sa utak) na mahalaga sa motibasyon, saya, reward system, at pagkontrol ng galaw.
+   * Paliwanag: Ito ang nagbibigay ng pakiramdam ng "sarap sa pakiramdam" o "gusto ko pa!" kapag nakatapos ka ng proyekto, kumain ng masarap, o nakakuha ng likes sa social media—kaya ito rin ang kemikal na nasa likod ng mga adiksyon sa doomscrolling o sugal.
+Society, History & Culture
+ * Decadence
+   * Definition: Kalagayan ng moral o kultural na pagbaba dahil sa labis na pagpapakasasa sa luho, aliw, at kasiyahan.
+   * Paliwanag: Madalas itong gamitin sa kasaysayan upang ilarawan ang huling yugto ng isang malaking imperyo (tulad ng Roman Empire) kung kailan nakatuon na lang ang mga pinuno sa magagarbong party habang humihina na ang bansa.
+ * Déjà Vu
+   * Definition: Pariralang Pranses na nangangahulugang "already seen"—ang kakaibang pakiramdam na parang naranasan mo na noon ang kasalukuyang eksena kahit alam mong ngayon lang ito nangyari.
+   * Paliwanag: Ayon sa mga neuroscientist, nangyayari ito dahil sa maliit at saglit na "glitch" sa memory system ng utak kung saan napagkakamalan nitong lumang alaala ang bagong pangyayaring nakikita mo.
+ * Demagogue
+   * Definition: Isang pinunong politikal na humahakot ng suporta sa pamamagitan ng emosyon, takot, pangako, at pagkiling ng nakararami sa halip na sa makatwirang argumento at ebidensya.
+   * Paliwanag: Madalas silang gumagamit ng matatalim na salita at naninisi sa isang partikular na grupo para magalit ang tao at sila ang ituring na tanging "tagapagligtas."
+ * Dynasty
+   * Definition: Linya ng mga namumuno mula sa iisang pamilya na nagpapasa-pasa ng kapangyarihan sa loob ng maraming henerasyon.
+   * Paliwanag: Noong sinaunang panahon, karaniwan ito sa mga kaharian (gaya ng Ming Dynasty sa China). Sa modernong politika naman, tinatawag itong political dynasty kapag iisang angkan ang sunod-sunod na nahahalal sa mga posisyon sa gobyerno.
+Economics & Law
+ * Defamation
+   * Definition: Legal na pagkakasala ng pagpapakalat ng maling impormasyon na nakakasira sa reputasyon o magandang pangalan ng isang tao o kompanya.
+   * Paliwanag: Nahahati ito sa dalawa: slander (kapag sinabi nang pasalita) at libel (kapag isinulat sa dyaryo, post, o online—cyberlibel).
+ * Depreciation
+   * Definition: Ang unti-unting pagbaba ng halaga ng isang pisikal na asset (tulad ng kotse, motor, cellphone, o makina) sa paglipas ng panahon dahil sa pagkaluma at paggamit.
+   * Paliwanag: Kabaligtaran ito ng appreciation. Ito ang dahilan kung bakit paglabas pa lang ng bagong kotse o smartphone sa tindahan, agad na bumababa ang resale value nito.
+
+Batch 4
+Science, Electronics & Computing
+ * Daemon
+   * Definition: Sa Linux, macOS, at ibang Unix-like operating systems, isang background computer program na tahimik na tumatakbo nang walang direktang screen o kontrol mula sa user.
+   * Paliwanag: Parang "ghost worker" sa loob ng computer na laging gising—siya ang nagpapagana ng web server, timer, Bluetooth service, o print queue habang ginagamit mo ang ibang app.
+ * Debounce
+   * Definition: Sa electronics at programming, teknik upang pigilan ang isang mechanical button o switch na magrehistro ng maraming maling pindot sa loob lamang ng isang iglap dahil sa pagtalbog ng metal contacts (contact bounce).
+   * Paliwanag: Napakahalaga nito sa Arduino: kapag pinindot mo ang isang simpleng push button, minsan ay bumabasa ang Arduino ng 5 o 10 beses na HIGH/LOW sa loob ng ilang milliseconds. Sa pagdagdag ng maliit na delay o millis() debounce code, isang malinis na pindot lang ang marerehistro.
+ * Deep Learning
+   * Definition: Isang espesyal na sangay ng machine learning at AI na gumagamit ng maraming patong (layers) ng artificial neural networks upang matuto ng kumplikadong pattern mula sa napakaraming data.
+   * Paliwanag: Ito ang nasa likod ng mga modernong AI tulad ng ChatGPT/Gemini, voice recognition, self-driving cars, at image generation—habang mas marami itong data at layers, mas malalim ang "pag-intindi" nito.
+ * Desalination
+   * Definition: Proseso ng pag-alis ng asin at iba pang mineral mula sa tubig-dagat (seawater) upang maging ligtas at maiinom na tubig-tabang.
+   * Paliwanag: Ginagawa ito sa pamamagitan ng reverse osmosis o pagpapakulo (distillation). Mahalaga ito sa mga bansang kakaunti ang ilog o ulan (tulad ng Saudi Arabia at Israel), bagaman magastos ito dahil malakas kumain ng kuryente.
+ * Diabetes
+   * Definition: Isang pangmatagalang sakit sa metabolism kung saan sobrang taas ang blood sugar (glucose) ng tao dahil hindi gumagawa ng sapat na insulin ang katawan o hindi ito nagagamit nang maayos.
+   * Paliwanag: Parang "susi" ang insulin na nagbubukas ng mga cell para pumasok ang asukal mula sa dugo at maging enerhiya. Kapag kulang o pumalya ang susing ito, naiipon ang asukal sa dugo.
+ * Ductility
+   * Definition: Pisikal na katangian ng isang materyal (lalo na ng metal) na kayang banatin o hilahin nang manipis upang maging wire nang hindi napuputol o nabibiyak.
+   * Paliwanag: Kabaligtaran ito ng brittleness (madaling mabasag). Kaya ang tanso (copper) at ginto ay may mataas na ductility—pwede silang hilahin nang manipis na manipis para gawing electrical wires at alahas.
+Society, History & Culture
+ * De facto
+   * Definition: Pariralang Latin na nangangahulugang "in fact"—isang bagay na totoong nangyayari sa praktis kahit hindi ito opisyal na nakasulat sa batas.
+   * Paliwanag: Kabaligtaran ito ng de jure (ayon sa batas). Halimbawa, kung ang English ay walang opisyal na batas sa isang bansa pero ito ang ginagamit ng halos lahat ng korte at paaralan, ito ang de facto na wika doon.
+ * De jure
+   * Definition: Pariralang Latin na nangangahulugang "by law"—isang bagay na opisyal na kinikilala at itinatag ng batas, kahit hindi ito laging nasusunod sa totoong buhay.
+   * Paliwanag: Halimbawa, ang Filipino ay ating de jure na pambansang wika ayon sa Konstitusyon ng 1987.
+ * Dichotomy
+   * Definition: Ang paghahati o malinaw na pagkakaiba sa pagitan ng dalawang ganap na magkasalungat o magkahiwalay na bagay o ideya.
+   * Paliwanag: Halimbawa ng dichotomy ang liwanag at dilim, mabuti at masama, o theory vs practice. (Kapag pinipilit ka ng isang tao na mamili lang sa dalawang extremes kahit may gitnang opsyon naman, tinatawag itong false dichotomy.)
+ * Dystopia
+   * Definition: Isang kathang-isip (fictional) na lipunan kung saan sobrang sama ng pamumuhay—puno ng pang-aapi, kahirapan, pagkontrol ng gobyerno, o pagkasira ng kalikasan.
+   * Paliwanag: Kabaligtaran ito ng utopia (perpektong lipunan). Sikat na halimbawa ng dystopian na kuwento ang The Hunger Games, 1984, at Black Mirror.
+Economics & Law
+ * Demand
+   * Definition: Sa ekonomiks, ang dami ng produkto o serbisyo na gusto at kayang bilhin ng mga mamimili sa iba't ibang presyo sa loob ng isang takdang panahon.
+   * Paliwanag: Kapag mataas ang demand (halimbawa, payong tuwing bumabagyo o jacket kapag malamig) pero konti lang ang supply, karaniwang tumataas ang presyo.
+ * Due Process
+   * Definition: Pangunahing karapatang legal na nagsisiguro na bago parusahan o alisan ng kalayaan/ari-arian ng gobyerno ang isang tao, kailangan muna siyang dumaan sa patas at tamang proseso ng batas.
+   * Paliwanag: Kabilang dito ang karapatang malaman kung ano ang akusasyon sa'yo, magkaroon ng abogado, at madinig ang panig mo sa korte—para hindi basta-basta magpakulong ang gobyerno nang walang imbestigasyon.
+
+Batch 5
+Science, Electronics & Computing
+ * Decentralization
+   * Definition: Ang proseso ng pag-alis ng kontrol mula sa iisang sentral na awtoridad at pamamahagi nito sa maraming magkakahiwalay na node, lugar, o grupo.
+   * Paliwanag: Sa teknolohiya, ito ang prinsipyo ng blockchain at peer-to-peer networks (walang iisang server na kayang magpabagsak sa buong sistema). Sa gobyerno, ito ang pagbibigay ng mas malaking kapangyarihan sa mga lokal na pamahalaan (LGU) imbes na nasa Manila lahat.
+ * Dehydration
+   * Definition: Kondisyon kung saan mas maraming tubig ang nawawala sa katawan (sa pamamagitan ng pawis, ihi, o pagtatae) kaysa sa pumapasok dito.
+   * Paliwanag: Kapag dehydrated ka, nagkukulang ng likido ang dugo para maayos na magdala ng oxygen at palamigin ang katawan—kaya nakakaramdam ng matinding uhaw, pagkahilo, pagkapagod, at madilaw na ihi.
+ * Derivative
+   * Definition: Sa calculus (matematika), ang sukat ng eksaktong bilis ng pagbabago (instantaneous rate of change) ng isang function sa isang partikular na punto.
+   * Paliwanag: Kung alam mo ang posisyon ng kotse mo bawat segundo, ang derivative nito ay ang bilis (speed) sa speedometer mo sa eksaktong sandaling iyon. Ginagamit din ito sa AI (gradient descent) para itama ang mga error.
+ * Distillation
+   * Definition: Proseso ng paghihiwalay ng mga sangkap sa isang pinaghalong likido sa pamamagitan ng pagpapakulo (para maging singaw) at pagpapalamig muli (condensation) upang maibalik sa purong likido.
+   * Paliwanag: Dahil magkaiba ang boiling point ng tubig at alkohol (o ng iba't ibang sangkap ng krudo), ito ang ginagamit sa paggawa ng distilled water, pabango, gasolina/diesel mula sa crude oil, at mga inuming may alkohol (tulad ng whiskey at lambanog).
+ * Domain
+   * Definition: Sa internet, ang natatangi at madaling tandaang pangalan ng isang website (tulad ng wikipedia.org o youtube.com).
+   * Paliwanag: Parang "street address" ng bahay mo sa internet—kapag nagpatayo ka ng website o negosyo online, bumibili ka ng domain name para madaling mahanap ng mga tao ang pahina mo.
+ * Driver (Device Driver)
+   * Definition: Isang maliit at espesyal na software na nagsisilbing "tagasalin" sa pagitan ng operating system (tulad ng Windows o Android) at ng isang pisikal na hardware (tulad ng printer, graphics card, o USB chip).
+   * Paliwanag: Kung wala ang tamang driver (halimbawa, CH340 USB driver para sa mga Arduino Uno clone), makikita ng laptop mong may nakasaksak pero hindi ito magkakaintindihan kaya hindi ka makakapag-upload ng code.
+Society, History & Culture
+ * Decree
+   * Definition: Isang opisyal na utos o batas na direktang inilalabas ng isang pinuno ng estado, monarko, o korte na may ganap na bisa.
+   * Paliwanag: Hindi ito laging dumadaan sa mahabang botohan ng Kongreso—madalas itong ginagamit bilang Executive Order o Presidential Decree para agad na ipatupad ang isang patakaran.
+ * Détente
+   * Definition: Salitang Pranses na nangangahulugang "relaxation"—ang paghupa o pagluwag ng matinding tensyon at galit sa pagitan ng dalawang magkalabang bansa.
+   * Paliwanag: Sikat itong ginamit noong 1970s sa Cold War nang pansamantalang nag-usap at nagkasundo ang US at Soviet Union upang limitahan ang dami ng nuclear weapons.
+ * Doppelgänger
+   * Definition: Salitang Aleman na nangangahulugang "double-goer"—isang taong eksaktong kamukha mo kahit hindi mo siya kakambal o kamag-anak.
+   * Paliwanag: Sa mga alamat at pelikulang horror, madalas itong itinuturing na masamang pangitain, pero sa totoong buhay, posible talagang mayroon kang "look-alike" sa ibang panig ng mundo dahil sa limitadong kombinasyon ng hugis ng mukha ng tao.
+ * Drought
+   * Definition: Isang napakatagal na panahon ng kakulangan sa ulan sa isang lugar na nagdudulot ng matinding tagtuyot, kakulangan sa tubig, at pagkamatay ng mga pananim.
+   * Paliwanag: Sa Pilipinas, madalas itong nangyayari kapag may El Niño—bumababa ang tubig sa mga dam, nabibitak ang lupa sa palayan, at nagkakaroon ng water interruption at pagmahal ng bigas.
+Economics & Law
+ * Deregulation
+   * Definition: Ang pagbawas o pag-alis ng mga mahigpit na batas at kontrol ng gobyerno sa isang industriya upang lumakas ang kompetisyon at pumasok ang mas maraming pribadong negosyo.
+   * Paliwanag: Sa Pilipinas, sikat na halimbawa ang pag-deregulate ng industriya ng telecommunications at langis noong 1990s—pumasok ang maraming brand kaya dumami ang pagpipilian, bagaman pinagdedebatehan pa rin ang presyo at serbisyo.
+ * Diversification
+   * Definition: Estratehiya sa pag-iinvest o negosyo kung saan ikinakalat mo ang pera sa iba't ibang uri ng asset o produkto upang mabawasan ang panganib (risk).
+   * Paliwanag: Ito ang prinsipyong "don't put all your eggs in one basket." Kung bumagsak ang isang stock o negosyo mo, hindi mauubos ang lahat ng ipon mo dahil kumikita pa rin ang ibang investment mo.
+
+Batch 6
+Science, Electronics & Computing
+ * Data Mining
+   * Definition: Proseso ng pagsusuri ng napakalaking koleksyon ng data upang makahanap ng mga nakatagong pattern, ugnayan, o trend na makakatulong sa paggawa ng desisyon.
+   * Paliwanag: Ginagamit ito ng mga shopping app (tulad ng Lazada/Shopee) para malaman na kapag bumili ka ng kape, malamang bibili ka rin ng asukal o mug—kaya iyon ang lumalabas sa rekomendasyon mo.
+ * Dementia
+   * Definition: Pangkalahatang tawag sa pagbaba ng kakayahang mag-isip, makaalala, at magdesisyon na sapat na malubha para makagulo sa pang-araw-araw na buhay.
+   * Paliwanag: Hindi ito normal na bahagi ng pagtanda. Ang pinakakaraniwang sanhi nito ay ang Alzheimer's disease—kung saan unti-unting nalilimutan ng pasyente ang mga bagong pangyayari, pangalan, at kahit mga pamilyar na lugar.
+ * Digital-to-Analog Converter (DAC)
+   * Definition: Elektronikong chip o circuit na ginagawang tuloy-tuloy na analog signal (tulad ng tunog o musika) ang mga numerong 0 at 1 (digital data).
+   * Paliwanag: Kabaligtaran ito ng ADC. Ito ang nasa loob ng smartphone, laptop, at audio player mo: binabasa nito ang digital na .mp3 file at ginagawa itong totoong alon ng kuryente para mapatugtog ng earphones o speaker mo.
+ * Dipole
+   * Definition: Isang sistema na may dalawang magkasalungat na polo (poles)—isang positive (+) at isang negative (-), o North at South—na may pagitan sa isa't isa.
+   * Paliwanag: Magandang halimbawa nito ang magnet (may North at South pole), isang simpleng antenna, o kahit ang molekula ng tubig (H₂O) kung saan bahagyang positive ang hydrogen side at bahagyang negative ang oxygen side.
+ * Drag
+   * Definition: Sa aerodynamics at physics, ang puwersang lumalaban o pumipigil sa galaw ng isang bagay habang dumadaan ito sa hangin o tubig (air/fluid resistance).
+   * Paliwanag: Subukan mong ilabas ang kamay mo sa bintana ng mabilis na kotse—ang hangin na tumutulak sa kamay mo pabalik ay ang drag. Kaya patulis ang unahan ng eroplano, bullet train, at racing car para paliitin ito.
+ * Dynamic RAM (DRAM)
+   * Definition: Uri ng mabilis at temporary memory (ang pangunahing RAM ng computer at smartphone) na kailangang paulit-ulit na i-refresh libo-libong beses bawat segundo para hindi mawala ang data.
+   * Paliwanag: Dahil mabilis itong mawalan ng laman kapag pinatay ang kuryente (volatile), dito lang inilalagay ang mga app na kasalukuyang nakabukas; ang mga permanenteng file mo naman ay naka-save sa SSD o hard drive.
+Society, History & Culture
+ * Deadlock
+   * Definition: Sitwasyon kung saan walang pag-usad dahil parehong ayaw magbigay ng dalawang magkatunggaling panig o pantay ang boto at walang manalo.
+   * Paliwanag: Sa operating systems, nangyayari rin ang deadlock kapag dalawang program ang naghihintay sa isa't isa kaya tuluyang nagyeyelo (freeze) ang system.
+ * Demilitarized Zone (DMZ)
+   * Definition: Isang lugar o hangganan sa pagitan ng dalawa o higit pang magkalabang bansa kung saan ipinagbabawal ng kasunduan ang anumang hukbo, armas, o base militar.
+   * Paliwanag: Ang pinakasikat na halimbawa nito sa mundo ay ang Korean DMZ na naghahati sa North Korea at South Korea mula noong 1953.
+ * Diglossia
+   * Definition: Sitwasyon sa isang lipunan kung saan gumagamit ang mga tao ng dalawang magkaibang wika o antas ng wika sa magkahiwalay na sitwasyon: isang "high" (pormal sa gobyerno, simbahan, o akademya) at isang "low" (impormal sa bahay at kalsada).
+   * Paliwanag: Makikita ito sa maraming bansa sa Middle East (Modern Standard Arabic sa balita vs Egyptian/Gulf Arabic sa kanto), at may hawig din sa gamit natin ng pormal na English/Filipino sa opisina at kaswal na Taglish sa bahay.
+ * Dualism
+   * Definition: Pilosopikal na pananaw na ang realidad o ang tao ay binubuo ng dalawang magkaibang pangunahing bahagi (halimbawa: isip/kaluluwa at katawan).
+   * Paliwanag: Pinakasikat dito si René Descartes, na naniwalang ang pisikal na katawan ay parang makina, pero ang isip ay hiwalay at hindi gawa sa pisikal na matter.
+Economics & Law
+ * Deadweight Loss
+   * Definition: Ang nasasayang na halaga o pagkalugi sa ekonomiya kapag hindi naabot ng merkado ang balanse dahil sa sobrang taas na buwis, price ceiling/floor, o monopoly.
+   * Paliwanag: Halimbawa, kung nagpatong ang gobyerno ng napakataas na buwis sa isang produkto, hindi na bumibili ang mga customer at hindi na rin nagbebenta ang tindahan—nawawala ang parehong kita at kasiyahan na dapat sana ay nangyari.
+ * Deed
+   * Definition: Isang pormal at nakasulat na legal na dokumento na nagpapatunay at naglilipat ng pagmamay-ari ng isang lupa, bahay, o ari-arian (real estate).
+   * Paliwanag: Pinakapamilyar sa Pilipinas ang Deed of Absolute Sale—ang kontratang pinipirmahan ng nagbebenta at bumibili sa harap ng notaryo bago maiproseso ang bagong titulo ng lupa sa Registry of Deeds.
+
+Batch 7
+Science, Electronics & Computing
+ * Dark Web
+   * Definition: Isang nakatagong bahagi ng internet na hindi lumalabas sa mga karaniwang search engine (tulad ng Google) at kailangan ng espesyal na software (gaya ng Tor browser) para ma-access nang anonymous.
+   * Paliwanag: Ginagamit ito sa mga legal na bagay (tulad ng mga journalist at whistleblower na gusto ng privacy sa mahigpit na bansa), pero kilala rin ito dahil dito nagtatago ang ilang ilegal na black market at hacker.
+ * Defibrillator
+   * Definition: Medikal na device na nagpapadala ng kontroladong electric shock sa dibdib upang ibalik sa normal na tibok ang pusong biglang tumigil o nagulo ang ritmo (cardiac arrest).
+   * Paliwanag: Makikita ang mga portable na bersyon nito (AED – Automated External Defibrillator) sa mga mall, airport, at opisina—nagsasalita ito at nagbibigay ng step-by-step na instruksyon para makapagligtas ng buhay kahit hindi doktor.
+ * Dengue
+   * Definition: Sakit na dulot ng virus na naipapasa sa tao sa pamamagitan ng kagat ng babaeng lamok na Aedes aegypti (na kadalasang nangangagat sa umaga at hapon).
+   * Paliwanag: Karaniwan itong nagdudulot ng mataas na lagnat, pananakit ng katawan at likod ng mata, at pagbaba ng platelets sa dugo. Dahil walang direktang gamot na pumapatay sa virus, ang pangunahing lunas ay sapat na tubig, pahinga, at pag-monitor sa ospital.
+ * DHCP (Dynamic Host Configuration Protocol)
+   * Definition: Network protocol sa mga Wi-Fi router na awtomatikong nagbibigay ng IP address sa bawat device (cellphone, laptop, smart TV) na kumokonekta sa network.
+   * Paliwanag: Parang receptionist sa hotel na agad nagbibigay ng bakanteng room number (192.168.1.x) pagpasok mo—para hindi mo na kailangang i-type nang mano-mano ang IP settings sa phone mo tuwing kokonekta sa Wi-Fi.
+ * Differential Gear
+   * Definition: Mekanikal na sistema ng mga gear sa mga sasakyan na nagpapahintulot sa kaliwa at kanang gulong na umikot sa magkaibang bilis habang pinapasa pa rin ang lakas mula sa makina.
+   * Paliwanag: Napakahalaga nito kapag lumiliko ang kotse: ang gulong sa labas ng liko ay mas malayo ang tinatakbo kaya kailangan nitong umikot nang mas mabilis kaysa sa gulong sa loob.
+ * Doping (Semiconductor)
+   * Definition: Sa electronics manufacturing, ang sinasadyang pagdadagdag ng napakaliit na dami ng ibang element (impurities) sa purong silicon upang baguhin ang electrical conductivity nito.
+   * Paliwanag: Ito ang sikreto kung paano nagagawa ang P-type at N-type silicon na bumubuo sa lahat ng diode, transistor, LED, at microprocessor sa buong mundo.
+Society, History & Culture
+ * Decimation
+   * Definition: Sa modernong gamit, ang pagkawasak o pagkapatay ng malaking bahagi ng isang populasyon o hukbo.
+   * Paliwanag: Orihinal itong galing sa sinaunang Roman army bilang napakalupit na parusa kung saan isa sa bawat sampung sundalo (deci- = 10) ang pinapatay ng sarili nilang mga kasama kapag naduwag o nag-aklas ang buong yunit.
+ * Deism
+   * Definition: Pilosopikal na paniniwala na may Lumikha (Diyos) na gumawa ng uniberso at mga batas ng kalikasan, pero hindi na ito nakikialam sa mga pang-araw-araw na pangyayari, himala, o panalangin.
+   * Paliwanag: Madalas itong ikumpara sa isang "watchmaker" na gumawa ng relo, sinusi ito, at hinayaan na lang tumakbo mag-isa.
+ * Dissent
+   * Definition: Ang pampubliko o pormal na pagpapahayag ng hindi pagsang-ayon sa isang opisyal na patakaran, desisyon, o opinyon ng nakararami.
+   * Paliwanag: Sa isang malusog na demokrasya, mahalaga ang dissent (tulad ng dissenting opinion ng isang judge sa Korte Suprema) dahil tinitiyak nito na nasusuri ang lahat ng anggulo bago magdesisyon.
+ * Dossier
+   * Definition: Isang kumpletong folder o koleksyon ng mga dokumento, report, at impormasyon tungkol sa isang partikular na tao, kaso, o paksa.
+   * Paliwanag: Pamilyar ito sa mga palabas na spy o imbestigasyon—isang file na naglalaman ng background check, litrato, at kasaysayan ng isang subject.
+Economics & Law
+ * Devaluation
+   * Definition: Opisyal na pagpapababa ng gobyerno o central bank sa halaga ng sarili nitong currency kumpara sa ibang pera (tulad ng US Dollar).
+   * Paliwanag: Ginagawa ito minsan para maging mas mura at mabili ang mga exports ng bansa sa abroad—pero ang kapalit ay mas nagiging mahal naman ang mga imported na produkto (tulad ng gasolina at gatas) para sa mga lokal.
+ * Double Jeopardy
+   * Definition: Legal na proteksyon sa batas na nagbabawal na litisin o parusahan nang dalawang beses ang isang tao para sa eksaktong parehong krimen matapos na siyang mapawalang-sala (acquit) o mahatulan.
+   * Paliwanag: Kung napatunayan na ng korte na not guilty ka sa isang kaso, hindi na pwedeng ulitin ng tagausig ang parehong kaso kahit may lumabas pang bagong ebidensya—proteksyon ito para hindi habang-buhay na gipitin ng estado ang isang mamamayan.
+
+Batch 8
+Science, Electronics & Computing
+ * Data Packet
+   * Definition: Isang maliit at nakabalot na bahagi ng data na hinahati mula sa mas malaking file upang maipadala nang mabilis at ligtas sa loob ng internet o computer network.
+   * Paliwanag: Kapag nag-download ka ng malaking video, hindi ito ipinapadala bilang isang buong bloke—hinahati ito sa libo-libong maliliit na packet (bawat isa ay may address ng nagpadala at tatanggap), at muling binubuo nang tama pagdating sa phone mo.
+ * Deadband
+   * Definition: Sa engineering at sensor control, isang maliit na saklaw ng pagbabago kung saan walang aksyon o output na ginagawa ang sistema.
+   * Paliwanag: Ginagamit ito para hindi mag-flicker o manginig ang motor/relay. Halimbawa, sa thermostat ng aircon na naka-set sa 24 °C, hindi ito agad magbubukas/papatay sa 24.1 °C at 23.9 °C—may maliit itong deadband (gaya ng 23.5–24.5 °C) para hindi masira ang compressor.
+ * Dew Point
+   * Definition: Ang temperatura kung kailan kailangang palamigin ang hangin (sa parehong pressure) upang maging saturated sa moisture at magsimulang mamuo bilang hamog (dew) o ulap.
+   * Paliwanag: Ito ang dahilan kung bakit basa ang damuhan sa madaling araw kahit hindi naman umulan—bumaba ang temperatura sa gabi hanggang sa dew point kaya namuo ang tubig sa hangin.
+ * Diaphragm
+   * Definition: Malawak at hugis-simboryong kalamnan sa ibaba ng baga na pangunahing responsable sa paghinga ng tao at mammals.
+   * Paliwanag: Kapag lumalanghap ka, bumababa ang diaphragm para lumaki ang espasyo ng dibdib at humigop ng hangin ang baga. Kapag nag-i-spasm ito nang hindi sinasadya, doon nagkakaroon ng sinok (hiccups).
+ * Diffraction
+   * Definition: Ang pagbaliko o pagkalat ng mga alon (tulad ng liwanag, tunog, o Wi-Fi signal) kapag dumadaan sila sa maliit na butas o sa gilid ng isang harang.
+   * Paliwanag: Ito ang dahilan kung bakit naririnig mo pa rin ang boses ng tumatawag sa'yo mula sa kabilang kwarto kahit nakabukas lang nang kaunti ang pinto—kumakalat ang sound waves paglabas sa siwang.
+ * Docker
+   * Definition: Sikat na open-source platform na ginagamit ng mga programmer upang gumawa, mag-deploy, at magpatakbo ng mga application sa loob ng magaan at nakahiwalay na containers.
+   * Paliwanag: Nakakatulong ito para hindi mag-away ang magkaibang bersyon ng software sa iisang server—bawat app ay may sariling maliit at malinis na "kahon" na may kumpletong gamit para tumakbo.
+Society, History & Culture
+ * Decadent
+   * Definition: Nagpapakita ng labis na luho, pagkasira ng moralidad, o pagpapakasasa sa sarap; madalas ding ginagamit sa pagkain bilang ibig sabihin ng sobrang sarap at rich (gaya ng decadent chocolate cake).
+   * Paliwanag: Nakadepende sa konteksto: negatibo ito sa kasaysayan at politika, pero napakasarap pakinggan kapag nasa menu ng dessert!
+ * Demarcation
+   * Definition: Ang malinaw na pagtatakda ng hangganan o linya sa pagitan ng dalawang bansa, lupa, o tungkulin ng magkaibang departamento.
+   * Paliwanag: Halimbawa, ang Treaty of Tordesillas noong 1494 ay naglagay ng demarcation line sa mapa ng mundo para hatiin ang mga teritoryong pwedeng sakupin ng Spain at Portugal.
+ * Denomination
+   * Definition: Isang kinikilalang sangay o sub-group sa loob ng isang malaking relihiyon (tulad ng Katoliko, Protestante, at Baptist sa Kristiyanismo); sa pera, ang halaga ng isang papel o barya (tulad ng ₱20, ₱100, ₱500, ₱1000).
+   * Paliwanag: Kung magpapapalit ka ng "smaller denominations" sa bangko, ibig sabihin ay humihingi ka ng mas maliliit na bill (tulad ng tig-₱50 o ₱100 imbes na buong ₱1,000).
+ * Dramaturgy
+   * Definition: Ang teorya at sining ng pagbuo, pag-aaral, at pagtatanghal ng isang dula o kuwento sa teatro at pelikula.
+   * Paliwanag: Sa sociology, ginagamit din ito ni Erving Goffman para ipaliwanag na ang pang-araw-araw na buhay ay parang entablado—iba ang kilos natin sa "front stage" (harap ng ibang tao) at iba sa "back stage" (kapag mag-isa na lang tayo).
+Economics & Law
+ * Depository
+   * Definition: Isang institusyon (tulad ng bangko o vault) kung saan ligtas na itinatago o idinedeposito ang pera, mahahalagang dokumento, o ginto.
+   * Paliwanag: Halimbawa nito ang mga bangkong nagbabantay sa ipon ng tao o mga central depository na humahawak sa opisyal na record ng mga binili mong stocks at bonds.
+ * Discretionary Income
+   * Definition: Ang halaga ng pera na natitira sa sahod mo matapos mong mabayaran ang lahat ng buwis at pangunahing pangangailangan (upa, pagkain, tubig, kuryente).
+   * Paliwanag: Ito ang perang malaya mong magagamit para sa savings, investment, bakasyon, gadgets, o kape—iba ito sa disposable income (sahod minus buwis lang, bago pa ibawas ang bills).
+
+Batch 9
+Science, Electronics & Computing
+ * Darkroom
+   * Definition: Isang silid na ganap na madilim (may pulang o amber safelight lamang) na ginagamit sa tradisyonal na film photography upang i-develop ang mga litrato mula sa film roll.
+   * Paliwanag: Sensitibo kasi sa normal na liwanag ang photographic film at papel—kapag na-expose sa ilaw ng bumbilya bago maligo ng kemikal, magiging purong itim o puti lang ang litrato.
+ * Data Loss
+   * Definition: Sitwasyon kung saan ang mahalagang impormasyon o file sa computer, cellphone, o server ay nabura, nasira (corrupted), o hindi na mabasa dahil sa virus, pagkasira ng drive, o pagkakamali ng tao.
+   * Paliwanag: Kaya laging inirerekomenda ang 3-2-1 backup rule: 3 kopya ng data, sa 2 magkaibang uri ng storage, at 1 kopya na nasa labas (offsite o cloud).
+ * Decoupling Capacitor
+   * Definition: Maliit na capacitor (karaniwang 0.1 µF / 100 nF ceramic) na inilalagay nang napakalapit sa power pin (VCC at GND) ng isang IC o microcontroller upang alisin ang biglaang voltage spike o ingay (noise).
+   * Paliwanag: Katulad ng bypass capacitor, parang maliit na "shock absorber" ito ng kuryente para manatiling kalmado at hindi mag-reset ang chip kapag mabilis na nagbubukas-sara ang mga internal transistor nito.
+ * Deoxyribose
+   * Definition: Isang uri ng simpleng 5-carbon sugar na bumubuo sa "gulugod" (backbone) ng molekulang DNA.
+   * Paliwanag: Dito nanggaling ang letrang "D" sa DNA (Deoxyribonucleic Acid). Kung ikukumpara sa hagdan, ang deoxyribose at phosphate ang dalawang mahabang hawakan sa magkabilang gilid.
+ * Duct Tape
+   * Definition: Napakatibay at waterproof na adhesive tape na gawa sa tela (cloth scrim) at binalutan ng polyethylene plastic.
+   * Paliwanag: Naimbento ito noong World War II para isara ang mga kahon ng bala laban sa tubig. Sikat ito dahil napakadaling punitin gamit lang ang kamay at sobrang dikit kaya ginagamit sa mabilisang pagkumpuni ng halos kahit ano.
+ * Dwarf Planet
+   * Definition: Isang celestial body na umiikot sa araw at sapat ang gravity para maging bilog, pero hindi pa nito nalilinis ang paligid ng orbit nito mula sa ibang maliliit na bato.
+   * Paliwanag: Ang pinakasikat na halimbawa nito ay si Pluto—tinanggal ito sa listahan ng 8 pangunahing planeta noong 2006 at inilipat sa kategoryang dwarf planet (kasama sina Ceres, Eris, at Makemake).
+Society, History & Culture
+ * Deacon
+   * Definition: Isang opisyal na ministro o tagapaglingkod sa iba't ibang denominasyong Kristiyano (tulad ng Katoliko at Protestante) na tumutulong sa pari o pastor sa mga gawain ng simbahan at pagtulong sa komunidad.
+   * Paliwanag: Galing ito sa salitang Greek na diakonos, na nangangahulugang "tagapaglingkod" o "katulong."
+ * Defeatism
+   * Definition: Ugali o pananaw ng pagtanggap ng pagkatalo bago pa man magsimula o nang hindi man lang sumusubok lumaban.
+   * Paliwanag: Halimbawa: "Huwag na tayong mag-apply diyan, siguradong hindi naman tayo matatanggap." Iyan ay defeatism na humaharang sa sariling pag-unlad.
+ * Diatribe
+   * Definition: Isang mahaba, malakas, at napakatalim na talumpati o sulatin na puno ng galit at pambabatikos laban sa isang tao, institusyon, o ideya.
+   * Paliwanag: Kung minsan ay tinatawag din itong rant—hindi kalmadong debate, kundi sunod-sunod na pagpuna.
+ * Dinosaurs
+   * Definition: Malawak na grupo ng mga sinaunang reptilya na naghari sa lupa ng Earth sa loob ng mahigit 160 milyong taon (noong Mesozoic Era).
+   * Paliwanag: Bagaman karamihan sa kanila (tulad ng T. rex at Triceratops) ay naubos nang tumama ang malaking asteroid 66 milyong taon na ang nakalipas, ang mga ibon ngayon ay direktang inapo ng maliliit at may-balahibong dinosaur (theropods)!
+Economics & Law
+ * Deduction (Tax Deduction)
+   * Definition: Isang legal na gastusin na ibinabawas sa kabuuang kita (gross income) bago kuwentahin kung magkano ang babayarang buwis.
+   * Paliwanag: Kung ang kita mo ay ₱500,000 at may pinapayagang ₱100,000 na deduction (tulad ng mga gastos sa negosyo), sa ₱400,000 na lang kukunin ang buwis mo kaya mas maliit ang babayaran mo.
+ * Due Diligence
+   * Definition: Ang masusing pagsisiyasat, pag-audit, at pag-check ng lahat ng facts, kontrata, at panganib bago pumirma sa isang malaking kasunduan o mag-invest sa negosyo.
+   * Paliwanag: Kung bibili ka ng segunda-manong kotse o lupa, ang due diligence ay ang pagpapa-check ng makina sa mekaniko at pag-verify ng titulo sa gobyerno para hindi ka maloko.
+
+Batch 10
+Science, Electronics & Computing
+ * Dark Current
+   * Definition: Napakaliit na electrical current na patuloy pa ring dumadaloy sa loob ng light sensor (tulad ng camera sensor o solar panel) kahit ganap na madilim at walang liwanag na tumatama dito.
+   * Paliwanag: Ito ang sanhi ng digital noise (maliliit na butil o kulay na tuldok) sa mga litratong kinunan mo sa gabi—lalo na kapag mainit ang sensor o sobrang taas ng ISO.
+ * Decompiler
+   * Definition: Computer program na ginagawa ang kabaligtaran ng compiler—sinusubukan nitong ibalik ang machine code (binary file) patungo sa source code na mababasa ng tao.
+   * Paliwanag: Ginagamit ito ng mga cybersecurity researcher para suriin kung may nakatagong virus ang isang kahina-hinalang .exe o .apk app nang hindi kailangan ang orihinal na code ng gumawa.
+ * Defragmentation
+   * Definition: Proseso ng pag-aayos ng mga kalat-kalat na piraso ng files sa loob ng lumang hard disk drive (HDD) upang maging magkadikit at mas mabilis mabasa ng drive head.
+   * Paliwanag: Parang pag-aayos ng mga pahina ng librong nagkahiwa-hiwalay sa magkakaibang istante para mabasa mo nang tuloy-tuloy. (Paalala: hindi ito kailangan at hindi dapat gawin sa modernong SSD dahil nakakapagpabilis lang ito ng pagluma ng flash memory.)
+ * Dehumidifier
+   * Definition: Electrical appliance na nag-aalis ng sobrang moisture (halumigmig) sa hangin sa loob ng isang kwarto.
+   * Paliwanag: Kapag tag-ulan o napaka-humid sa Pilipinas, tinutulungan ng dehumidifier na maiwasan ang amag (mold), mabahong amoy, at paninira ng mga electronic gadget o gitara na sensitibo sa halumigmig.
+ * Digital Signature
+   * Definition: Isang mathematical scheme (gamit ang cryptography) na nagpapatunay na ang isang digital na mensahe, software update, o PDF file ay totoong galing sa nagpadala at hindi binago sa daan.
+   * Paliwanag: Mas ligtas ito kaysa sa na-scan na pirma sa papel dahil kahit isang comma lang ang baguhin ng hacker sa dokumento, agad mawawalan ng bisa ang digital signature.
+ * Doppler Radar
+   * Definition: Espesyal na radar na gumagamit ng Doppler effect upang sukatin hindi lang ang lokasyon ng ulan o bagyo, kundi pati ang bilis at direksyon ng galaw nito.
+   * Paliwanag: Ito ang ginagamit ng mga weather agency (tulad ng PAGASA) para makita sa color-coded mapa kung gaano kalakas ang buhos ng ulan at kung saang lugar tatama ang mata ng bagyo.
+Society, History & Culture
+ * Decalogue
+   * Definition: Isang opisyal na listahan ng sampung pangunahing batas o tuntunin—pinakakilala bilang ang Ten Commandments (Sampung Utos) sa Bibliya.
+   * Paliwanag: Galing ito sa salitang Greek na deka (sampu) at logos (salita). Ginagamit din ito sa modernong panahon para sa mga listahan ng 10 gintong aral sa isang propesyon o organisasyon.
+ * Demotic
+   * Definition: Tumutukoy sa pang-araw-araw at simpleng wika ng mga ordinaryong tao (kumpara sa pormal na wika ng simbahan o gobyerno); sikat din bilang isa sa tatlong sulat sa Rosetta Stone ng sinaunang Egypt.
+   * Paliwanag: Kung ang hieroglyphics ay para sa mga templo at libingan ng Paraon, ang demotic naman ang mabilis at simpleng sulat ng mga Egyptian para sa kontrata at liham noon.
+ * Diatonic
+   * Definition: Sa musika, tumutukoy sa isang karaniwang musical scale na binubuo ng pitong natural na nota (tulad ng Do-Re-Mi-Fa-Sol-La-Ti).
+   * Paliwanag: Sa piano, kapag tinugtog mo lang ang mga puting keys simula sa C hanggang sa susunod na C, iyon ang C Major diatonic scale—ito ang pundasyon ng karamihan ng mga pop, folk, at classical na kanta.
+ * Diplomatic Immunity
+   * Definition: Prinsipyo sa international law na nagpoprotekta sa mga foreign diplomat (tulad ng ambassador) laban sa pagkaaresto o paglilitis sa ilalim ng batas ng bansang pinagtatrabahuhan nila.
+   * Paliwanag: Ginawa ito para hindi magamit ng isang gobyerno ang pulisya o korte upang takutin ang kinatawan ng ibang bansa kapag may mainit na alitan sa pagitan nila.
+Economics & Law
+ * Deadbeat
+   * Definition: Impormal na tawag sa isang taong sadyang umiiwas sa pagbabayad ng kanyang mga utang o legal na responsibilidad (tulad ng child support).
+   * Paliwanag: Iba ito sa taong naghihirap at walang kakayahang magbayad—ang deadbeat ay may paraan sana o pwedeng makipag-ayos, pero tinatakbuhan na lang talaga ang obligasyon niya.
+ * Dumping
+   * Definition: Sa international trade, ang pagbebenta ng isang kompanya o bansa ng napakaraming produkto sa ibang bansa sa mas mababang presyo kaysa sa presyo nito sa sarili nilang bayan (o mas mababa pa sa gastos ng paggawa).
+   * Paliwanag: Ginagawa ito minsan para "patayin" at palugihin ang mga lokal na negosyo sa bansang pinagbebentahan; kapag wala nang kalaban, saka sila magtataas ng presyo.
+
+Batch 11
+Science, Electronics & Computing
+ * Deadlock (Computing)
+   * Definition: Sitwasyon sa operating system o database kung saan dalawa o higit pang program ang habang-buhay na naghihintay sa isa't isa upang palayain ang isang resource (tulad ng file o memory), kaya pareho silang natitigil.
+   * Paliwanag: Parang dalawang taong magkasalubong sa makipot na pasilyo na parehong ayaw tumabi hangga't hindi tumatabi ang isa—walang makakagalaw hanggang may isang mag-reset o mag-kill ng proseso.
+ * Deuterium
+   * Definition: Isang matatag na isotope ng hydrogen (kilala bilang "heavy hydrogen") na may isang proton at isang neutron sa nucleus nito (kumpara sa normal na hydrogen na walang neutron).
+   * Paliwanag: Kapag pinagsama ito sa oxygen, nabubuo ang heavy water (D₂O) na ginagamit sa mga nuclear reactor at mga eksperimento sa nuclear fusion.
+ * Diastole
+   * Definition: Ang yugto sa tibok ng puso kung kailan nagpapahinga at lumuluwag ang mga kalamnan ng puso upang mapuno muli ito ng dugo (kabaligtaran ng systole).
+   * Paliwanag: Sa blood pressure reading na 120/80, ang 80 (diastolic) ay ang presyon ng dugo sa ugat habang nagpapahinga ang puso sa pagitan ng bawat tibok.
+ * Differential Signal
+   * Definition: Paraan ng pagpapadala ng signal gamit ang dalawang wire na nagdadala ng magkasalungat na kopya ng signal (isa positive, isa inverted/negative) upang mabura ang electrical noise.
+   * Paliwanag: Ito ang dahilan kung bakit kaya ng USB, Ethernet LAN cable, at HDMI na magpadala ng napakabilis na data sa mahabang wire nang hindi nagugulo ng interference mula sa kuryente o Wi-Fi.
+ * Direct Memory Access (DMA)
+   * Definition: Feature sa mga computer at microcontroller na nagpapahintulot sa isang hardware device (tulad ng SSD o sound card) na direktang magbasa at magsulat sa RAM nang hindi na dinadaan at inaabala ang CPU.
+   * Paliwanag: Dahil hindi na kailangang i-micromanage ng CPU ang bawat byte na inililipat, nakakapag-focus ito sa pagpapatakbo ng mga app habang mabilis na nagko-copy ng files sa background.
+ * Dry Ice
+   * Definition: Ang solidong anyo ng carbon dioxide (CO₂) na may temperaturang -78.5 °C—hindi ito natutunaw bilang tubig kundi dumidiretso sa anyong gas (sublimation).
+   * Paliwanag: Ginagamit ito sa pagbiyahe ng ice cream at bakuna nang hindi nababasa ang kahon, at sa paggawa ng makapal na usok/fog effect sa mga stage show at pelikula.
+Society, History & Culture
+ * Dead Sea
+   * Definition: Isang salt lake sa pagitan ng Jordan at Israel na nasa pinakamababang lupa sa ibabaw ng Earth at halos 10 beses na mas maalat kaysa sa karaniwang dagat.
+   * Paliwanag: Dahil sa sobrang alat, halos walang isda o halaman ang mabubuhay dito (kaya tinawag na Dead Sea), at napakataas ng density ng tubig kaya kusang lulutang ka nang walang kahirap-hirap kahit hindi ka marunong lumangoy!
+ * Debut
+   * Definition: Ang kauna-unahang pampublikong pagpapakita, pagtatanghal, o paglabas ng isang artista, atleta, album, o produkto.
+   * Paliwanag: Sa kulturang Pilipino, pinakasikat ito bilang pormal na selebrasyon ng 18th birthday ng isang dalaga bilang pagpapakilala sa kanyang pagpasok sa pagiging ganap na babae (adult).
+ * Detritus
+   * Definition: Mga naiwang pira-piraso, durog na bato, basura, o nabubulok na labi ng mga patay na halaman at hayop.
+   * Paliwanag: Sa ecosystem ng ilog at karagatan, ang detritus ang pagkain ng mga decomposer (tulad ng bulate, alimasag, at bacteria) na nagbabalik ng sustansya sa kalikasan.
+ * Doctrine
+   * Definition: Isang pormal na hanay ng mga opisyal na paniniwala, prinsipyo, o patakaran na itinuturo at sinusunod ng isang relihiyon, gobyerno, militar, o legal na sistema.
+   * Paliwanag: Halimbawa nito ang mga opisyal na turo ng isang simbahan (religious doctrine) o ang military doctrine na nagtatakda kung paano kikilos ang hukbo ng isang bansa.
+Economics & Law
+ * Deferral
+   * Definition: Ang pagpapaliban o pag-urong ng isang obligasyon, bayarin, o pangyayari patungo sa mas huling petsa nang hindi ito kinakansela.
+   * Paliwanag: Halimbawa, kapag binigyan ka ng bangko ng loan payment deferral dahil sa bagyo o krisis, hindi binura ang utang mo—inilipat lang sa susunod na buwan ang takdang araw ng pagbabayad.
+ * Direct Tax
+   * Definition: Uri ng buwis na direktang binabayaran ng tao o kompanya mismo sa gobyerno at hindi pwedeng ipasa sa iba.
+   * Paliwanag: Halimbawa nito ang Income Tax (galing sa sahod mo) at Real Property Tax (amilyar sa lupa). Kabaligtaran ito ng indirect tax (tulad ng VAT), na kasama sa presyo ng bilihin at ipinapasa ng tindahan sa mamimili.
+
+Batch 12
+Science, Electronics & Computing
+ * Dark Fiber
+   * Definition: Mga fiber-optic cable na nakabaon na sa lupa o poste pero hindi pa ginagamit (unlit)—nakalaan para sa hinaharap na demand ng internet at telecom.
+   * Paliwanag: Tinawag itong "dark" dahil wala pang laser light (data) na dumadaan sa loob nito. Kapag dumami na ang user ng isang ISP o malaking kompanya, uupahan at "sisindihan" nila ang mga cable na ito imbes na maghukay pa ng bagong kalsada.
+ * Data Scraping (Web Scraping)
+   * Definition: Awtomatikong pagkuha o pangongolekta ng data mula sa mga website gamit ang computer script o bot.
+   * Paliwanag: Ginagamit ito ng mga search engine (tulad ng Google) para i-index ang web, o ng mga researcher para magkumpara ng presyo ng produkto—pero labag ito sa rules ng ilang website kapag kumukuha ng pribadong data nang walang pahintulot.
+ * Digital Logic
+   * Definition: Ang pangunahing sangay ng electronics na gumagamit ng logic gates (AND, OR, NOT, XOR) at binary numbers (0 at 1) upang magproseso ng impormasyon.
+   * Paliwanag: Ito ang pinaka-building block ng lahat ng CPU, memory, calculator, at Arduino—lahat ng kumplikadong laro o AI ay gawa lang sa bilyon-bilyong maliliit na logic gate na nagdedesisyon ng oo/hindi.
+ * Dislocation
+   * Definition: Sa medisina, ang pagkalihis o pagkatanggal ng isang buto mula sa tamang pwesto nito sa loob ng kasukasuan (joint); sa engineering, maliit na depekto sa pagkakaayos ng mga atom sa loob ng crystal o metal.
+   * Paliwanag: Pamilyar ito sa dislocated shoulder kapag nadulas o naaksidente—sobrang sakit ito at hindi dapat hinihila o pinipilit ibalik ng hindi doktor dahil pwedeng maputol ang ugat o litid.
+ * Dry Cell
+   * Definition: Uri ng baterya na gumagamit ng malapot na paste (electrolyte paste) sa loob sa halip na likido, kaya hindi ito tumatagas kahit ibaligtad.
+   * Paliwanag: Ito ang karaniwang AA, AAA, C, D, at 9V na baterya sa flashlight at remote control—kabaligtaran ng wet cell (gaya ng lumang baterya ng kotse na may tubig/acid sa loob).
+ * Dynamo
+   * Definition: Isang electrical generator na gumagawa ng Direct Current (DC) sa pamamagitan ng pag-ikot ng wire coil sa loob ng magnetic field.
+   * Paliwanag: Halimbawa nito ang maliit na bicycle dynamo na nakadikit sa gulong ng lumang bisikleta—habang pumepedal ka, umiikot ito at gumagawa ng kuryente para umilaw ang headlight mo nang walang baterya.
+Society, History & Culture
+ * Dakhma (Tower of Silence)
+   * Definition: Isang pabilog at nakataas na estruktura na ginamit sa sinaunang tradisyong Zoroastrian para sa sky burial (pag-iwan ng yumao sa ibabaw para sa mga ibon at araw).
+   * Paliwanag: Ayon sa paniniwala nila noon, sagrado ang lupa, tubig, at apoy kaya hindi dapat ito "dumihan" ng paglilibing o pagsunog ng bangkay.
+ * Diadem
+   * Definition: Isang uri ng sinaunang korona o headband na gawa sa ginto, pilak, o mamahaling bato na isinusuot ng mga hari, reyna, at maharlika.
+   * Paliwanag: Noong sinaunang Greece at Rome, ito ang simbolo ng pagiging pinuno o ng tagumpay sa labanan.
+ * Disenfranchisement
+   * Definition: Ang pag-alis o pagkakait sa isang tao o grupo ng kanilang karapatang bumoto o makilahok sa pamahalaan.
+   * Paliwanag: Nangyari ito sa kasaysayan laban sa kababaihan at mga minority group bago sila nagtagumpay na makuha ang karapatang bumoto (suffrage).
+ * Dramatic Irony
+   * Definition: Teknik sa kuwento, pelikula, o teatro kung saan alam ng manonood ang isang mahalagang sikreto o panganib na hindi pa alam ng karakter sa loob ng eksena.
+   * Paliwanag: Ito ang nagpapabilis ng tibok ng puso sa horror movies: kapag nakita mo nang nagtatago ang killer sa likod ng pinto, pero kalmado pa ring naglalakad ang bida papunta roon!
+Economics & Law
+ * Decedent
+   * Definition: Pormal at legal na salita na tumutukoy sa isang taong yumao na (deceased person), karaniwang ginagamit sa mga batas tungkol sa mana (estate).
+   * Paliwanag: Halimbawa, sa isang last will and testament o settlement sa bangko, ang "decedent" ay ang namatay na may-ari ng ari-ariang ipapamana sa mga anak.
+ * Discount Rate
+   * Definition: Ang interest rate na ginagamit ng central bank kapag nagpapautang sa mga komersyal na bangko; sa investing, ang rate na ginagamit upang makuha ang kasalukuyang halaga ng perang matatanggap mo pa sa hinaharap.
+   * Paliwanag: Dahil mas mahalaga ang ₱1,000 ngayon kaysa ₱1,000 limang taon mula ngayon (time value of money), ginagamit ng mga negosyo ang discount rate para malaman kung sulit ba talagang i-invest ang pera nila sa isang proyekto.
+
+Batch 13
+Science, Electronics & Computing
+ * Dark-Field Microscopy
+   * Definition: Espesyal na teknik sa microscope kung saan hinaharangan ang direktang liwanag kaya ang background ay itim at ang maliliit na bagay lang (tulad ng bacteria) ang kumikinang na puti.
+   * Paliwanag: Parang pagtingin sa alikabok na lumilipad sa loob ng madilim na kwarto kapag tinamaan ng sinag ng araw mula sa gilid—mas madaling makita ang mga transparent na mikrobyo na halos hindi makita sa normal na maliwanag na microscope.
+ * Data Transmission
+   * Definition: Ang proseso ng pagpapadala at pagtanggap ng digital o analog data sa pagitan ng dalawa o higit pang device sa pamamagitan ng wire (copper, fiber optic) o wireless (Wi-Fi, Bluetooth, radio).
+   * Paliwanag: Pwede itong serial (sunod-sunod na bit sa iisang linya, tulad ng USB at Arduino TX/RX) o parallel (maraming bit na sabay-sabay sa maraming wire, tulad ng lumang printer cable).
+ * Decomposer
+   * Definition: Mga organismo (tulad ng bacteria, fungi/kabute, at bulate) na bumubulok sa mga patay na halaman, hayop, at dumi upang maibalik ang sustansya sa lupa.
+   * Paliwanag: Sila ang "cleanup crew" ng kalikasan—kung wala sila, tatambak ang mga patay na puno at hayop sa kagubatan at hindi na makakakuha ng bagong sustansya ang mga halaman.
+ * Dialysis
+   * Definition: Medikal na proseso na pumapalit sa trabaho ng bato (kidneys) sa pamamagitan ng makina upang linisin at salain ang dumi, sobrang asin, at tubig mula sa dugo ng pasyente.
+   * Paliwanag: Kapag pumalya na ang bato (kidney failure), kailangan ng hemodialysis ilang beses sa isang linggo para hindi maipon ang lason sa katawan.
+ * Discharge
+   * Definition: Sa electronics, ang proseso ng paglabas o pagkaubos ng naimbak na electrical charge mula sa isang baterya o capacitor papunta sa isang load.
+   * Paliwanag: Babala sa mga high-voltage capacitors (tulad ng sa loob ng microwave o lumang power supply): kahit bunot na sa saksakan, may laman pa itong kuryente at pwedeng makakuryente kung hindi muna ligtas na na-discharge.
+ * Duct
+   * Definition: Isang tubo, daanan, o channel na nagdadala ng hangin, tubig, wire, o likido mula sa isang lugar papunta sa isa pa.
+   * Paliwanag: Makikita ito sa kisame ng mga mall at opisina (aircon ducts na metal na parisukat), at sa katawan ng tao (tear ducts na naglalabas ng luha).
+Society, History & Culture
+ * Deadpan
+   * Definition: Estilo ng pagpapatawa o pagbato ng joke na may seryoso, blangko, at walang emosyong mukha at boses.
+   * Paliwanag: Halimbawa nito ang mga sikat na komedyante na hindi man lang ngumingiti kahit sobrang nakakatawa na ang sinasabi nila—iyon mismo ang nagpapadagdag sa tawa ng manonood.
+ * Deity
+   * Definition: Pangkalahatang salita para sa isang diyos, diyosa, o banal na nilalang na sinasamba at pinaniniwalaang may supernatural na kapangyarihan sa isang relihiyon o mitolohiya.
+   * Paliwanag: Ginagamit ito sa anthropology at kasaysayan para tukuyin ang lahat ng diyos sa iba't ibang kultura—mula kay Zeus ng Greece hanggang kay Bathala ng sinaunang Tagalog.
+ * Demise
+   * Definition: Pormal na salita para sa pagkamatay ng isang tao, o sa pagbagsak at pagwawakas ng isang negosyo, imperyo, o sistema.
+   * Paliwanag: Halimbawa: "Ang biglang pag-angat ng smartphone ang naging dahilan ng demise ng mga lumang film camera."
+ * Diorama
+   * Definition: Isang 3D miniature model ng isang eksena (tulad ng makasaysayang labanan, kagubatan, o bayan) na madalas nakalagay sa loob ng isang salaming kahon.
+   * Paliwanag: Sikat ito bilang school project at sa mga museum (tulad ng mga sikat na diorama of Philippine History sa Ayala Museum).
+Economics & Law
+ * Deadweight
+   * Definition: Sa shipping at kalakalan (deadweight tonnage / DWT), ang pinakamataas na ligtas na timbang na kayang dalhin ng isang barko (karga + gasolina + crew + tubig).
+   * Paliwanag: Ito ang ginagamit para sukatin kung gaano kalaki ang kapasidad ng mga dambuhalang cargo ship at oil tanker na dumadaan sa mga dagat.
+ * Divestment
+   * Definition: Ang proseso ng pagbebenta o pagbitaw ng isang kompanya o investor sa isang subsidiary, ari-arian, o stock (kabaligtaran ng investment).
+   * Paliwanag: Ginagawa ito minsan para makalikom ng cash, umiwas sa naluluging negosyo, o dahil sa etikal na dahilan (tulad ng pag-alis ng pondo mula sa coal o tobacco companies).
+
+Batch 14
+Science, Electronics & Computing
+ * Decibel-Milliwatt (dBm)
+   * Definition: Yunit ng sukat para sa lakas ng radio o Wi-Fi signal na nakabatay sa 1 milliwatt (mW).
+   * Paliwanag: Makikita ito sa Wi-Fi analyzer apps bilang negatibong numero. Tandaan: mas malapit sa zero, mas malakas ang signal! Halimbawa, -40 dBm ay napakalakas na Wi-Fi (nasa tabi ka ng router), habang ang -85 dBm ay sobrang hina at putol-putol na.
+ * Deserialization (Data Parsing)
+   * Definition: Sa programming, ang proseso ng pagkuha ng raw text data (tulad ng JSON file mula sa internet) at paghiwa-hiwalay nito upang maging variables at objects na magagamit ng program.
+   * Paliwanag: Halimbawa, kapag humingi ang app mo ng weather data mula sa API, isang mahabang text string ang babalik; ang deserialization ang naghihiwalay sa temperature: 31 at humidity: 75 para maipakita ito nang maganda sa screen.
+ * Desiccant
+   * Definition: Isang sangkap na sumisipsip ng moisture (tubig mula sa hangin) upang panatilihing tuyo ang mga gamit sa loob ng saradong pakete.
+   * Paliwanag: Ito ang maliliit na puting pakete na may nakasulat na "SILICA GEL – DO NOT EAT" na madalas makita sa kahon ng bagong sapatos, camera, gamot, at electronics para hindi amagin o kalawangin.
+ * Digital Twin
+   * Definition: Isang real-time virtual copy (3D model o simulation) ng isang totoong pisikal na bagay—tulad ng jet engine, pabrika, o buong lungsod—na konektado sa mga totoong sensor.
+   * Paliwanag: Ginagamit ito ng mga engineer para subukan ang mga scenario o hulaan kung kailan masisira ang isang makina sa screen bago pa man ito mangyari sa totoong mundo.
+ * Diploid
+   * Definition: Sa biology, isang cell o organismo na may dalawang kumpletong set ng chromosomes (isang set mula sa nanay, isang set mula sa tatay).
+   * Paliwanag: Halos lahat ng cells sa katawan ng tao (skin, muscle, blood) ay diploid (46 chromosomes). Ang tanging haploid (kalahati lang, 23 chromosomes) ay ang sperm at egg cell.
+ * Dynamic Equilibrium
+   * Definition: Kalagayan ng isang sistema kung saan may dalawang magkasalungat na proseso na nagaganap nang pareho ang bilis, kaya mukhang walang nagbabago sa kabuuan.
+   * Paliwanag: Parang paglalakad paakyat sa eskalator na bumababa nang eksaktong pareho ang bilis—gumagalaw ka pero hindi ka umaalis sa pwesto mo. Nangyayari ito sa katawan natin (homeostasis) at sa mga chemical reactions.
+Society, History & Culture
+ * Decalcomania
+   * Definition: Sining o teknik ng paglipat ng larawan o disenyo mula sa espesyal na papel papunta sa ibang ibabaw (tulad ng ceramic, salamin, o model kit).
+   * Paliwanag: Dito nagmula ang salitang "decal"—yung mga sticker o disenyo na idinidikit sa motorsiklo, kotse, gitara, o Gundam model kits.
+ * Default Setting
+   * Definition: Ang awtomatikong pagpili, kaugalian, o setting na ginagamit ng karamihan kung walang partikular na binago o pinili.
+   * Paliwanag: Sa gadgets, ito ang factory settings. Sa lipunan, parang mga nakasanayang inaasahan (halimbawa, kanin ang default na carbs sa hapag-kainan ng Pilipino).
+ * Deluge
+   * Definition: Isang napakalakas at tuloy-tuloy na pagbuhos ng ulan o malawakang pagbaha; sa talinghaga, napakaraming bagay na sabay-sabay dumating.
+   * Paliwanag: Halimbawa: "Nakatanggap ang customer service ng deluge of complaints matapos mag-down ang app."
+ * Duress
+   * Definition: Paggamit ng banta, karahasan, o matinding pamimilit upang pilitin ang isang tao na gawin ang isang bagay na labag sa kanyang kalooban.
+   * Paliwanag: Sa batas, kapag pinapirma ka sa isang kontrata habang under duress (halimbawa, tinutukan ka o tinakot ang pamilya mo), itinuturing itong walang bisa (voidable).
+Economics & Law
+ * Decennial
+   * Definition: Pangyayari o ulat na nagaganap o ginagawa tuwing bawat sampung (10) taon.
+   * Paliwanag: Pinakakilalang halimbawa nito ang decennial census—ang malawakang pagbilang ng populasyon ng isang bansa tuwing isang dekada.
+ * Disinheritance
+   * Definition: Ang pormal at legal na hakbang ng isang magulang o may-ari ng yaman upang alisin ang karapatan ng isang tagapagmana sa kanyang maiiwang ari-arian.
+   * Paliwanag: Sa batas ng Pilipinas, hindi pwedeng basta-basta mag-disinherit dahil lang sa simpleng tampuhan—kailangan itong dumaan sa malinaw na legal na dahilan (tulad ng pagtatangka sa buhay o matinding pang-aabuso) sa loob ng Last Will and Testament.
+
+Batch 15
+Science, Electronics & Computing
+ * Dark-Adapted Vision (Scotopic Vision)
+   * Definition: Ang kakayahan ng mata ng tao na makakita sa napakadilim na paligid gamit ang mga espesyal na cell sa retina na tinatawag na rod cells.
+   * Paliwanag: Kapag pinatay mo ang ilaw sa kwarto, halos wala kang makita sa simula—pero pagkalipas ng 15–30 minuto, unti-unting nag-a-adjust ang mata mo. Dahil rod cells ang gumagana at hindi cone cells, halos black-and-white lang ang nakikita mo sa dilim.
+ * Data Integrity
+   * Definition: Ang katumpakan, pagkakapare-pareho, at kaligtasan ng isang data o file mula sa simula hanggang sa matapos ang buhay nito (hindi nabago o nasira nang hindi sinasadya).
+   * Paliwanag: Mahalaga ito sa mga database ng bangko at ospital: siguradong tama ang balanse ng pera mo at hindi nagkapalit ang blood type o test result ng mga pasyente.
+ * Decimal
+   * Definition: Sistema ng pagbilang na nakabase sa numerong 10 (gamit ang mga digit na 0 hanggang 9), na siyang pangunahing ginagamit ng tao sa pang-araw-araw.
+   * Paliwanag: Kabaligtaran ng binary (base-2) at hexadecimal (base-16) ng mga computer. Nagmula ito sa katotohanang may sampung daliri sa kamay ang tao!
+ * Degassing
+   * Definition: Proseso ng pag-alis ng mga natunaw na gas (tulad ng hangin o oxygen) mula sa isang likido o solidong materyal.
+   * Paliwanag: Ginagawa ito sa mga epoxy resin craft (para walang maliliit na bula kapag tumigas), sa mga paggawa ng kape, at sa industriya ng metal para maiwasan ang maliliit na butas sa loob ng bakal.
+ * DEW Line (Distant Early Warning Line)
+   * Definition: Makasaysayang kadena ng mga radar station sa pinakahilagang bahagi ng Arctic (Canada, Alaska, at Greenland) noong Cold War upang agad ma-detect ang paparating na eroplano o missile.
+   * Paliwanag: Ito ang "early warning alarm" ng North America noon bago pa nauso ang mga weather at spy satellites.
+ * Direct-to-Consumer (DTC / D2C)
+   * Definition: Modelo sa teknolohiya at e-commerce kung saan direktang ibinebenta ng isang manufacturer o brand ang produkto nito sa mamimili online, nang hindi na dumadaan sa wholesaler o mall.
+   * Paliwanag: Dahil wala nang middleman, mas nakakatipid ang brand sa renta ng tindahan at mas mababa ang presyo (o mas malaki ang tubo) kapag bumili ka diretso sa website o official online store nila.
+Society, History & Culture
+ * Decal
+   * Definition: Isang disenyo, larawan, o text na nakalimbag sa espesyal na papel o vinyl na idinidikit o inililipat sa ibang bagay tulad ng sasakyan, laptop, o salamin.
+   * Paliwanag: Pamilyar ito sa mga motorcycle decal, car stickers, at wall art—napapadali nito ang pagpapaganda o pag-brand ng gamit nang hindi na kailangang magpinta nang mano-mano.
+ * Default Judgment
+   * Definition: Isang desisyon ng korte na awtomatikong ibinibigay pabor sa nagdemanda (plaintiff) dahil hindi sumagot o hindi sumipot ang kinasuhan (defendant) sa takdang oras.
+   * Paliwanag: Parang "win by forfeit" sa sports—kung nakatanggap ka ng subpoena o reklamo mula sa korte at binalewala mo lang ito, matatalo ka agad nang hindi na naririnig ang panig mo.
+ * Determinism
+   * Definition: Pilosopikal na pananaw na ang lahat ng pangyayari—kabilang ang bawat desisyon at kilos ng tao—ay nakatakda na o bunga ng mga naunang sanhi at batas ng kalikasan.
+   * Paliwanag: Madalas itong idebate laban sa free will (malayang pagpapasya): kung totoo ba na tayo talaga ang pumipili ng ginagawa natin, o resulta lang ito ng ating genes, pagpapalaki, at nakaraang karanasan?
+ * Dike (Dyke)
+   * Definition: Isang mahaba at matibay na pader o pilapil ng lupa na itinayo sa tabi ng dagat o ilog upang pigilan ang tubig na bumaha sa mabababang lupa.
+   * Paliwanag: Pinakasikat sa buong mundo ang mga dike sa Netherlands (halos isang-katlo ng bansa nila ay mas mababa sa sea level!). Sa Pilipinas, karaniwan din ito sa tabi ng mga ilog sa Bulacan at Pampanga para proteksyon sa baha.
+Economics & Law
+ * Depository Receipt
+   * Definition: Isang negotiable na sertipiko mula sa lokal na bangko na kumakatawan sa shares ng isang dayuhang kompanya, kaya mabibili na ito ng mga investor sa sarili nilang stock exchange.
+   * Paliwanag: Halimbawa, ang isang Philippine investor na gustong bumili ng stock ng Apple o Toyota ay hindi na laging kailangan ng foreign account—gumagamit ng ganitong sistema ang malalaking market (gaya ng ADR sa US) para mapadali ang global investing.
+ * Disclaimer
+   * Definition: Isang pormal na pahayag na naglilinaw at naglilimita sa legal na responsibilidad ng isang tao o kompanya kaugnay ng ibinigay na impormasyon, produkto, o serbisyo.
+   * Paliwanag: Madalas mo itong makita sa mga blog at video: "Not financial/medical advice—consult a professional first." Ginagamit ito para protektahan ang may-akda kung sakaling may manisi dahil sa maling interpretasyon o paggamit ng content.
+
+Batch 16
+Science, Electronics & Computing
+ * Dark-Current Noise
+   * Definition: Ang random na pagbabago sa dark current na nakikita bilang maliliit na batik o "grain" sa mga digital image kahit hindi gaanong maliwanag.
+   * Paliwanag: Mas tumitindi ito kapag umiinit ang camera sensor (halimbawa, sa long exposure photography ng mga bituin sa gabi)—kaya gumagamit ng cooling fans ang mga mamahaling astrophotography cameras.
+ * Data Redundancy
+   * Definition: Ang pag-iimbak ng eksaktong parehong data sa dalawa o higit pang magkaibang lugar o drive bilang proteksyon laban sa pagkawala nito (o minsan ay aksidenteng pagdoble sa database).
+   * Paliwanag: Sa servers at RAID storage, magandang bagay ang redundancy: kung masira ang Drive A, agad sasaluhin ng Drive B ang trabaho para hindi mamatay ang website o serbisyo.
+ * Dead Zone
+   * Definition: Isang lugar kung saan walang signal ang cellphone, radyo, o Wi-Fi dahil sa harang o layo; sa ecology, bahagi ng dagat na sobrang baba ng oxygen kaya hindi na mabuhay ang mga isda.
+   * Paliwanag: Pamilyar ang Wi-Fi dead zone sa likod ng makakapal na pader ng bahay—kadalasang nasosolusyunan ito ng Wi-Fi repeater o mesh router.
+ * Detonation
+   * Definition: Napakabilis na uri ng pagsabog kung saan ang combustion wave ay naglalakbay nang mas mabilis kaysa sa tunog (supersonic), na lumilikha ng malakas na shock wave.
+   * Paliwanag: Iba ito sa normal na deflagration (tulad ng apoy sa kalan o pulbura ng paputok na mas mabagal sa tunog). Ang detonation ang nangyayari sa matitinding pampasabog tulad ng TNT—at sa makina ng kotse, ang hindi gustong detonation ay tinatawag na engine knock.
+ * Differential Amplifier
+   * Definition: Isang elektronikong amplifier circuit na nagpapalakas sa pagkakaiba (difference) ng dalawang input voltage habang binubura ang anumang parehong ingay (common-mode noise) na pumasok sa parehong linya.
+   * Paliwanag: Napakahalaga nito sa mga medical ECG machine (pagbasa ng mahinang tibok ng puso), load cell amplifiers (tulad ng HX711 sa Arduino), at balanced audio cables sa mga concert.
+ * Doppler Shift
+   * Definition: Ang mismong nasusukat na pagbabago sa wavelength o frequency ng alon (tunog o liwanag) dahil sa Doppler effect.
+   * Paliwanag: Ginagamit ito ng mga astronomo sa redshift at blueshift—kapag lumalayo ang isang bituin o galaxy, humahaba ang light wave nito patungo sa pula; ito ang isa sa mga pangunahing ebidensya na lumalawak ang uniberso!
+Society, History & Culture
+ * Decentralized Government
+   * Definition: Sistema ng pamamahala kung saan ang kapangyarihan, pondo, at paggawa ng desisyon ay hinahati mula sa pambansang gobyerno patungo sa mga probinsya, lungsod, at barangay.
+   * Paliwanag: Sa Pilipinas, pinalakas ito ng Local Government Code of 1991—mas nakakatugon agad ang mga mayor at barangay sa problema ng lugar nila dahil hindi na nila kailangan pang hintayin ang permiso mula sa national government sa bawat simpleng proyekto.
+ * Demeanor
+   * Definition: Ang panlabas na kilos, tindig, ekspresyon ng mukha, at paraan ng pakikitungo ng isang tao sa iba.
+   * Paliwanag: Halimbawa, kung ang isang doktor ay may calm demeanor kahit may emergency, nagbibigay ito ng tiwala at kapanatagan sa pasyente.
+ * Dichromatic
+   * Definition: Pagkakaroon o paggamit ng dalawang kulay lamang; sa biology, tumutukoy sa mga matang nakakakita lang ng dalawang pangunahing color receptors (tulad ng karamihan sa mga aso at pusa).
+   * Paliwanag: Ang mga tao ay trichromatic (may 3 receptors: pula, berde, asul). Ang mga aso naman ay dichromatic—kaya hindi sila puro black-and-white lang; nakakakita sila ng mga shade ng asul at dilaw, pero hindi nila gaanong makita ang pula at berde!
+ * Disparity
+   * Definition: Isang malaki, malinaw, at madalas hindi patas na pagkakaiba o agwat sa pagitan ng dalawang grupo o bagay.
+   * Paliwanag: Madalas itong marinig sa mga balitang panlipunan tulad ng income disparity (malaking agwat sa kita ng mayayaman at mahihirap) o digital disparity (ang pagkakaiba ng may mabilis na internet sa siyudad at ng wala sa probinsya).
+Economics & Law
+ * Decile
+   * Definition: Sa statistics at economics, ang paghahati ng isang sorted na grupo ng data (tulad ng kita ng lahat ng pamilya) sa sampung pantay-pantay na bahagi (tig-10%).
+   * Paliwanag: Ginagamit ito ng gobyerno para pag-aralan ang kahirapan: ang "bottom decile" ang pinakamahirap na 10% ng populasyon, habang ang "top decile" ang pinakamayayamang 10%.
+ * Dispute Resolution
+   * Definition: Ang iba't ibang legal at organisadong paraan upang ayusin ang alitan sa pagitan ng dalawang panig nang patas at mapayapa.
+   * Paliwanag: Hindi lang ito pagdedemanda sa korte (litigation)—kabilang din dito ang mediation (pag-uusap na may tulong ng neutral na tagapamagitan, tulad sa Lupong Tagapamayapa ng barangay) at arbitration.
+
+Batch 17
+Science, Electronics & Computing
+ * Dark Mode
+   * Definition: Setting ng user interface sa mga smartphone, computer, at website na gumagamit ng madilim (itim o dark gray) na background na may mapusyaw o puting text.
+   * Paliwanag: Bukod sa mas presko sa mata kapag nagbabasa sa gabi, nakakatipid ito ng baterya sa mga OLED/AMOLED screen dahil literal na pinapatay ng display ang mga itim na pixel.
+ * Data Pipeline
+   * Definition: Isang serye ng mga awtomatikong hakbang sa software engineering na kumukuha ng raw data mula sa iba't ibang source, naglilinis nito, at naghahatid nito sa database o AI model.
+   * Paliwanag: Parang tubo ng tubig mula sa ilog papunta sa gripo mo—kinukuha ang maruming tubig (raw data), dumadaan sa mga filter (cleaning/transforming), at lumalabas na malinis at handa nang gamitin para sa reports o analytics.
+ * Dead Reckoning
+   * Definition: Paraan ng pag-calculate ng kasalukuyang posisyon ng isang sasakyan, barko, o robot base sa huling kilalang posisyon nito, bilis, direksyon, at lumipas na oras—nang hindi gumagamit ng GPS.
+   * Paliwanag: Ganito kumikilos ang navigation ng submarine sa ilalim ng dagat o ng robot sa loob ng tunnel kung saan walang GPS signal. Gayunpaman, habang tumatagal ay naiipon ang maliliit na error kaya kailangan din itong i-update paminsan-minsan.
+ * Dielectric Strength
+   * Definition: Ang pinakamataas na electric field (voltage per thickness) na kayang tiisin ng isang insulator bago ito "bumigay" (breakdown) at biglang magpadaloy ng kuryente o kumislap.
+   * Paliwanag: Kaya may boltaheng nakasulat sa gilid ng bawat capacitor (tulad ng 16V o 50V) o cable jacket (600V)—kung lalampasan mo ang dielectric strength nito, pwedeng masunog o pumutok ang piyesa.
+ * Diurnal
+   * Definition: Tumutukoy sa mga hayop, halaman, o pangyayaring aktibo o nagaganap sa araw at nagpapahinga sa gabi (kabaligtaran ng nocturnal).
+   * Paliwanag: Halimbawa, ang tao, aso, at karamihan ng ibon ay diurnal, habang ang kuwago at paniki naman ay nocturnal. Sa astronomy at weather naman, ang diurnal cycle ay ang normal na pag-init sa tanghali at paglamig sa gabi.
+ * Dual-Band
+   * Definition: Katangian ng isang wireless device (tulad ng Wi-Fi router o smartphone) na kayang gumamit ng dalawang magkaibang frequency band—karaniwang 2.4 GHz at 5 GHz.
+   * Paliwanag: Ang 2.4 GHz ay mas malayo ang abot at mas nakakalusot sa pader pero mas mabagal; ang 5 GHz naman ay mas mabilis at mas kaunti ang interference pero mas maikli ang abot.
+Society, History & Culture
+ * De Facto Standard
+   * Definition: Isang format, produkto, o kaugalian na tinanggap ng halos lahat bilang pamantayan dahil sa popularidad nito sa merkado, kahit hindi ito opisyal na iniutos ng gobyerno o standard body.
+   * Paliwanag: Magandang halimbawa nito ang QWERTY keyboard, ang PDF file format, o ang USB connector—naging standard sila dahil nasanay na ang buong mundo sa kanila.
+ * Decoy
+   * Definition: Isang tao, bagay, o pekeng target na ginagamit upang ilayo ang pansin o painan ang kalaban, pulis, o hayop papunta sa maling lugar.
+   * Paliwanag: Ginagamit ito ng mga mangangaso (pekeng pato sa tubig), ng militar (pekeng tangke para malito ang spy plane), at sa mga pelikulang heist para iligaw ang guwardiya.
+ * Disillusionment
+   * Definition: Ang pakiramdam ng pagkadismaya kapag natuklasan mong ang isang tao, grupo, o ideya na hinangaan mo noon ay hindi pala kasing ganda o kasing perpekto ng inakala mo.
+   * Paliwanag: Parang "pagmulat ng mata" mula sa isang magandang ilusyon—masakit sa simula, pero madalas nakakatulong ito para mas maging realistiko sa buhay.
+ * Doyen
+   * Definition: Ang pinakamatagal, pinakabihasa, at pinakarespetadong miyembro o lider sa isang partikular na propesyon, larangan, o grupo.
+   * Paliwanag: Madalas itong marinig sa balita—halimbawa, ang "doyen of Philippine journalism" o "doyen of the diplomatic corps" (ang ambassador na pinakamatagal nang nakatalaga sa bansa).
+Economics & Law
+ * Deductible
+   * Definition: Sa insurance, ang nakatakdang halaga ng pera na kailangan mo munang bayaran mula sa sarili mong bulsa bago sumagot at magbayad ang insurance company sa natitirang gastos.
+   * Paliwanag: Sa car insurance sa Pilipinas, madalas itong tinatawag na participation fee. Halimbawa, kung ₱15,000 ang paayos ng bangga at ₱3,000 ang deductible mo, magbabayad ka ng ₱3,000 at ang insurance naman ang magbabayad ng ₱12,000.
+ * Dividend Yield
+   * Definition: Isang porsyento na nagpapakita kung magkano ang ibinabalik na taunang dibidendo ng isang kompanya kumpara sa kasalukuyang presyo ng stock nito.
+   * Paliwanag: Formula: Taunang Dibidendo ÷ Presyo ng Stock. Halimbawa, kung ₱100 ang presyo ng stock at nagbibigay ito ng ₱6 bawat taon, ang dividend yield nito ay 6%—mas madali mong maikukumpara ito sa interest rate ng bangko.
+
+Batch 18
+Science, Electronics & Computing
+ * Damping
+   * Definition: Sa physics at engineering, ang proseso ng pagbabawas o pagpapatigil sa lakas ng vibration, pag-alog, o alon sa isang sistema sa paglipas ng oras.
+   * Paliwanag: Ito ang trabaho ng shock absorber sa kotse at motorsiklo—kapag dumaan ka sa humps, kung walang damping, patuloy na tatalbog-talbog ang spring nang matagal. Sa electronics at audio naman, pinipigilan nito ang pangit na pag-echo o ringing ng signal.
+ * Data Warehouse
+   * Definition: Isang napakalaking sentralisadong database na idinisenyo para mag-imbak ng napakaraming historical data mula sa iba't ibang sistema para sa pagsusuri (analytics) at paggawa ng ulat ng negosyo.
+   * Paliwanag: Kung ang normal na database ay parang cash register na nagtatala ng benta ngayong araw, ang data warehouse naman ang archive room na nagtatabi ng benta ng nakaraang 10 taon para makita ang mga trend.
+ * De-emphasis
+   * Definition: Sa audio engineering at FM radio, isang filter circuit na nagpapahina ng matataas na frequency (treble) pabalik sa normal na level matapos silang palakasin bago ipadala (pre-emphasis).
+   * Paliwanag: Ginagawa ito para mabawasan ang hiss o static na ingay sa radyo—isang simpleng pero napakatalinong trick sa telecommunications.
+ * Denaturation
+   * Definition: Sa biochemistry, ang pagkawala ng natural na 3D hugis ng isang protina o DNA dahil sa matinding init, acid, o kemikal, kaya hindi na ito gumagana nang tama.
+   * Paliwanag: Ang pinakapamilyar na halimbawa nito ay ang pagprito ng itlog: ang malinaw at likidong puti ng itlog (albumin protein) ay nababago ang hugis dahil sa init at nagiging solidong puti nang hindi na maibabalik sa dati!
+ * Direct-Drive
+   * Definition: Disenyo ng makina kung saan direktang nakakabit ang electric motor sa umiikot na bahagi (tulad ng drum ng washing machine, turntable, o gulong) nang walang belt o gearbox.
+   * Paliwanag: Dahil walang belt na napuputol o dumudulas, mas tahimik, mas matibay, at mas mabilis ang responde ng direct-drive na washing machine at electric fan.
+ * Downtime
+   * Definition: Ang panahon kung kailan hindi gumagana, nakapatay, o hindi ma-access ang isang website, server, makina, o sistema dahil sa sira, update, o maintenance.
+   * Paliwanag: Sa negosyo at online banking, sinusukat nila ang uptime (halimbawa, 99.9% bawat taon) dahil bawat minutong downtime ay nangangahulugan ng nawalang benta at galit na customer.
+Society, History & Culture
+ * Decorum
+   * Definition: Ang pagkilos na may tamang asal, respeto, at pormalidad na angkop sa isang partikular na lugar o okasyon.
+   * Paliwanag: Halimbawa nito ang pananatiling tahimik sa loob ng library, simbahan, o courtroom, at ang magalang na pag-uusap ng mga mambabatas kahit magkaiba sila ng opinyon.
+ * Deportation
+   * Definition: Ang opisyal at sapilitang pagpapaalis ng gobyerno sa isang dayuhan palabas ng bansa pabalik sa kanyang pinagmulang bayan dahil sa paglabag sa batas o immigration rules.
+   * Paliwanag: Karaniwan itong nangyayari kapag nag-expire na ang visa (overstaying) o kapag nakagawa ng krimen ang isang dayuhan habang nasa ibang bansa.
+ * Dialogue
+   * Definition: Direktang pag-uusap sa pagitan ng dalawa o higit pang tao (sa totoong buhay, nobela, o pelikula); madalas ding gamitin para sa mapayapang talakayan upang ayusin ang isang alitan.
+   * Paliwanag: Kabaligtaran ito ng monologue (isang tao lang ang nagsasalita). Sa pulitika at diplomasya, ang dialogue ang unang hakbang para maiwasan ang karahasan.
+ * Dynamic
+   * Definition: Pang-uri na naglalarawan sa isang bagay, sistema, o tao na patuloy na nagbabago, masigla, at puno ng enerhiya o galaw (kabaligtaran ng static).
+   * Paliwanag: Halimbawa, ang isang static website ay pareho lang ang ipinapakita sa lahat ng bumibisita, samantalang ang dynamic website (gaya ng Facebook o Shopee) ay nagbabago base sa kung sino ang naka-log in.
+Economics & Law
+ * Demand Curve
+   * Definition: Isang graph sa ekonomiks na nagpapakita ng ugnayan sa pagitan ng presyo ng isang produkto at ng dami na gusto at kayang bilhin ng mga tao (quantity demanded).
+   * Paliwanag: Karaniwan itong pababa mula kaliwa pakakanan—ibig sabihin, kapag tumaas ang presyo, bumababa ang bumibili; kapag bumaba ang presyo (may sale!), tumataas ang bumibili.
+ * Direct Investment (FDI – Foreign Direct Investment)
+   * Definition: Ang paglalagay ng malaking puhunan ng isang kompanya mula sa isang bansa upang magtayo ng totoong negosyo, pabrika, o opisina sa loob ng ibang bansa.
+   * Paliwanag: Halimbawa nito ang mga dayuhang semiconductor factory, BPO call center, o car brand na nagtatayo ng branch sa Pilipinas—nagdadala ito ng bagong trabaho, buwis, at teknolohiya.
+
+Batch 19
+Science, Electronics & Computing
+ * Dactyl
+   * Definition: Sa biology, tumutukoy sa isang daliri (sa kamay o paa) ng mga hayop na may gulugod (vertebrates); sa tula, isang ritmo ng isang mabigat na pantig (stressed) na sinusundan ng dalawang magaang pantig.
+   * Paliwanag: Dito nagmula ang salitang pterodactyl ("wing-finger"—sinaunang lumilipad na reptilya) at dactylography (pag-aaral ng fingerprints sa forensic science).
+ * Data Leakage
+   * Definition: Ang hindi sinasadyang pagtagas o paglabas ng pribadong impormasyon mula sa loob ng kompanya; sa AI/Machine Learning, kapag aksidenteng nakita ng model ang "sagot" (test data) habang nagsasanay pa lang ito.
+   * Paliwanag: Sa machine learning, parang estudyanteng nakasilip sa answer key bago ang exam—mukhang 99% ang score niya sa practice, pero babagsak siya kapag totoong bagong tanong na ang ibinigay.
+ * Decryption
+   * Definition: Ang proseso ng pagbabalik ng naka-code na mensahe (ciphertext) patungo sa normal at nababasang anyo nito (plaintext) gamit ang tamang key o password.
+   * Paliwanag: Kabaligtaran ito ng encryption. Kapag nagpadala ka ng mensahe sa WhatsApp, ini-encrypt ito sa phone mo at ide-decrypt lang pagdating sa phone ng kausap mo.
+ * Diode Array
+   * Definition: Grupo ng maraming diode na pinagsama at inilagay sa loob ng iisang maliit na chip o package.
+   * Paliwanag: Ginagamit ito sa mga PCB para makatipid ng espasyo—halimbawa, bilang proteksyon laban sa static electricity (ESD) sa mga USB port, o sa 7-segment displays at solar panels.
+ * Drift Current
+   * Definition: Sa semiconductor physics, ang paggalaw ng mga electron o holes dahil sa pagtulak ng isang electric field (boltahe) na inilagay sa materyal.
+   * Paliwanag: Isa ito sa dalawang pangunahing paraan kung paano dumadaloy ang kuryente sa loob ng diode at transistor (ang isa pa ay ang diffusion current).
+ * Duplex
+   * Definition: Sa telecommunications, isang sistema ng komunikasyon kung saan parehong nakakapagpadala at nakakatanggap ng data ang dalawang panig.
+   * Paliwanag: May dalawang uri ito: half-duplex (salitan lang, tulad ng walkie-talkie—isa lang pwedeng magsalita sa isang pagkakataon) at full-duplex (sabay-sabay, tulad ng telepono o video call).
+Society, History & Culture
+ * Despotism
+   * Definition: Sistema ng pamamahala kung saan iisang pinuno (despot) ang may ganap at malupit na kapangyarihan na madalas ginagamit nang walang awa o respeto sa batas.
+   * Paliwanag: Mas negatibo ang kahulugan nito kaysa sa absolute monarchy—ang despot ay taong namumuno sa pamamagitan ng takot, pang-aapi, at pansariling kapritso.
+ * Diffident
+   * Definition: Mahiyain, kulang sa kumpiyansa sa sarili, at nag-aalangan na magsalita o ipakita ang sariling kakayahan sa harap ng iba.
+   * Paliwanag: Halimbawa, ang isang napakatalinong estudyante na alam naman ang sagot pero diffident magtaas ng kamay dahil nahihiya o natatakot magkamali.
+ * Discrepancy
+   * Definition: Isang hindi inaasahang pagkakaiba o hindi pagtutugma sa pagitan ng dalawang datos, ulat, o kuwento na dapat sanang magkapareho.
+   * Paliwanag: Ginagamit ito sa accounting (halimbawa, kulang ng ₱500 ang cash drawer kumpara sa resibo) at sa imbestigasyon kapag hindi magkatugma ang pahayag ng dalawang testigo.
+ * Dysthymia
+   * Definition: Isang uri ng banayad pero pangmatagalang depresyon (Persistent Depressive Disorder) na tumatagal ng dalawang taon o higit pa.
+   * Paliwanag: Dahil hindi ito kasing bigla o kasing tindi ng major depression, minsan ay napagkakamalan ng tao na "normal na malungkuting ugali" lang nila ito—pero may mabisang tulong at gamutan dito mula sa doktor o psychologist.
+Economics & Law
+ * Demand-Pull Inflation
+   * Definition: Uri ng inflation (pagtaas ng presyo) na nangyayari kapag sobrang taas ang demand ng mga mamimili pero hindi makahabol ang supply ng mga produkto.
+   * Paliwanag: Simpleng kasabihan nito: "Too much money chasing too few goods." Nangyayari ito kapag mabilis gumastos ang mga tao (halimbawa, bigayan ng 13th-month pay o holiday rush) kaya nagtataas ng presyo ang mga tindahan.
+ * Docking
+   * Definition: Sa labor law, ang pagbawas sa sahod ng empleyado bilang parusa sa pagka-late, pag-absent, o pagkasira ng gamit; sa maritime/space, ang pagdikit at pagkabit ng barko sa pier o ng spacecraft sa space station.
+   * Paliwanag: Mahalagang alamin ang batas sa wage docking: sa Pilipinas, hindi pwedeng basta-basta magbawas ng sweldo ang employer nang walang malinaw na legal na batayan o pahintulot ng empleyado.
+
+Batch 20
+Science, Electronics & Computing
+ * Dacron
+   * Definition: Isang brand name para sa matibay na synthetic polyester fiber na ginagamit sa paggawa ng tela, lubid, layag ng barko (sails), at maging mga artificial blood vessels sa operasyon.
+   * Paliwanag: Sikat ito dahil hindi ito madaling magusot, hindi nasisira ng amag, at hindi nauunat—kaya ginagamit din sa mga parachutes at outdoor gear.
+ * De-icing
+   * Definition: Proseso ng pagtanggal ng naipong yelo, niyebe, o frost mula sa isang ibabaw (tulad ng pakpak ng eroplano, kalsada, o freezer).
+   * Paliwanag: Sa aviation, napakahalaga nito bago lumipad sa malalamig na bansa—dahil kahit manipis na layer ng yelo sa pakpak ng eroplano ay nakakasira sa aerodynamics (lift) at pwedeng magdulot ng aksidente.
+ * Diode Logic
+   * Definition: Simpleng uri ng digital logic gates (AND at OR) na binubuo gamit lamang ang mga diode at resistor (nang walang transistor).
+   * Paliwanag: Ginamit ito sa mga sinaunang computer at nakakatulong pa rin ngayon sa mga basic DIY circuit—halimbawa, kapag gusto mong umilaw ang iisang buzzer mula sa alinman sa dalawang magkahiwalay na sensor (OR gate) nang hindi nag-aaway ang boltahe nila.
+ * Dispersion
+   * Definition: Sa physics at optics, ang paghihiwalay ng puting liwanag patungo sa iba't ibang kulay ng bahaghari (spectrum) dahil bahagyang magkaiba ang pagbaliko (refraction) ng bawat kulay kapag dumaan sa salamin o tubig.
+   * Paliwanag: Ito ang dahilan kung bakit nabubuo ang bahaghari (rainbow) pagkatapos ng ulan—nagsisilbing maliliit na prism ang mga patak ng tubig sa hangin.
+ * Domain Controller
+   * Definition: Isang dedikadong server sa loob ng network ng kompanya o eskwelahan na namamahala sa lahat ng login request, password, at access permissions ng mga user at computer.
+   * Paliwanag: Ito ang dahilan kung bakit sa isang malaking opisina, kahit saang PC ka umupo ay gagana ang parehong username at password mo—dahil iisang domain controller (tulad ng Windows Active Directory) ang nagche-check ng account mo.
+ * Dopamine Detox
+   * Definition: Isang modernong kasanayan sa behavioral psychology kung saan pansamantalang iniiwasan ng isang tao ang mga gawaing nagbibigay ng mabilis at sobrang stimulasyon (social media, gaming, junk food) upang i-reset ang pokus at disiplina.
+   * Paliwanag: Hindi ito literal na pag-alis ng dopamine sa utak (kailangan natin ito para mabuhay)—kundi pagpapahinga lang ng isip mula sa sobrang pagkababád sa screen para bumalik ang gana sa mas mabagal pero makabuluhang bagay tulad ng pagbabasa o pag-aaral.
+Society, History & Culture
+ * Derogatory
+   * Definition: Pang-uri na naglalarawan sa isang salita, bansag, o pahayag na nanghahamak, nang-iinsulto, o nagpapakita ng kawalan ng respeto.
+   * Paliwanag: Halimbawa, ang ilang mga biro o slur na ginagamit para paliitin ang dignidad ng isang lahi, kasarian, o trabaho ay tinatawag na derogatory remarks.
+ * Dialectics
+   * Definition: Paraan ng pagtalakay at pilosopiya kung saan sinusuri ang magkasalungat na ideya (thesis at antithesis) sa pamamagitan ng rasonableng debate upang marating ang mas mataas na katotohanan (synthesis).
+   * Paliwanag: Ginagamit ito simula pa noong panahon nina Socrates at Plato—hindi para "manalo" sa sigawan, kundi para malaman kung alin talaga ang mas totoo.
+ * Dissenting Opinion
+   * Definition: Isang opisyal na nakasulat na pahayag ng isa o higit pang hukom (judge) na hindi sumasang-ayon sa desisyon ng mayorya sa isang kaso sa korte (lalo na sa Korte Suprema).
+   * Paliwanag: Mahalaga ito sa kasaysayan ng batas—maraming dissenting opinion noon na minsang naging batayan para baguhin ang maling batas makalipas ang ilang dekada.
+ * Dog Whistle
+   * Definition: Sa politika, ang paggamit ng tila normal at inosenteng salita na may nakatago at kontrobersyal na kahulugan na naiintindihan lamang ng isang partikular na grupo ng tagasuporta.
+   * Paliwanag: Galing ito sa literal na pito ng aso na hindi naririnig ng tao pero dinig na dinig ng mga aso—ginagamit ng ilang politiko para makapagbigay ng senyales sa base nila nang hindi agad mapupuna ng publiko.
+Economics & Law
+ * Dead Cat Bounce
+   * Definition: Sa stock market o crypto, isang maikli at pansamantalang pag-angat ng presyo ng isang asset matapos itong bumagsak nang matindi—bago ito muling bumagsak pababa.
+   * Paliwanag: Galing ito sa medyo madilim na biro sa Wall Street na "kahit patay na pusa ay tatalbog pa rin kung bumagsak mula sa mataas na gusali." Babala ito sa mga bagong investor na huwag agad magpadala sa biglaang maliit na pag-akyat sa gitna ng bear market.
+ * Dormant Account
+   * Definition: Isang bank account na walang anumang transaksyon (deposito o withdrawal) sa loob ng mahabang panahon (sa Pilipinas, karaniwang 2 taon para sa savings account).
+   * Paliwanag: Kapag naging dormant ang account mo, minsan ay sinisingilan ito ng monthly fee—at kung tumagal pa ng 10 taon na walang galaw, pwedeng i-claim ng gobyerno ang laman nito sa pamamagitan ng prosesong escheat.
+
+Batch 21
+Science, Electronics & Computing
+ * Daisy Chain
+   * Definition: Paraan ng pagkakabit ng maraming device o electronic component nang sunod-sunod sa iisang linya (mula output ng Device A papunta sa input ng Device B, at iba pa).
+   * Paliwanag: Makikita ito sa mga addressable LED strips (tulad ng WS2812B), mga lumang monitor (DisplayPort), o Christmas lights. Nakakatipid ito sa wire dahil iisang pin lang ng Arduino ang nagkokontrol sa maraming LED.
+ * Data Bus
+   * Definition: Isang grupo ng mga parallel wire o trace sa motherboard na nagdadala ng aktwal na data (mga 0 at 1) sa pagitan ng CPU, RAM, at iba pang chip.
+   * Paliwanag: Kung ang address bus ay nagsasabi kung saan pupunta ang data, ang data bus naman ang mismong trak na may dala ng kargamento. Mas malapad ang data bus (hal. 64-bit), mas maraming impormasyon ang naililipat sa isang iglap.
+ * Deionizer
+   * Definition: Device o sistema na nag-aalis ng mga mineral ions (tulad ng calcium, magnesium, at sodium) mula sa tubig upang makagawa ng napakalinis na deionized water.
+   * Paliwanag: Ginagamit ito sa mga laboratoryo, baterya ng sasakyan, at electronics cleaning dahil hindi ito nag-iiwan ng puting mineral residue at halos hindi nagpapadaloy ng kuryente.
+ * Dendrite
+   * Definition: Ang maliliit at hugis-sangang bahagi sa dulo ng isang neuron (brain cell) na tumatanggap ng electrical at chemical signal mula sa ibang neuron.
+   * Paliwanag: Parang mga "antenna" o "ugat" ng bawat cell sa utak mo—habang natututo ka ng bagong skill (tulad ng coding o musika), lumalago at nagdudugtong ang mga dendrite mo para mas bumilis ang pag-alala mo.
+ * Dewar Flask
+   * Definition: Isang espesyal na double-walled na lalagyan na may vacuum (walang hangin) sa pagitan ng dalawang pader upang pigilan ang pagpasok o paglabas ng init.
+   * Paliwanag: Mas kilala ito sa tawag na Thermos o vacuum flask. Ginagamit ito sa bahay para panatilihing mainit ang kape nang ilang oras, at sa science labs para magtago ng napakalamig na liquid nitrogen.
+ * Dither (Dithering)
+   * Definition: Teknik sa digital audio at graphics kung saan sinasadyang magdagdag ng napakahinang random noise upang itago ang pangit na banding o pagputol ng tunog/kulay kapag pinababa ang bit depth.
+   * Paliwanag: Parang magic sa mata at tenga: kung limitadong kulay lang ang kaya ng lumang screen, pinaghahalo-halo ng dithering ang mga tuldok ng kulay para magmukhang makinis at natural ang gradient sa malayo.
+Society, History & Culture
+ * Decade
+   * Definition: Yugto ng panahon na binubuo ng sampung (10) taon.
+   * Paliwanag: Madalas itong gamitin para tukuyin ang uso, musika, at kasaysayan ng isang henerasyon—tulad ng "the 90s" (1990–1999) o "the 2020s."
+ * Defector
+   * Definition: Isang tao (madalas sundalo, diplomat, o atleta) na tumiwalag o umalis sa sarili niyang bansa o partido upang lumipat at kumampi sa kalabang panig.
+   * Paliwanag: Sikat ito noong Cold War, kapag may mga Russian scientist o pilotong tumatakas patungong Amerika dala ang mga sikreto o eroplano nila.
+ * Doggerel
+   * Definition: Isang tula o tugma na simple, mababaw, at madalas nakakatawa, na may paulit-ulit pero pilit na ritmo (rhyme).
+   * Paliwanag: Hindi ito malalim na panitikan—kadalasang ginagamit lang ito bilang pang-asar, commercial jingle, o simpleng biruang tugma.
+ * Dystopian
+   * Definition: Pang-uri na naglalarawan sa isang madilim, mapang-api, o wasak na hinaharap na lipunan.
+   * Paliwanag: Kapag sinabing "mukhang dystopian" ang isang empty na lungsod na puno ng makapal na smog at CCTV camera sa bawat kanto, ibig sabihin ay kahawig nito ang mga pelikulang sci-fi na may mahigpit na kontrol at kawalan ng kalayaan.
+Economics & Law
+ * Decree Nisi
+   * Definition: Sa family law ng ilang bansa (tulad ng UK), isang pansamantalang desisyon ng korte sa diborsyo na nagsasabing natugunan na ang mga kondisyon, pero hindi pa pinal hanggang sa matapos ang waiting period.
+   * Paliwanag: Binibigyan nito ng huling pagkakataon ang mag-asawa na magbago ng isip o ayusin ang natitirang legal na detalye bago ilabas ang pinal na hatol (decree absolute).
+ * Disinvestment
+   * Definition: Ang paghinto o pagbabawas ng paggastos at pag-aayos sa isang lumang asset, pabrika, o public service kaya unti-unti itong naluluma o bumabagsak.
+   * Paliwanag: Iba ito sa divestment (aktibong pagbebenta); sa disinvestment, hinahayaan na lang na maluma ang lumang kagamitan nang hindi na pinapalitan para makatipid ng pondo.
+
+Batch 22
+Science, Electronics & Computing
+ * Damper
+   * Definition: Mekanikal na balbula o plate sa loob ng duct, oven, o chimney na nagkokontrol sa daloy ng hangin o usok; sa piano, ang maliit na pad na nagpapahinto ng tunog ng kuwerdas.
+   * Paliwanag: Katulad din ito ng damping—ang trabaho nito ay kontrolin, bawasan, o pigilan ang sobrang daloy o ingay.
+ * Data Dictionary
+   * Definition: Isang sentralisadong listahan o dokumento sa software engineering na nagpapaliwanag ng pangalan, uri, format, at kahulugan ng bawat field o column sa loob ng isang database.
+   * Paliwanag: Parang "legend ng mapa" para sa mga programmer—halimbawa, nililinaw nito na ang column na user_dob ay Date of Birth at naka-format bilang YYYY-MM-DD, para hindi magkamali ang iba't ibang developer sa team.
+ * De Broglie Wavelength
+   * Definition: Sa quantum mechanics, ang konseptong nagsasabing hindi lang ang liwanag ang kumikilos bilang alon, kundi lahat ng matter (tulad ng electrons, protons, at maging tao) ay may sarili ring wavelength.
+   * Paliwanag: Napakahalaga nito sa electron microscope—dahil sobrang ikli ng wavelength ng electron kumpara sa normal na liwanag, nakakakita ito ng mga atom at napakaliit na virus!
+ * Degenerate Matter
+   * Definition: Sa physics, tumutukoy sa dalawa o higit pang quantum states na may eksaktong parehong enerhiya; sa biology at electronics, ang unti-unting pagkasira o pagkawala ng normal na gamit.
+   * Paliwanag: Sa astrophysics, ang degenerate matter ay sobrang siksik na matter na matatagpuan sa loob ng white dwarf stars (isang kutsarita lang nito ay kasingbigat na ng kotse o elepante!).
+ * Direct-Attached Storage (DAS)
+   * Definition: Digital storage device na direktang nakasaksak sa iisang computer (sa pamamagitan ng USB, SATA, o NVMe) nang hindi dumadaan sa network.
+   * Paliwanag: Halimbawa nito ang external hard drive, USB flash drive, at internal SSD mo—kumpara sa NAS (Network-Attached Storage) na nakakabit sa Wi-Fi/LAN para ma-access ng lahat sa bahay.
+ * Dynamic Range
+   * Definition: Ang pagkakaiba sa pagitan ng pinakamahina at pinakamalakas na signal na kayang makuha o ilabas ng isang camera, microphone, o speaker.
+   * Paliwanag: Sa photography, kung mataas ang dynamic range ng phone mo (HDR), malinaw mong makikita pareho ang detalye ng maliwanag na ulap at ang madilim na anino ng puno sa iisang litrato nang hindi nagiging purong puti o purong itim.
+Society, History & Culture
+ * Demur
+   * Definition: Ang magalang na pagtanggi, pagtutol, o pagpapahayag ng pag-aalangan dahil sa prinsipyo, konsensya, o alalahanin.
+   * Paliwanag: Halimbawa, kung inalok kang sumali sa isang shortcut sa trabaho na labag sa patakaran at sinabi mong hindi ka komportable dito, ikaw ay nag-demur.
+ * Despot
+   * Definition: Isang pinuno na may ganap at hindi nahahamon na kapangyarihan, na kadalasang namumuno nang malupit, makasarili, at mapang-api.
+   * Paliwanag: Ginagamit ito sa kasaysayan para tukuyin ang mga diktador at hari na mas inuuna ang sariling kapangyarihan kaysa sa kalayaan at buhay ng mamamayan.
+ * Diarist
+   * Definition: Ang kasanayan ng regular na pagsusulat ng personal na diary o journal upang itala ang mga pangyayari sa araw-araw at ang sariling iniisip o nararamdaman.
+   * Paliwanag: Napakahalaga ng mga sinaunang diarist (tulad ni Anne Frank o ni Samuel Pepys) sa kasaysayan dahil binibigyan nila tayo ng totoong sulyap kung ano ang pakiramdam mabuhay sa panahon nila.
+ * Dulcet
+   * Definition: Pang-uri na naglalarawan sa isang tunog o boses na napakatamis, banayad, kalmado, at masarap pakinggan.
+   * Paliwanag: Madalas itong gamitin sa panitikan para ilarawan ang malambing na boses ng singer, tunog ng alpa (harp), o mahinahong huni ng ibon sa umaga.
+Economics & Law
+ * De Novo
+   * Definition: Pariralang Latin na nangangahulugang "from the beginning"—sa batas, isang bagong paglilitis kung saan muling tinitimbang ng mas mataas na korte ang kaso mula sa simula nang hindi umaasa sa naunang desisyon.
+   * Paliwanag: Sa science, ginagamit din ito sa de novo synthesis (paggawa ng isang molekula o gene mula sa pinakasimpleng sangkap mula sa zero).
+ * Disposable Income
+   * Definition: Ang totoong halaga ng pera na natitira sa sahod o kita mo pagkatapos ibawas ang lahat ng buwis (taxes).
+   * Paliwanag: Ito ang perang nasa palad mo na pambayad sa needs (upa, pagkain, bills) at wants. (Kapag ibinawas mo na pati ang basic needs, ang matitira ay discretionary income.)
+
+Batch 23
+Science, Electronics & Computing
+ * Dashboard
+   * Definition: Sa software at data analytics, isang visual na screen na pinagsasama-sama ang pinakamahahalagang metrics, charts, at status indicators sa iisang tingin.
+   * Paliwanag: Katulad ito ng panel sa harap ng kotse (speedometer, fuel gauge, warning lights)—sa web apps at negosyo, dito tinitingnan ng may-ari ang benta ngayong araw, dami ng user, at status ng server.
+ * Decimation (Signal Processing)
+   * Definition: Ang proseso ng pagpapababa ng sampling rate ng isang digital signal (halimbawa, mula 96 kHz patungong 48 kHz) sa pamamagitan ng pagkuha lang ng isa sa bawat ilang data point (downsampling) matapos i-filter.
+   * Paliwanag: Ginagawa ito para paliitin ang laki ng audio o sensor data file habang pinapanatili ang malinaw na tunog o trend nang hindi nawawala ang mahahalagang detalye.
+ * Deflection
+   * Definition: Sa structural engineering, ang bahagyang pagbaliko o pagyuko ng isang beam, tulay, o materyal kapag nilagyan ng bigat; sa physics, ang paglihis ng particle o liwanag mula sa tuwid na landas.
+   * Paliwanag: Kahit ang matitibay na kongkretong tulay ay may maliit at ligtas na deflection kapag dumaan ang mabigat na truck—hindi ito sira, bahagi ito ng disenyo para hindi biglang mabiyak ang estruktura.
+ * Diastrophism
+   * Definition: Sa geology, ang malakihang paggalaw at pagbaliko ng crust ng Earth (tectonic plates) na bumubuo ng mga bundok, lambak, kontinente, at fault lines.
+   * Paliwanag: Ito ang mabagal pero napakalakas na puwersang lumikha ng Himalayas, Sierra Madre, at ng mga lindol dahil sa pagbabanggaan ng mga plato sa ilalim ng mundo.
+ * DIP (Dual In-line Package)
+   * Definition: Klasikong hugis-parihabang balot ng integrated circuit (IC) na may dalawang magkatapat at tuwid na hanay ng metal pins na madaling itusok sa breadboard o IC socket.
+   * Paliwanag: Ito ang pamilyar na "itim na uod" na chip tulad ng ATmega328P sa Arduino Uno, 555 timer, at L293D motor driver—paborito ng mga baguhan sa electronics dahil madali itong ikabit at ihinang nang mano-mano.
+ * Dust Devil
+   * Definition: Maliit, maikli, at umiikot na ipu-ipo ng hangin at alikabok na nabubuo sa tuyo at mainit na lupa kapag maaraw ang panahon.
+   * Paliwanag: Madalas itong mapagkamalang tornado (buhawi), pero mas mahina ito at hindi nanggagaling sa ulap ng bagyo—nabubuo lang ito dahil sa mabilis na pag-akyat ng mainit na hangin mula sa lupang bilad sa araw.
+Society, History & Culture
+ * Deference
+   * Definition: Ang mapagpakumbabang paggalang, pagbibigay-daan, at pagtanggap sa opinyon o posisyon ng isang nakatatanda, mas bihasa, o may awtoridad.
+   * Paliwanag: Sa kulturang Pilipino, kitang-kita ito sa paggamit ng "po" at "opo" at pagmamano bilang tanda ng respeto sa magulang at nakatatanda.
+ * Deliberation
+   * Definition: Maingat, mabagal, at masusing pag-iisip o pagtalakay ng isang grupo bago gumawa ng mahalagang desisyon.
+   * Paliwanag: Pamilyar ito sa jury deliberation sa korte o sa pagpupulong ng mga opisyal—sinisigurado nito na napakinggan at natimbang muna ang lahat ng ebidensya bago bumoto.
+ * Digression
+   * Definition: Pansamantalang paglihis mula sa pangunahing paksa habang nagsasalita, nagkukuwento, o nagsusulat.
+   * Paliwanag: Halimbawa, kapag nagkukuwento ka tungkol sa trabaho mo pero bigla kang napunta sa kuwento tungkol sa pusa mo—iyon ay digression (madalas sinundan ng "Anyway, balik tayo sa paksa...").
+ * Dyad
+   * Definition: Isang grupo o ugnayan na binubuo lamang ng eksaktong dalawang (2) tao o bahagi (tulad ng mag-asawa, magkaibigan, o mentor at student).
+   * Paliwanag: Sa sociology, ito ang pinakamaliit at pinakapersonal na yunit ng lipunan—mas malalim ang tiwala pero mas fragile din dahil kapag umalis ang isa, tapos na ang grupo.
+Economics & Law
+ * Default Risk (Credit Risk)
+   * Definition: Ang panganib na ang isang umutang (tao, kompanya, o gobyerno) ay hindi makakabayad ng prinsipal o interes ng utang sa takdang oras.
+   * Paliwanag: Ito ang dahilan kung bakit mas mataas ang interest rate kapag mababa ang credit score mo o kapag risky ang bansa/negosyo—sinisingil ng bangko ang mas malaking tubo bilang kapalit ng mas mataas na default risk.
+ * Draft (Bank Draft)
+   * Definition: Isang uri ng tseke kung saan direktang nag-uutos ang isang bangko sa isa pang bangko (o sangay nito) na bayaran ang isang tiyak na halaga sa nakapangalang tao.
+   * Paliwanag: Katulad ng cashier's check, napakaligtas nitong gamitin para sa malalaking bayaran (tulad ng tuition abroad o business import) dahil garantisado ng bangko ang pondo.
+
+Batch 24
+Science, Electronics & Computing
+ * Dactylogram
+   * Definition: Pormal na siyentipikong tawag sa isang fingerprint (tatak ng daliri) na kinukuha para sa identification at forensic science.
+   * Paliwanag: Walang dalawang tao sa buong mundo—kahit identical twins—ang may eksaktong magkaparehong dactylogram, kaya ito ang isa sa pinakamatibay na patunay sa imbestigasyon at biometrics.
+ * DataFrame
+   * Definition: Sa data science at programming (lalo na sa Python Pandas o R), isang 2-dimensional table ng data na may mga pinangalanang column at row—parang programmable Excel sheet.
+   * Paliwanag: Halos lahat ng AI at data analysis project ay gumagamit ng DataFrame para mabilis mag-filter, mag-average, at maglinis ng milyon-milyong row ng datos sa ilang linya lang ng code.
+ * De-embedding
+   * Definition: Sa electronics testing, ang mathematical na proseso ng pagtanggal ng epekto ng mga cable, connector, at test fixture mula sa sukat upang makita ang totoong performance lang ng mismong chip o antenna.
+   * Paliwanag: Parang pagtimbang ng prutas sa loob ng basket—ibabawas mo muna ang bigat ng basket (cable/fixture) para makuha ang eksaktong timbang ng prutas lang (device under test).
+ * Dendrochronology
+   * Definition: Agham ng pagtukoy sa eksaktong edad ng isang puno (o sinaunang kahoy) at ng nakaraang klima sa pamamagitan ng pagbilang at pagsuri sa mga growth rings sa loob ng katawan ng puno.
+   * Paliwanag: Bawat taon, nagdadagdag ng isang bilog na singsing ang puno: kapag makapal ang singsing, maganda at maulan ang taon; kapag manipis, nagkaroon ng tagtuyot o lamig!
+ * Direct-Coupled
+   * Definition: Sa electronic amplifiers, paraan ng pagkakabit ng dalawang circuit stage nang direkta (walang capacitor o transformer sa pagitan) upang maipasa pareho ang DC at napakababang frequency signal.
+   * Paliwanag: Ito ang dahilan kung bakit kaya ng mga operational amplifier (op-amp) na palakasin kahit ang napakabagal na pagbabago ng temperatura o boltahe mula sa isang sensor.
+ * Dropout
+   * Definition: Sa machine learning, isang regularization technique kung saan random na "pinapatay" ang ilang neuron habang nagsasanay ang neural network upang hindi ito masyadong magsaulo (overfitting).
+   * Paliwanag: Parang basketball team na nagpa-practice nang may ilang starter na naka-upo muna—napipilitan ang ibang player (neurons) na matutong gumalaw nang mag-isa kaya mas magaling at balanse ang buong team sa totoong laro!
+Society, History & Culture
+ * Demagoguery
+   * Definition: Ang pampulitikang taktika ng pag-akit sa emosyon, takot, at galit ng mga botante sa pamamagitan ng malalaking pangako at paninisi sa ibang grupo imbes na sa malinaw na plano.
+   * Paliwanag: Kung demagogue ang tawag sa pinuno, demagoguery naman ang tawag sa mismong estilo o paraan niya ng pangangampanya at pagsasalita.
+ * Desegregation
+   * Definition: Ang legal at panlipunang proseso ng pagwawakas sa sapilitang paghihiwalay ng mga tao batay sa lahi (tulad sa mga eskwelahan, bus, at restaurant).
+   * Paliwanag: Isa ito sa pinakamalaking tagumpay ng Civil Rights Movement sa Estados Unidos noong 1950s–1960s, at sa South Africa matapos bumagsak ang Apartheid.
+ * Disarray
+   * Definition: Kalagayan ng matinding kaguluhan, kawalan ng ayos, o kalituhan sa isang lugar, plano, o organisasyon.
+   * Paliwanag: Halimbawa: "Matapos mag-resign ang tatlong pinuno nang sabay-sabay, naiwan sa disarray ang departamento."
+ * Dojo
+   * Definition: Salitang Hapon na literal na nangangahulugang "place of the way"—isang bulwagan o silid para sa pagsasanay ng martial arts (tulad ng karate, judo, o aikido).
+   * Paliwanag: Ngayon, ginagamit na rin ito sa software engineering (coding dojo) para sa mga grupo ng programmer na sabay-sabay na nagsasanay at nagre-solve ng coding challenges.
+Economics & Law
+ * De Minimis
+   * Definition: Pariralang Latin na nangangahulugang "about minimal things"—sa batas at customs, isang patakaran kung saan hindi na pinapansin, binubuwisan, o kinakasuhan ang napakaliit na halaga o paglabag.
+   * Paliwanag: Sa online shopping mula abroad (tulad sa Pilipinas), may de minimis value na ₱10,000—kapag mas mababa rito ang halaga ng inorder mo, karaniwang walang import duty/tax sa customs!
+ * Disbursement
+   * Definition: Ang aktwal na paglabas o pagbabayad ng pera mula sa isang pondo, bank account, o budget (tulad ng sweldo, loan, o pondo ng gobyerno).
+   * Paliwanag: Halimbawa, kapag naaprubahan na ang loan o scholarship mo, ang susunod na yugto ay ang disbursement—kung kailan talagang ipinapasok o ibinibigay na sa account mo ang pera.
+
+Batch 25
+Science, Electronics & Computing
+ * Degaussing
+   * Definition: Proseso ng pagbawas o pag-alis ng hindi gustong magnetic field mula sa isang bagay (tulad ng lumang CRT TV/monitor, tape head, o katawan ng barko).
+   * Paliwanag: Dati, sa lumang malaking monitor ng PC, may "degauss" button na gumagawa ng malakas na boing! na tunog at kumakalabog na screen para maalis ang pangit na purple/green discoloration na dulot ng magnet.
+ * Dehydrogenation
+   * Definition: Isang chemical reaction kung saan tinatanggal ang hydrogen atoms mula sa isang organikong molekula.
+   * Paliwanag: Napakahalaga nito sa petrochemical industry (para gumawa ng mas matibay na plastic tulad ng styrene mula sa langis) at nangyayari rin sa katawan natin kapag tinutunaw ng atay ang alcohol!
+ * Direct-Sequence Spread Spectrum (DSSS)
+   * Definition: Teknik sa wireless communication (tulad ng GPS at lumang Wi-Fi) kung saan sinasadyang ikalat ang data signal sa mas malawak na frequency band gamit ang isang pseudo-random code.
+   * Paliwanag: Parang pagsasalita nang mahina sa maraming frequency nang sabay-sabay—dahil dito, napakahirap nitong i-jam (harangin ng kalaban) at kaya nitong makalampas kahit mahina na ang signal mula sa kalawakan (tulad ng GPS satellites).
+ * Distortion
+   * Definition: Ang hindi gustong pagbabago o pagkasira ng orihinal na hugis ng isang signal (tunog, larawan, o video) habang dumadaan sa amplifier, speaker, o lens.
+   * Paliwanag: Sa speaker, nangyayari ito kapag pinatugtog mo nang sobrang lakas (lampas sa kaya ng amplifier) kaya nagiging basag o garalgal ang tunog—pero sa electric guitar, sinasadya ito para sa astig na rock sound!
+ * Double-Sided PCB
+   * Definition: Isang printed circuit board (PCB) na may tansong linya (copper traces) sa parehong itaas at ibaba ng board, na pinagdudugtong ng maliliit na metal-plated na butas (vias).
+   * Paliwanag: Ginagamit ito sa halos lahat ng modernong Arduino module at DIY electronics dahil napapadoble nito ang espasyo para sa wiring nang hindi lumalaki ang mismong board.
+ * Dynamic Viscosity
+   * Definition: Sukat ng panloob na resistance ng isang likido sa pagdaloy—kung gaano ito "kalapot" kapag hinahalo o ibinubuhos.
+   * Paliwanag: Ang tubig ay may mababang viscosity (mabilis umagos), habang ang honey, glicerine, o makapal na motor oil ay may mataas na viscosity (mabagal umagos).
+Society, History & Culture
+ * Decry
+   * Definition: Ang pampublikong pagtuligsa, pagpuna, o pagkondena sa isang maling gawain, batas, o polisiya.
+   * Paliwanag: Halimbawa, sa mga balita: "Binatikos at din-decry ng mga consumer group ang biglaang pagtaas ng pamasahe."
+ * Demography
+   * Definition: Ang siyentipiko at estadistikal na pag-aaral sa populasyon ng tao—lalo na sa laki nito, bilis ng pagdami, kapanganakan, pagkamatay, at paglipat ng tirahan (migration).
+   * Paliwanag: Kung demographics ang mismong mga numero (edad, kasarian, kita), demography naman ang tawag sa mismong larangan ng pag-aaral tungkol dito.
+ * Dogmatic
+   * Definition: Ugali ng isang tao na sobrang matigas ang paniniwala at ayaw makinig sa ibang opinyon o bagong ebidensya—parang laging 100% tama ang kanya lang.
+   * Paliwanag: Kabaligtaran ito ng pagiging open-minded o skeptical; kapag dogmatic ang isang tao, mahirap siyang kausap sa isang rasonableng debate.
+ * Dystrophy
+   * Definition: Sa medisina, isang kondisyon kung saan unti-unting humihina o nasisira ang isang organ o kalamnan (tissue) dahil sa kakulangan sa nutrisyon o genetic defect.
+   * Paliwanag: Pinakakilalang halimbawa nito ang muscular dystrophy—isang namamanang sakit kung saan unti-unting nawawalan ng lakas ang mga muscles sa katawan.
+Economics & Law
+ * Debt-to-Income Ratio (DTI)
+   * Definition: Sukatan sa personal finance na nagkukumpara ng kabuuang buwanang bayad sa utang sa iyong buwanang kita (gross income) sa porsyento.
+   * Paliwanag: Halimbawa, kung ₱30,000 ang sahod mo at ₱9,000 ang total monthly hulog mo sa motor at credit card, 30% ang iyong DTI. Ginagamit ito ng bangko para malaman kung kaya mo pa bang magbayad kapag uutang ka ng bahay o kotse.
+ * Double Taxation
+   * Definition: Sitwasyon kung saan ang parehong kita o ari-arian ay binubuwisan nang dalawang beses (halimbawa, ng dalawang magkaibang bansa o sa antas ng kompanya at sa shareholder).
+   * Paliwanag: Kaya may mga tax treaty sa pagitan ng mga bansa—para hindi magbayad ng buwis nang doble ang mga OFW o kompanyang nagtatrabaho at kumikita sa abroad.
+
+Batch 26
+Science, Electronics & Computing
+ * Dalton's Law
+   * Definition: Batas sa chemistry at physics na nagsasabing ang kabuuang pressure ng pinaghalong gas ay katumbas ng kabuuang dagdag (sum) ng partial pressures ng bawat gas sa loob nito.
+   * Paliwanag: Ang hanging hinihinga natin ay halo ng nitrogen (~78%), oxygen (~21%), at iba pang gas—bawat isa ay may sariling tulak, at kapag pinagsama mo silang lahat, iyon ang atmospheric pressure.
+ * Data Retention
+   * Definition: Patakaran at kasanayan ng isang kompanya o gobyerno kung gaano katagal nila itinatabi ang mga data, logs, o CCTV footage bago ito permanenteng burahin.
+   * Paliwanag: Mahalaga ito sa data privacy—halimbawa, hindi dapat itinatabi nang habang-buhay ng isang app ang lumang location o chat logs mo kung hindi na naman kailangan sa serbisyo.
+ * Dead Short
+   * Definition: Isang uri ng short circuit na may halos zero resistance kung saan direktang nagdikit ang positive (+) at negative (-) na wire nang walang anumang load sa pagitan.
+   * Paliwanag: Napakadelikado nito dahil biglang dadaloy ang napakalakas na kuryente sa isang iglap—pwedeng magpausok ng wire, magpasabog ng baterya (lithium-ion), o magpa-trip agad ng circuit breaker.
+ * Demodulation
+   * Definition: Ang proseso ng pagkuha ng orihinal na impormasyon (tulad ng boses, musika, o internet data) mula sa isang carrier wave na dumating sa antenna o receiver.
+   * Paliwanag: Ito ang eksaktong kabaligtaran ng modulation—ang trabaho ng loob ng iyong modem (MOdulator-DEModulator), radyo, at Wi-Fi chip.
+ * Diastase
+   * Definition: Isang grupo ng enzymes (tulad ng amylase sa laway at butil ng halaman) na tumutulong gawing asukal (maltose) ang starch (gawgaw).
+   * Paliwanag: Subukan mong nguyain nang matagal ang isang pirasong tinapay o kanin—napansin mong unti-unti itong tumatamis sa bibig mo? Iyan ay dahil sa enzyme na bumabasag sa starch para maging asukal!
+ * Dynamic Braking
+   * Definition: Paraan ng pagpreno sa mga electric train, elevator, o malalaking motor kung saan ginagawang generator ang motor upang labanan ang pag-ikot at pabagalin ang makina.
+   * Paliwanag: Kung itinatapon lang bilang init sa resistor, tinatawag itong dynamic braking; kung ibinabalik naman sa baterya o power line, tinatawag itong regenerative braking.
+Society, History & Culture
+ * Defunct
+   * Definition: Hindi na umiiral, sarado na, lipas na, o hindi na gumagana.
+   * Paliwanag: Halimbawa, ang Friendster, Multiply, o mga lumang DVD rental shops ay mga defunct na kompanya at serbisyo na bahagi na lang ng kasaysayan.
+ * Demarcate
+   * Definition: Ang pormal na pagtatakda, pagguhit, o pagmarka ng malinaw na hangganan sa pagitan ng dalawang lupa, lugar, o tungkulin.
+   * Paliwanag: Kapag nagpapasukat ka ng lupa sa geodetic engineer at naglagay sila ng mojon (bato sa kanto), iyon ang demarcation ng pag-aari mo.
+ * Diaphanous
+   * Definition: Pang-uri na naglalarawan sa isang tela, ulap, o materyal na napakanipis, magaan, at halos kita ang nasa likod (translucent/sheer).
+   * Paliwanag: Madalas itong gamitin sa fashion at panitikan—gaya ng manipis na tulle sa belo ng kasal o manipis na ulap na dinadaanan ng liwanag ng buwan.
+ * Diplomat
+   * Definition: Isang opisyal na kinatawan ng gobyerno (tulad ng ambassador o consul) na nakatalaga sa ibang bansa upang pangalagaan ang ugnayan, negosasyon, at karapatan ng sariling mamamayan doon.
+   * Paliwanag: Sa pang-araw-araw na usapan, tinatawag ding diplomatic ang isang taong magaling makisama, kalmado, at marunong magsalita nang hindi nakakasakit sa gitna ng mainit na pagtatalo.
+Economics & Law
+ * Deficit Spending
+   * Definition: Patakaran ng gobyerno kung saan sinasadya nitong gumastos nang mas malaki kaysa sa kita sa buwis (sa pamamagitan ng pangungutang) upang pasiglahin ang ekonomiya.
+   * Paliwanag: Sikat ito tuwing may krisis o recession—nagtatayo ang gobyerno ng tulay, kalsada, at nagbibigay ng ayuda para magkatrabaho at gumastos ang mga tao hanggang makabangon ang ekonomiya.
+ * Deregulated Market
+   * Definition: Isang merkado o industriya kung saan kakaunti lang ang kontrol ng gobyerno sa presyo, pagpasok ng bagong negosyo, at kompetisyon.
+   * Paliwanag: Ang layunin nito ay pababain ang presyo dahil sa kumpetisyon—pero kapag nagkuntsabahan ang malalaking kompanya, minsan ay bumabalik ang pangangailangan sa regulasyon para protektahan ang mga mamimili.

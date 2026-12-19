@@ -486,3 +486,493 @@ Compiler|Integrated development environment
 Capital Market|Open outcry
 Calibration Factor|Kitchen scale
 Calibration Factor|Strain gauge
+# ---- Letter D ----
+Database|Data center
+Debugging|Software bug
+Density|Hydrometer
+Direct Current (DC)|Battery (electricity)
+DNA (Deoxyribonucleic Acid)|DNA
+Democracy|Ballot box
+Dialect|Dialect
+Diaspora|Overseas Filipinos
+Diplomacy|United Nations General Assembly
+Debt|Loan
+Deflation|Great Depression
+Data Structure|Binary tree
+Decibel (dB)|Sound level meter
+Doppler Effect|Doppler effect
+Duty Cycle|Pulse-width modulation
+Decolonization|Decolonization
+Demographics|Population pyramid
+Dictatorship|Dictatorship
+Dogma|Council of Trent
+Default|Foreclosure
+Dividend|Stock certificate
+Dark Energy|Accelerating expansion of the universe
+Datasheet|Datasheet
+DDoS (Distributed Denial-of-Service)|Denial-of-service attack
+Dielectric|Ceramic capacitor
+DNS (Domain Name System)|Domain Name System
+Decadence|The Romans in their Decadence
+Déjà Vu|Déjà vu
+Demagogue|Demagogue
+Dynasty|Ming dynasty
+Defamation|Newspaper
+Depreciation|Scrapyard
+Daemon|Unix
+Debounce|Push-button
+Deep Learning|Deep learning
+Desalination|Desalination
+Diabetes|Glucose meter
+Ductility|Copper conductor
+De facto|De facto
+De jure|Constitution of the Philippines
+Dichotomy|Yin and yang
+Dystopia|Nineteen Eighty-Four
+Demand|Supply and demand
+Due Process|Courtroom
+Decentralization|Local government in the Philippines
+Dehydration|Drinking water
+Derivative|Tangent
+Distillation|Still
+Domain|Domain name
+Driver (Device Driver)|Graphics card
+Decree|Edict
+Détente|Strategic Arms Limitation Talks
+Doppelgänger|Doppelgänger
+Drought|Drought
+Deregulation|Deregulation
+Diversification|Diversification (finance)
+Data Mining|Data mining
+Dementia|Dementia
+Digital-to-Analog Converter (DAC)|Digital-to-analog converter
+Dipole|Magnet
+Drag|Wind tunnel
+Dynamic RAM (DRAM)|Dynamic random-access memory
+Deadlock|Gridlock
+Demilitarized Zone (DMZ)|Korean Demilitarized Zone
+Diglossia|Arabic script
+Dualism|René Descartes
+Deadweight Loss|Deadweight loss
+Deed|Deed
+Dark Web|Tor (network)
+Defibrillator|Automated external defibrillator
+Dengue|Aedes aegypti
+DHCP (Dynamic Host Configuration Protocol)|Wireless router
+Differential Gear|Differential (mechanical device)
+Doping (Semiconductor)|Wafer (electronics)
+Decimation|Decimation (punishment)
+Deism|Watchmaker analogy
+Dissent|Protest
+Dossier|File folder
+Devaluation|Banknote
+Double Jeopardy|Gavel
+Data Packet|Network packet
+Deadband|Thermostat
+Dew Point|Dew
+Diaphragm|Thoracic diaphragm
+Diffraction|Diffraction
+Docker|Docker (software)
+Demarcation|Treaty of Tordesillas
+Denomination|Philippine peso
+Dramaturgy|Theatre
+Depository|Bank vault
+Discretionary Income|Shopping mall
+Darkroom|Darkroom
+Data Loss|Hard disk drive failure
+Decoupling Capacitor|Decoupling capacitor
+Deoxyribose|Deoxyribose
+Duct Tape|Duct tape
+Dwarf Planet|Pluto
+Deacon|Deacon
+Defeatism|Defeatism
+Diatribe|Soapbox
+Dinosaurs|Tyrannosaurus
+Deduction (Tax Deduction)|Tax return
+Due Diligence|Audit
+Dark Current|Image sensor
+Decompiler|Decompiler
+Defragmentation|Defragmentation
+Dehumidifier|Dehumidifier
+Digital Signature|Digital signature
+Doppler Radar|Weather radar
+Decalogue|Ten Commandments
+Demotic|Rosetta Stone
+Diatonic|Diatonic scale
+Diplomatic Immunity|Diplomatic license plates in the United States
+Deadbeat|Debt collection
+Dumping|Container ship
+Deuterium|Heavy water
+Diastole|Sphygmomanometer
+Differential Signal|Twisted pair
+Direct Memory Access (DMA)|Direct memory access
+Dry Ice|Dry ice
+Dead Sea|Dead Sea
+Debut|Debutante
+Detritus|Leaf litter
+Doctrine|Catechism
+Deferral|Calendar
+Direct Tax|Income tax
+Dark Fiber|Optical fiber
+Data Scraping (Web Scraping)|Web scraping
+Digital Logic|Logic gate
+Dislocation|Joint dislocation
+Dry Cell|AA battery
+Dynamo|Bottle dynamo
+Dakhma (Tower of Silence)|Tower of Silence
+Diadem|Diadem
+Disenfranchisement|Women's suffrage
+Dramatic Irony|Romeo and Juliet
+Decedent|Last will and testament
+Discount Rate|Bangko Sentral ng Pilipinas
+Dark-Field Microscopy|Dark-field microscopy
+Data Transmission|Ethernet
+Decomposer|Fungus
+Dialysis|Hemodialysis
+Discharge|Electric discharge
+Duct|Duct (HVAC)
+Deadpan|Buster Keaton
+Deity|Zeus
+Demise|Ruins
+Diorama|Diorama
+Deadweight|Oil tanker
+Divestment|Disinvestment from South Africa
+Decibel-Milliwatt (dBm)|Received signal strength indicator
+Deserialization (Data Parsing)|JSON
+Desiccant|Silica gel
+Digital Twin|Digital twin
+Diploid|Karyotype
+Dynamic Equilibrium|Escalator
+Decalcomania|Decalcomania
+Deluge|Flood
+Duress|Duress
+Decennial|Census
+Disinheritance|Will and testament
+Dark-Adapted Vision (Scotopic Vision)|Rod cell
+Data Integrity|Checksum
+Decimal|Abacus
+Degassing|Vacuum chamber
+DEW Line (Distant Early Warning Line)|Distant Early Warning Line
+Direct-to-Consumer (DTC / D2C)|Online shopping
+Decal|Decal
+Default Judgment|Court
+Determinism|Newton's cradle
+Dike (Dyke)|Afsluitdijk
+Depository Receipt|American depositary receipt
+Disclaimer|Warning label
+Dark-Current Noise|Image noise
+Data Redundancy|RAID
+Dead Zone|Dead zone (ecology)
+Detonation|Explosion
+Differential Amplifier|Operational amplifier
+Doppler Shift|Redshift
+Decentralized Government|Barangay hall
+Demeanor|Facial expression
+Dichromatic|Dog
+Disparity|Slum
+Decile|Histogram
+Dispute Resolution|Mediation
+Dark Mode|Light-on-dark color scheme
+Data Pipeline|Pipeline (computing)
+Dead Reckoning|Dead reckoning
+Dielectric Strength|Electrical breakdown
+Diurnal|Diurnality
+Dual-Band|Wireless access point
+De Facto Standard|QWERTY
+Decoy|Decoy
+Disillusionment|Disillusionment
+Doyen|Doyen
+Deductible|Car insurance
+Dividend Yield|Stock market
+Damping|Shock absorber
+Data Warehouse|Data warehouse
+De-emphasis|FM broadcasting
+Denaturation|Fried egg
+Direct-Drive|Direct-drive turntable
+Downtime|Blue screen of death
+Decorum|Library
+Deportation|Deportation
+Dialogue|Conversation
+Dynamic|Dancer
+Demand Curve|Demand curve
+Direct Investment (FDI – Foreign Direct Investment)|Factory
+Dactyl|Pterodactylus
+Data Leakage|Data breach
+Decryption|Enigma machine
+Diode Array|Seven-segment display
+Drift Current|Semiconductor
+Duplex|Walkie-talkie
+Despotism|Despotism
+Diffident|Shyness
+Discrepancy|Accounting
+Dysthymia|Dysthymia
+Demand-Pull Inflation|Inflation
+Docking|Space station
+Dacron|Polyethylene terephthalate
+De-icing|Deicing
+Diode Logic|Diode logic
+Dispersion|Dispersive prism
+Domain Controller|Active Directory
+Dopamine Detox|Smartphone addiction
+Derogatory|Pejorative
+Dialectics|Socrates
+Dissenting Opinion|Supreme Court of the Philippines
+Dog Whistle|Dog whistle
+Dead Cat Bounce|Stock market crash
+Dormant Account|Passbook
+Daisy Chain|LED strip light
+Data Bus|Bus (computing)
+Deionizer|Purified water
+Dendrite|Neuron
+Dewar Flask|Vacuum flask
+Dither (Dithering)|Dither
+Decade|Vinyl record
+Defector|Defection
+Doggerel|Doggerel
+Decree Nisi|Divorce
+Disinvestment|Urban decay
+Damper|Damper (flow)
+Data Dictionary|Data dictionary
+De Broglie Wavelength|Electron microscope
+Degenerate Matter|White dwarf
+Direct-Attached Storage (DAS)|External hard drive
+Dynamic Range|High-dynamic-range imaging
+Demur|Demurrer
+Diarist|Anne Frank
+Dulcet|Harp
+De Novo|De novo
+Disposable Income|Wallet
+Dashboard|Dashboard
+Decimation (Signal Processing)|Downsampling (signal processing)
+Deflection|Deflection (engineering)
+Diastrophism|Himalayas
+DIP (Dual In-line Package)|Dual in-line package
+Dust Devil|Dust devil
+Deference|Mano (gesture)
+Deliberation|Jury
+Digression|Digression
+Dyad|Dyad (sociology)
+Default Risk (Credit Risk)|Credit risk
+Draft (Bank Draft)|Cheque
+Dactylogram|Fingerprint
+DataFrame|Pandas (software)
+De-embedding|Vector network analyzer
+Dendrochronology|Dendrochronology
+Direct-Coupled|Direct coupling
+Dropout|Dilution (neural networks)
+Desegregation|Little Rock Nine
+Disarray|Clutter
+Dojo|Dojo
+De Minimis|Customs
+Disbursement|Payroll
+Degaussing|Degaussing
+Dehydrogenation|Dehydrogenation
+Direct-Sequence Spread Spectrum (DSSS)|GPS satellite blocks
+Distortion|Distortion (music)
+Double-Sided PCB|Printed circuit board
+Dynamic Viscosity|Honey
+Decry|Demonstration (political)
+Demography|Demography
+Dogmatic|Dogmatism
+Dystrophy|Muscular dystrophy
+Debt-to-Income Ratio (DTI)|Debt-to-income ratio
+Double Taxation|Double taxation
+Dalton's Law|Dalton's law
+Data Retention|Data retention
+Dead Short|Short circuit
+Demodulation|Modem
+Diastase|Amylase
+Dynamic Braking|Dynamic braking
+Defunct|Friendster
+Diaphanous|Tulle (netting)
+Diplomat|Ambassador
+Deficit Spending|Government budget balance
+Deregulated Market|Gas station
+Default Setting|Factory reset
+Density|Galileo thermometer
+Dialect|Batangas
+Doppler Effect|Ambulance
+Decolonization|Philippine Declaration of Independence
+Dictatorship|Military parade
+DNS (Domain Name System)|Server room
+Déjà Vu|Hippocampus
+De facto|Keyboard layout
+Decentralization|Blockchain
+Deregulation|Mobile phone tower
+Diversification|Egg carton
+Data Mining|Supermarket
+Deed|Notary public
+Data Packet|Ethernet cable
+Deoxyribose|Nucleotide
+Defeatism|White flag
+Dark Current|Night photography
+Decompiler|Machine code
+Diatonic|Piano
+Diastole|Heart
+Direct Memory Access (DMA)|Motherboard
+Direct Tax|Bureau of Internal Revenue (Philippines)
+Data Scraping (Web Scraping)|Web crawler
+Divestment|For sale sign
+Deserialization (Data Parsing)|Source code
+Digital Twin|Jet engine
+Duress|Handcuffs
+Dike (Dyke)|Levee
+Data Redundancy|Disk array
+Demeanor|Physician
+Data Pipeline|Water pipe
+Disillusionment|Sadness
+Dividend Yield|Coin
+Data Leakage|Padlock
+Drift Current|Silicon
+Discrepancy|Cash register
+Dysthymia|Depression (mood)
+Diode Logic|Breadboard
+Domain Controller|Rack unit
+Derogatory|Bullying
+Dither (Dithering)|Halftone
+Doggerel|Limerick (poetry)
+Decree Nisi|Royal Courts of Justice
+Dynamic Range|Sunset
+Demur|Handshake
+De Novo|Laboratory
+Decimation (Signal Processing)|Audio interface
+Digression|Storytelling
+Default Risk (Credit Risk)|Credit card
+Direct-Coupled|Vacuum tube
+Disarray|Messy room
+Disbursement|Automated teller machine
+Degaussing|Cathode-ray tube
+Dehydrogenation|Petrochemical industry
+Dogmatic|Stubbornness
+Debt-to-Income Ratio (DTI)|Mortgage loan
+Double Taxation|Tax treaty
+Data Retention|Closed-circuit television
+Diplomat|Embassy of the Philippines, Washington, D.C.
+Decentralization|Peer-to-peer
+Divestment|Auction
+Deserialization (Data Parsing)|Computer programming
+Disarray|Hoarding
+Dogmatic|Debate
+Double Taxation|Passport
+Divestment|Real estate
+Deserialization (Data Parsing)|Programmer
+Divestment|Stock exchange
+Dark Matter|Bullet Cluster
+Duty Cycle|Dimmer
+Demography|World population
+Data Transmission|Communications satellite
+Deoxyribose|Nucleic acid double helix
+Defragmentation|Hard disk drive
+Disenfranchisement|Suffragette
+Discharge|Lightning
+Decedent|Funeral
+Disparity|Tondo, Manila
+Deductible|Traffic collision
+Draft (Bank Draft)|Bank
+Despotism|Throne
+Diffident|Blushing
+Demand-Pull Inflation|Price tag
+Docking|International Space Station
+Dacron|Sail
+Domain Controller|Server (computing)
+Disarray|Compulsive hoarding
+Dogmatic|Inquisition
+Dead Short|Electric spark
+Deferral|Hourglass
+De facto|Lingua franca
+Demand|Black Friday (shopping)
+Disparity|Poverty
+Double Jeopardy|Old Bailey
+Diaspora|Chinatown
+Decade|Cassette tape
+Debt-to-Income Ratio (DTI)|House
+Data Retention|Video recorder
+Digression|Campfire
+Dichotomy|Day and night
+DHCP (Dynamic Host Configuration Protocol)|Hotel reception
+Decorum|Courtroom sketch
+Demur|Refusal
+Direct-to-Consumer (DTC / D2C)|Package delivery
+Dark Fiber|Cable trench
+Deficit Spending|Hoover Dam
+Duress|Interrogation
+Database|Filing cabinet
+Diode Logic|1N4148
+Dactylogram|Fingerprint scanner
+Debugging|Grace Hopper
+Devaluation|Hyperinflation in Zimbabwe
+Data Leakage|Data breach
+Demodulation|Crystal radio
+Digital Logic|74HC00
+Dialogue|Talk show
+Due Process|Miranda warning
+Deregulation|Gasoline
+Data Structure|Linked list
+DDoS (Distributed Denial-of-Service)|Network operations center
+Defamation|Tabloid journalism
+Dumping|Steel mill
+Dissent|Tank Man
+Direct Memory Access (DMA)|NVM Express
+Decoupling Capacitor|Multilayer ceramic capacitor
+Democracy|Voting booth
+Downtime|Maintenance (technical)
+Defragmentation|Fragmentation (computing)
+Direct-Attached Storage (DAS)|USB flash drive
+Discount Rate|Federal Reserve Building
+Ductility|Wire drawing
+Diploid|Mitosis
+DNS (Domain Name System)|Telephone directory
+Dew Point|Fog
+Discrepancy|Ledger
+Differential Amplifier|Electrocardiography
+Denomination|Philippine one thousand-peso note
+Dividend|Shareholder meeting
+Drift Current|P–n junction
+Dictatorship|Personality cult
+Data Mining|Big data
+De-emphasis|Radio receiver
+Deadband|Air conditioning
+Draft (Bank Draft)|Bank teller
+Domain Controller|Login
+Debt|Pawnbroker
+Discretionary Income|Restaurant
+Depository|Safe deposit box
+Demise|Kodak
+Disbursement|Pay slip
+Divestment|Fossil fuel divestment
+Dielectric|Mica
+Default Risk (Credit Risk)|Credit score
+Direct Investment (FDI – Foreign Direct Investment)|Call centre
+Dendrite|Dendritic spine
+Differential Signal|HDMI
+Due Diligence|Home inspection
+Data Structure|Array (data structure)
+Dictatorship|Propaganda poster
+Dichotomy|Chessboard
+DHCP (Dynamic Host Configuration Protocol)|Modem
+Dissent|Picket line
+Denomination|Banknotes of the Philippine peso
+Defragmentation|Jigsaw puzzle
+Dark Fiber|Submarine communications cable
+Digital Logic|Transistor
+Data Leakage|USB flash drive
+Demur|Raised hand
+Default Risk (Credit Risk)|Loan shark
+Disbursement|Cash
+Data Retention|Archive
+Disparity|Inequality
+Data Structure|Hash table
+Demur|Conscientious objector
+Default Risk (Credit Risk)|Credit rating agency
+Debt-to-Income Ratio (DTI)|Payday loan
+Debt|Debtors' prison
+DHCP (Dynamic Host Configuration Protocol)|Wi-Fi
+Decoupling Capacitor|Surface-mount technology
+Draft (Bank Draft)|Money order
+Direct-Attached Storage (DAS)|Solid-state drive
+Demur|Shrug
+Debt-to-Income Ratio (DTI)|Bank statement
+Direct-Attached Storage (DAS)|Hard disk enclosure
+Dissent|Protest sign
+Dissent|Demonstration
+Dissent|Megaphone

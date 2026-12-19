@@ -201,15 +201,18 @@ def overrides():
     return o
 
 
-def lead_images_rest(titles):
+def lead_images_rest(titles, failed=None):
     """Wikipedia article titles -> lead image file name (Commons images only).
-    Uses the REST page summary, which is far less rate-limited than the action API."""
+    Uses the REST page summary, which is far less rate-limited than the action API.
+    Titles that stay rate-limited go into `failed` (not cached, so the next run tries again)."""
     found = {}
     for t in titles:
         try:
             j = get("https://en.wikipedia.org/api/rest_v1/page/summary/"
-                    + urllib.parse.quote(t.replace(" ", "_"), safe=""))
-        except Exception:
+                    + urllib.parse.quote(t.replace(" ", "_"), safe=""), tries=3)
+        except Exception as e:
+            if failed is not None and getattr(e, "code", None) != 404:
+                failed.add(t)
             continue
         src = (j.get("originalimage") or {}).get("source", "")
         if "/wikipedia/commons/" in src:
@@ -331,15 +334,17 @@ def cmd_images(redo=()):
     articles = sorted({c for term, cs in want.items() if term not in direct for c in cs})
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {"leads": {}, "info": {}}
     need = [a for a in articles if a not in cache["leads"]]
+    failed = set()
     while need:  # 40 titles per action-API call when allowed, else one through the REST summary
         part = need[:40]
         try:
             got = lead_images(part, tries=1)
         except Exception:
             part = need[:1]
-            got = lead_images_rest(part)
+            got = lead_images_rest(part, failed)
         for a in part:
-            cache["leads"][a] = got.get(a)
+            if a not in failed:
+                cache["leads"][a] = got.get(a)
         need = need[len(part):]
         json.dump(cache, open(CACHE, "w"))
     leads = {a: cache["leads"][a] for a in articles if cache["leads"].get(a)}
